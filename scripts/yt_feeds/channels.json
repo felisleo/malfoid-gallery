@@ -262,6 +262,11 @@
       "name": "Dangley Films"
     },
     {
+      "handle": "@DeadSpella",
+      "channel_id": "UCspo3v5G5h5Ckltj55euk0Q",
+      "name": "DeadSpell"
+    },
+    {
       "handle": "@Dean_xx17",
       "channel_id": "UCIgrhzvrqueo3jzALBrB6cA",
       "name": "Dean_xx"
@@ -302,11 +307,6 @@
       "name": "Draconia Malfoid"
     },
     {
-      "handle": "@hogwashexpress",
-      "channel_id": "UCQAEtYyseDQ1MYKfMGYvfjg",
-      "name": "Draconia Malfoy"
-    },
-    {
       "handle": "@DraconiaMalfoy-2026",
       "channel_id": "UC_AO6H69KNtARbJPx8GCMEg",
       "name": "Draconia Malfoy"
@@ -314,6 +314,11 @@
     {
       "handle": "@MalfoidVlog",
       "channel_id": "UC_vb4t5arWd1DhTcxPuiN7A",
+      "name": "Draconia Malfoy"
+    },
+    {
+      "handle": "@samerikimani",
+      "channel_id": "UC1ofyE6RJSpL557m5R2D1mA",
       "name": "Draconia Malfoy"
     },
     {
@@ -325,6 +330,11 @@
       "handle": "@EllaCareComics",
       "channel_id": "UCFmz3gQLvZ780bWLdWEg1aQ",
       "name": "Elle_Care_Comics"
+    },
+    {
+      "handle": "@thepuzzlepov",
+      "channel_id": "UCMh-XCBN9hz2oM7I0oTWhvQ",
+      "name": "Elsewhere Club"
     },
     {
       "handle": "@emmastudio99",
@@ -442,6 +452,11 @@
       "name": "HIROSE Studio"
     },
     {
+      "handle": "@hogwashexpress",
+      "channel_id": "UCQAEtYyseDQ1MYKfMGYvfjg",
+      "name": "hogwashexpress"
+    },
+    {
       "handle": "@Hollywood_ai_studios",
       "channel_id": "UC72Vf-Ljm-yDb-rAu0H-VZQ",
       "name": "Hollywood AI studios "
@@ -457,6 +472,11 @@
       "name": "IceNoir"
     },
     {
+      "handle": "@inkiness-q7o",
+      "channel_id": "UCkPyWO7zsHmkVb6ZBtDIskA",
+      "name": "Inkiness"
+    },
+    {
       "handle": "@inspo_live",
       "channel_id": "UCRZ7ycerRf7hhka-veUOu_w",
       "name": "Inspo"
@@ -470,6 +490,11 @@
       "handle": "@irfan999shaikh",
       "channel_id": "UCC-Qo_8AIHWgaehhuorK9CA",
       "name": "Irfan Shaikh"
+    },
+    {
+      "handle": "@IRONHORIZONFILMS",
+      "channel_id": "UCAcivFW_4SEvZtv2rHrb-Gg",
+      "name": "IRON HORIZON FILMS"
     },
     {
       "handle": "@j.a.vazquez5946",
@@ -500,6 +525,11 @@
       "handle": "@KetlynBlakeMusic",
       "channel_id": "UCUcRke6sxns9tOygJBfj2-A",
       "name": "Ketlyn Blake"
+    },
+    {
+      "handle": "@kkuljaem_lab",
+      "channel_id": "UCwsg5MqgpPVXjR2Di-Ko_zA",
+      "name": "Kkuljaem Lab"
     },
     {
       "handle": "@KL_Creative_Lab",
@@ -662,6 +692,11 @@
       "name": "MoochiForge"
     },
     {
+      "handle": "@MoonquillTheater",
+      "channel_id": "UCosm0hMJ7ag_pndN27J6HMQ",
+      "name": "Moonquill Theater"
+    },
+    {
       "handle": "@morreagan73",
       "channel_id": "UCOP1z308Q98DvAXCz3yeSUw",
       "name": "Morreagan"
@@ -729,7 +764,7 @@
     {
       "handle": "@NovaFrame-z2t",
       "channel_id": "UCSZi21poRxu8TvyoLO_0o_w",
-      "name": "Nova Gamer VN"
+      "name": "NovaFrame"
     },
     {
       "handle": "@occultusnotitia",
@@ -815,11 +850,6 @@
       "handle": "@puto_sama",
       "channel_id": "UClTZiL4ziZaxB4GLIYVZXaA",
       "name": "Puto Sama"
-    },
-    {
-      "handle": "@thepuzzlepov",
-      "channel_id": "UCMh-XCBN9hz2oM7I0oTWhvQ",
-      "name": "Puzzle POV"
     },
     {
       "handle": "@QORVETH_STUDIOS",
@@ -940,6 +970,11 @@
       "handle": "@sarahlachman1349",
       "channel_id": "UCaMDnv73nKJoK7tfZuzWfqg",
       "name": "SLachman"
+    },
+    {
+      "handle": "@SleepyHeadRead",
+      "channel_id": "UCcocjQAV-oOIg9iAlvs_9iQ",
+      "name": "Sleepy Head "
     },
     {
       "handle": "@SlytherinFate",
@@ -1095,6 +1130,11 @@
       "handle": "@뒹굴뒹굴A",
       "channel_id": "UCKvFrdhVLQ3xfNL9BWBUsJg",
       "name": "뒹굴뒹굴"
+    },
+    {
+      "handle": "channel/UCrr-KMpqglXn55s6dRLCRFA",
+      "channel_id": "UCrr-KMpqglXn55s6dRLCRFA",
+      "name": "몽즈"
     },
     {
       "handle": "@KeHeng_AI",
