@@ -212,7 +212,7 @@ works:
       - {url: "https://x.com/shishirdotai/status/2125615587330339222", label: "Malfoid Extras: Neko Chan Knows", also: ["https://malfoid.duckdns.org/video/Shishir%20%28shishirdotai%29/2026-11-25%20Malfoid%20Extras%EF%BC%9A%20Neko%20Chan%20Knows.mp4"]}
       - {url: "https://x.com/shishirdotai/status/2125635165963862110", label: "Malfoid Extras: the train", also: ["https://malfoid.duckdns.org/video/Shishir%20%28shishirdotai%29/2026-11-25%20Malfoid%20Extras%EF%BC%9A%20the%20train.mp4"]}
       - {url: "https://www.youtube.com/watch?v=BeWHFJTR-6k", label: "YouTube: Malfoid Extras", also: ["https://malfoid.duckdns.org/video/Shishir/2026-11-25%20YouTube%EF%BC%9A%20Malfoid%20Extras.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=fBa7ulSL4sg", label: "YouTube: Episode 27 - WHERE IS POTTAHH!"}
+      - {url: "https://www.youtube.com/watch?v=fBa7ulSL4sg", label: "YouTube: Episode 27 - WHERE IS POTTAHH!", also: ["https://malfoid.duckdns.org/video/Shishir/2026-11-27%20YouTube%EF%BC%9A%20Episode%2027%20-%20WHERE%20IS%20POTTAHH%21.mp4"]}
       - {url: "https://www.youtube.com/watch?v=al5Yua8ZdoY", label: "YouTube: Episode 26 - The Diagon Alley Showdown", also: ["https://malfoid.duckdns.org/video/Shishir/2026-11-23%20YouTube%EF%BC%9A%20Episode%2026%20-%20The%20Diagon%20Alley%20Showdown.mp4"]}
       - {url: "https://www.youtube.com/watch?v=PtYw9Zs6hNY", label: "YouTube: Episode 25 - Malfoid visits the Dursleys", also: ["https://malfoid.duckdns.org/video/Shishir/2026-11-21%20YouTube%EF%BC%9A%20Episode%2025%20-%20Malfoid%20visits%20the%20Dursleys.mp4"]}
       - {url: "https://www.youtube.com/watch?v=waWzyjlPRgA", label: "YouTube: Episode 24 - Don't Forget to Write", also: ["https://malfoid.duckdns.org/video/Shishir/2026-11-20%20YouTube%EF%BC%9A%20Episode%2024%20-%20Don%27t%20Forget%20to%20Write.mp4"]}
@@ -2574,7 +2574,7 @@ works:
       - {url: "https://x.com/AzratemES/status/2120147523709042976", label: "Harry Potter AU: Part 2 Snake Peak, 10 Nov 2026", also: ["https://malfoid.duckdns.org/video/Historias%20Impact%20%28J.A.%20V%C3%A1zquez%29/2026-11-10%20Harry%20Potter%20AU%EF%BC%9A%20Part%202%20Snake%20Peak%2C%2010%20Nov%202026.mp4"]}
       - {url: "https://x.com/AzratemES/status/2122477542112461133", label: "Video post, no caption, 16 Nov 2026", also: ["https://malfoid.duckdns.org/video/Historias%20Impact%20%28J.A.%20V%C3%A1zquez%29/2026-11-16%20Video%20post%2C%20no%20caption%2C%2016%20Nov%202026.mp4"]}
       - {url: "https://x.com/AzratemES/status/2123413330534486032", label: "Many Thanks for Everything. The video is available now on BiliBili, 19 Nov 2026", also: ["https://malfoid.duckdns.org/video/Historias%20Impact%20%28J.A.%20V%C3%A1zquez%29/2026-11-19%20Many%20Thanks%20for%20Everything.%20The%20video%20is%20available%20now%20on%20BiliBili%2C%2019%20Nov%202026.mp4"]}
-      - {url: "https://x.com/AzratemES/status/2126707691674350028", label: "Malfoid AU Epilogue Part 1, 28 Nov 2026"}
+      - {url: "https://x.com/AzratemES/status/2126707691674350028", label: "Malfoid AU Epilogue Part 1, 28 Nov 2026", also: ["https://malfoid.duckdns.org/video/Historias%20Impact%20%28J.A.%20V%C3%A1zquez%29/2026-11-28%20Malfoid%20AU%20Epilogue%20Part%201%2C%2028%20Nov%202026.mp4"]}
     added: 2026-11-08
     summary: "Makes Harry Potter AU videos on YouTube, including Part 1, a 1 hour 23 minute movie that retells the battle of Hogwarts."
     tags: [harry-potter, au, movie, youtube]
@@ -5045,7 +5045,7 @@ works:
     also: ["https://x.com/nextrealmstudio", "https://malfoid.duckdns.org/video/Next%20Realm%20Studios/"]
     added: 2026-11-16
     videos:
-      - {url: "https://x.com/nextrealmstudio/status/2126537268634788047", label: "Never trust a #malfoid (Song: 3OH3), 2026-11-28"}
+      - {url: "https://x.com/nextrealmstudio/status/2126537268634788047", label: "Never trust a #malfoid (Song: 3OH3), 2026-11-28", also: ["https://malfoid.duckdns.org/video/Next%20Realm%20Studios/2026-11-28%20Never%20trust%20a%20%23malfoid%20%28Song%EF%BC%9A%203OH3%29%2C%202026-11-28.mp4"]}
       - {url: "https://www.youtube.com/watch?v=TmPNf2CDLFg", label: "Draconia Malfoid & Harry: The Last Lion Trailer", also: ["https://malfoid.duckdns.org/video/Next%20Realm%20Studios/2026-11-16%20Draconia%20Malfoid%20%26%20Harry%EF%BC%9A%20The%20Last%20Lion%20Trailer.mp4"]}
       - {url: "https://www.youtube.com/watch?v=xSTUE0Wt1F4", label: "Draconia Malfoid - Brand New Day", also: ["https://malfoid.duckdns.org/video/Next%20Realm%20Studios/2026-11-13%20Draconia%20Malfoid%20-%20Brand%20New%20Day.mp4"]}
       - {url: "https://www.youtube.com/watch?v=lM4V-K-apvs", label: "Draconia Malfoy: A Dark Fantasy Tale | Malfoid AI Short Film", also: ["https://malfoid.duckdns.org/video/Next%20Realm%20Studios/2026-11-11%20Draconia%20Malfoy%EF%BC%9A%20A%20Dark%20Fantasy%20Tale%20%EF%BD%9C%20Malfoid%20AI%20Short%20Film.mp4"]}
@@ -7630,8 +7630,10 @@ works:
         also: ["https://malfoid.duckdns.org/video/catholic_comedy/2026-11-07%20Lead%20Me%2C%20My%20Dear%20Potter%20%28music%20video%29.mp4"]
         label: "Lead Me, My Dear Potter (music video)"
       - url: "https://x.com/catholic_comedy/status/2120901322027446731"
+        also: ["https://malfoid.duckdns.org/video/catholic_comedy/2026-11-12%20Video%20based%20on%20Ginny%27s%20Folly%20VIII.mp4"]
         label: "Video based on Ginny's Folly VIII"
       - url: "https://x.com/catholic_comedy/status/2121251744730792071"
+        also: ["https://malfoid.duckdns.org/video/catholic_comedy/2026-11-13%20Where%20It%20Counts%EF%BC%9A%20Theme%20from%20Ginny%27s%20Folly.mp4"]
         label: "Where It Counts: Theme from Ginny's Folly"
       - url: "https://x.com/catholic_comedy/status/2115124900063285682"
         label: "There's Magic in Yearning: \"Fixed it.\""
@@ -35064,31 +35066,31 @@ works:
       - {url: "https://x.com/RinOkumurakkkk/status/2125658539486015940", label: "Malfoid anime video (#Malfoid #anime)", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-25%20Malfoid%20anime%20video%20%28%23Malfoid%20%23anime%29.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2123873205626732810", label: "Malfoid video, 2026-11-20", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-20%20Malfoid%20video%2C%202026-11-20.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2125432808579444990", label: "Malfoid video, 2026-11-25", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-25%20Malfoid%20video%2C%202026-11-25.mp4"]}
-      - {url: "https://x.com/RinOkumurakkkk/status/2123206216255959532", label: "Malfoid video, 2026-11-19"}
-      - {url: "https://x.com/RinOkumurakkkk/status/2123238710917452215", label: "Malfoid video, 2026-11-19"}
+      - {url: "https://x.com/RinOkumurakkkk/status/2123206216255959532", label: "Malfoid video, 2026-11-19", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-19%20Malfoid%20video%2C%202026-11-19%20%283%29.mp4"]}
+      - {url: "https://x.com/RinOkumurakkkk/status/2123238710917452215", label: "Malfoid video, 2026-11-19", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-19%20Malfoid%20video%2C%202026-11-19%20%284%29.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2123068346849513557", label: "Malfoid video, 2026-11-18", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-18%20Malfoid%20video%2C%202026-11-18.mp4"]}
-      - {url: "https://x.com/RinOkumurakkkk/status/2123235983726391646", label: "Malfoid video, 2026-11-19"}
+      - {url: "https://x.com/RinOkumurakkkk/status/2123235983726391646", label: "Malfoid video, 2026-11-19", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-19%20Malfoid%20video%2C%202026-11-19%20%285%29.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2125437639398490597", label: "Malfoid video, 2026-11-25", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-25%20Malfoid%20video%2C%202026-11-25%20%282%29.mp4"]}
-      - {url: "https://x.com/RinOkumurakkkk/status/2123209086112034829", label: "Malfoid video, 2026-11-19"}
-      - {url: "https://x.com/RinOkumurakkkk/status/2123127874957828420", label: "Malfoid video, 2026-11-18"}
+      - {url: "https://x.com/RinOkumurakkkk/status/2123209086112034829", label: "Malfoid video, 2026-11-19", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-19%20Malfoid%20video%2C%202026-11-19%20%286%29.mp4"]}
+      - {url: "https://x.com/RinOkumurakkkk/status/2123127874957828420", label: "Malfoid video, 2026-11-18", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-18%20Malfoid%20video%2C%202026-11-18%20%282%29.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2123869961013649673", label: "Malfoid video, 2026-11-20", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-20%20Malfoid%20video%2C%202026-11-20%20%282%29.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2123539812515041296", label: "Malfoid video, 2026-11-19", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-19%20Malfoid%20video%2C%202026-11-19.mp4"]}
-      - {url: "https://x.com/RinOkumurakkkk/status/2124126169058394439", label: "Malfoid video, 2026-11-21"}
+      - {url: "https://x.com/RinOkumurakkkk/status/2124126169058394439", label: "Malfoid video, 2026-11-21", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-21%20Malfoid%20video%2C%202026-11-21%20%282%29.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2124889795855855803", label: "Malfoid video, 2026-11-23", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-23%20Malfoid%20video%2C%202026-11-23.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2124883629637529962", label: "Malfoid video, 2026-11-23", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-23%20Malfoid%20video%2C%202026-11-23%20%282%29.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2123800826527322295", label: "Malfoid video, 2026-11-20", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-20%20Malfoid%20video%2C%202026-11-20%20%283%29.mp4"]}
-      - {url: "https://x.com/RinOkumurakkkk/status/2123241662058987972", label: "Malfoid video, 2026-11-19"}
-      - {url: "https://x.com/RinOkumurakkkk/status/2123131417546948778", label: "Malfoid video, 2026-11-18"}
-      - {url: "https://x.com/RinOkumurakkkk/status/2123236826043289720", label: "Malfoid video, 2026-11-19"}
-      - {url: "https://x.com/RinOkumurakkkk/status/2123082181647990819", label: "Malfoid video, 2026-11-18"}
+      - {url: "https://x.com/RinOkumurakkkk/status/2123241662058987972", label: "Malfoid video, 2026-11-19", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-19%20Malfoid%20video%2C%202026-11-19%20%289%29.mp4"]}
+      - {url: "https://x.com/RinOkumurakkkk/status/2123131417546948778", label: "Malfoid video, 2026-11-18", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-18%20Malfoid%20video%2C%202026-11-18%20%283%29.mp4"]}
+      - {url: "https://x.com/RinOkumurakkkk/status/2123236826043289720", label: "Malfoid video, 2026-11-19", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-19%20Malfoid%20video%2C%202026-11-19%20%287%29.mp4"]}
+      - {url: "https://x.com/RinOkumurakkkk/status/2123082181647990819", label: "Malfoid video, 2026-11-18", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-18%20Malfoid%20video%2C%202026-11-18%20%284%29.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2125433693908980001", label: "Malfoid video, 2026-11-25", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-25%20Malfoid%20video%2C%202026-11-25%20%283%29.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2123982922688409873", label: "Malfoid video, 2026-11-21", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-21%20Malfoid%20video%2C%202026-11-21.mp4"]}
-      - {url: "https://x.com/RinOkumurakkkk/status/2123237146056085939", label: "Malfoid video, 2026-11-19"}
+      - {url: "https://x.com/RinOkumurakkkk/status/2123237146056085939", label: "Malfoid video, 2026-11-19", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-19%20Malfoid%20video%2C%202026-11-19%20%288%29.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2125048963434963097", label: "Malfoid video, 2026-11-24"}
-      - {url: "https://x.com/RinOkumurakkkk/status/2121630931702141000", label: "Malfoid video, 2026-11-14"}
+      - {url: "https://x.com/RinOkumurakkkk/status/2121630931702141000", label: "Malfoid video, 2026-11-14", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-14%20Malfoid%20video%2C%202026-11-14.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2125038638740246827", label: "Malfoid video, 2026-11-24"}
       - {url: "https://x.com/RinOkumurakkkk/status/2124862214922240130", label: "Malfoid video, 2026-11-23", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-23%20Malfoid%20video%2C%202026-11-23%20%283%29.mp4"]}
-      - {url: "https://x.com/RinOkumurakkkk/status/2124257918702768513", label: "Malfoid video, 2026-11-21"}
+      - {url: "https://x.com/RinOkumurakkkk/status/2124257918702768513", label: "Malfoid video, 2026-11-21", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-21%20Malfoid%20video%2C%202026-11-21%20%283%29.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2123538352116761083", label: "Malfoid video, 2026-11-19", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-19%20Malfoid%20video%2C%202026-11-19%20%282%29.mp4"]}
     tags: [video, x]
   - id: "creator-edu-andy24"
@@ -35101,8 +35103,8 @@ works:
     added: 2026-11-26
     summary: "Malfoid commentary video on X about love and transformation in the Potters and the Malfoys."
     videos:
-      - {url: "https://x.com/edu_andy24/status/2126349611644129772", label: "Malfoid video, 2026-11-27"}
-      - {url: "https://x.com/edu_andy24/status/2126335887977930967", label: "Malfoid video, 2026-11-27 (2)"}
+      - {url: "https://x.com/edu_andy24/status/2126349611644129772", label: "Malfoid video, 2026-11-27", also: ["https://malfoid.duckdns.org/music/ANDY%20%28edu_andy24%29/2026-11-27%20Malfoid%20video%2C%202026-11-27.mp4"]}
+      - {url: "https://x.com/edu_andy24/status/2126335887977930967", label: "Malfoid video, 2026-11-27 (2)", also: ["https://malfoid.duckdns.org/music/ANDY%20%28edu_andy24%29/2026-11-27%20Malfoid%20video%2C%202026-11-27%20%282%29.mp4"]}
       - {url: "https://x.com/edu_andy24/status/2125708678372495800", label: "Love truly transforms people (James, Lily and Malfoid)", also: ["https://malfoid.duckdns.org/music/ANDY%20%28edu_andy24%29/2026-11-25%20Love%20truly%20transforms%20people%20%28James%2C%20Lily%20and%20Malfoid%29.mp4"]}
       - {url: "https://x.com/edu_andy24/status/2125400453986828423", label: "Malfoid video, 2026-11-25", also: ["https://malfoid.duckdns.org/music/ANDY%20%28edu_andy24%29/2026-11-25%20Malfoid%20video%2C%202026-11-25.mp4"]}
       - {url: "https://x.com/edu_andy24/status/2110952885219446896", label: "Malfoid video, 2026-10-16", also: ["https://malfoid.duckdns.org/music/ANDY%20%28edu_andy24%29/2026-10-16%20Malfoid%20video%2C%202026-10-16.mp4"]}
@@ -35146,15 +35148,15 @@ works:
       - {url: "https://x.com/MalfoidSoftware/status/2120534808606458072", label: "Malfoid video, 2026-11-11", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-11%20Malfoid%20video%2C%202026-11-11%20%282%29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2114037591041269967", label: "Malfoid video, 2026-10-24", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-24%20Malfoid%20video%2C%202026-10-24.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2124532249324388759", label: "Malfoid video, 2026-11-22"}
-      - {url: "https://x.com/MalfoidSoftware/status/2122032372233191434", label: "Malfoid video, 2026-11-15"}
-      - {url: "https://x.com/MalfoidSoftware/status/2124265244847427666", label: "Malfoid video, 2026-11-21"}
+      - {url: "https://x.com/MalfoidSoftware/status/2122032372233191434", label: "Malfoid video, 2026-11-15", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-15%20Malfoid%20video%2C%202026-11-15.mp4"]}
+      - {url: "https://x.com/MalfoidSoftware/status/2124265244847427666", label: "Malfoid video, 2026-11-21", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-21%20Malfoid%20video%2C%202026-11-21.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2112357093139448200", label: "Malfoid video, 2026-10-20", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-20%20Malfoid%20video%2C%202026-10-20.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2117606961307165074", label: "Malfoid video, 2026-11-03", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-03%20Malfoid%20video%2C%202026-11-03.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2111886641942220882", label: "Malfoid video, 2026-10-18", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-18%20Malfoid%20video%2C%202026-10-18.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2110112453220761833", label: "Malfoid video, 2026-10-13", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-13%20Malfoid%20video%2C%202026-10-13.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2114864182721954034", label: "Malfoid video, 2026-10-26", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-26%20Malfoid%20video%2C%202026-10-26.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2123103215986102397", label: "Malfoid video, 2026-11-18", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-18%20Malfoid%20video%2C%202026-11-18.mp4"]}
-      - {url: "https://x.com/MalfoidSoftware/status/2122685991525752886", label: "Malfoid video, 2026-11-17"}
+      - {url: "https://x.com/MalfoidSoftware/status/2122685991525752886", label: "Malfoid video, 2026-11-17", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-17%20Malfoid%20video%2C%202026-11-17.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2114086982842548447", label: "Malfoid video, 2026-10-24", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-24%20Malfoid%20video%2C%202026-10-24%20%282%29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2108989263945863385", label: "Malfoid video, 2026-10-10", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-10%20Malfoid%20video%2C%202026-10-10.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2118159654140203322", label: "Malfoid video, 2026-11-05", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-05%20Malfoid%20video%2C%202026-11-05.mp4"]}
@@ -35163,7 +35165,7 @@ works:
       - {url: "https://x.com/MalfoidSoftware/status/2117970346263629896", label: "Malfoid video, 2026-11-04", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-04%20Malfoid%20video%2C%202026-11-04.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2120316270763561245", label: "Malfoid video, 2026-11-11", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-11%20Malfoid%20video%2C%202026-11-11.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2119443771742097776", label: "Malfoid video, 2026-11-08", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-08%20Malfoid%20video%2C%202026-11-08.mp4"]}
-      - {url: "https://x.com/MalfoidSoftware/status/2122885134643085726", label: "Malfoid video, 2026-11-18"}
+      - {url: "https://x.com/MalfoidSoftware/status/2122885134643085726", label: "Malfoid video, 2026-11-18", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-18%20Malfoid%20video%2C%202026-11-18%20%282%29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2117778936554021204", label: "Malfoid video, 2026-11-04", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-04%20Malfoid%20video%2C%202026-11-04%20%282%29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2115953239996633359", label: "Malfoid video, 2026-10-29", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-29%20Malfoid%20video%2C%202026-10-29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2123615497505939551", label: "Malfoid video, 2026-11-20", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-20%20Malfoid%20video%2C%202026-11-20.mp4"]}
@@ -35176,24 +35178,24 @@ works:
       - {url: "https://x.com/MalfoidSoftware/status/2109096995667222553", label: "Malfoid video, 2026-10-11", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-11%20Malfoid%20video%2C%202026-10-11.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2118771872972091589", label: "Malfoid video, 2026-11-06", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-06%20Malfoid%20video%2C%202026-11-06%20%282%29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2115418001990148114", label: "Malfoid video, 2026-10-28", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-28%20Malfoid%20video%2C%202026-10-28.mp4"]}
-      - {url: "https://x.com/MalfoidSoftware/status/2122769865140543756", label: "Malfoid video, 2026-11-17"}
+      - {url: "https://x.com/MalfoidSoftware/status/2122769865140543756", label: "Malfoid video, 2026-11-17", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-17%20Malfoid%20video%2C%202026-11-17%20%282%29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2119183301608894964", label: "Malfoid video, 2026-11-07", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-07%20Malfoid%20video%2C%202026-11-07%20%282%29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2119124675703771435", label: "Malfoid video, 2026-11-07", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-07%20Malfoid%20video%2C%202026-11-07%20%283%29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2111430961971777552", label: "Malfoid video, 2026-10-17", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-17%20Malfoid%20video%2C%202026-10-17.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2118506602072297647", label: "Malfoid video, 2026-11-06", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-06%20Malfoid%20video%2C%202026-11-06.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2119623254516105282", label: "Malfoid video, 2026-11-09", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-09%20Malfoid%20video%2C%202026-11-09%20%282%29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2109774804341374984", label: "Malfoid video, 2026-10-12", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-12%20Malfoid%20video%2C%202026-10-12.mp4"]}
-      - {url: "https://x.com/MalfoidSoftware/status/2121663756857987073", label: "Malfoid video, 2026-11-14"}
-      - {url: "https://x.com/MalfoidSoftware/status/2121317502844031467", label: "Malfoid video, 2026-11-13"}
+      - {url: "https://x.com/MalfoidSoftware/status/2121663756857987073", label: "Malfoid video, 2026-11-14", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-14%20Malfoid%20video%2C%202026-11-14.mp4"]}
+      - {url: "https://x.com/MalfoidSoftware/status/2121317502844031467", label: "Malfoid video, 2026-11-13", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-13%20Malfoid%20video%2C%202026-11-13.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2116919181388263672", label: "Malfoid video, 2026-11-01", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-01%20Malfoid%20video%2C%202026-11-01.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2118866639957729461", label: "Malfoid video, 2026-11-07", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-07%20Malfoid%20video%2C%202026-11-07.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2117696570028417113", label: "Malfoid video, 2026-11-03", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-03%20Malfoid%20video%2C%202026-11-03%20%282%29.mp4"]}
-      - {url: "https://x.com/MalfoidSoftware/status/2121723844188590141", label: "Malfoid video, 2026-11-14"}
+      - {url: "https://x.com/MalfoidSoftware/status/2121723844188590141", label: "Malfoid video, 2026-11-14", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-14%20Malfoid%20video%2C%202026-11-14%20%282%29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2110090881575661756", label: "Malfoid video, 2026-10-13", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-13%20Malfoid%20video%2C%202026-10-13%20%282%29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2108758518295629840", label: "Malfoid video, 2026-10-10", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-10%20Malfoid%20video%2C%202026-10-10%20%282%29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2114407184230416822", label: "Malfoid video, 2026-10-25", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-25%20Malfoid%20video%2C%202026-10-25.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2114684749750939690", label: "Malfoid video, 2026-10-26", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-26%20Malfoid%20video%2C%202026-10-26%20%282%29.mp4"]}
-      - {url: "https://x.com/MalfoidSoftware/status/2121059705137345010", label: "Malfoid video, 2026-11-13"}
+      - {url: "https://x.com/MalfoidSoftware/status/2121059705137345010", label: "Malfoid video, 2026-11-13", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-13%20Malfoid%20video%2C%202026-11-13%20%282%29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2114316981327286650", label: "Malfoid video, 2026-10-25", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-25%20Malfoid%20video%2C%202026-10-25%20%282%29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2118066630987313435", label: "Malfoid video, 2026-11-04", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-04%20Malfoid%20video%2C%202026-11-04%20%283%29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2118333331003859058", label: "Malfoid video, 2026-11-05", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-05%20Malfoid%20video%2C%202026-11-05%20%282%29.mp4"]}
