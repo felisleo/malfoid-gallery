@@ -83,7 +83,7 @@ entries:
     input: "input/2026-11-03-christmas-3.yaml"
     image: "images/2026-11-03-christmas-3.jpg"
     planned: 2026-11-29
-    posted:
+    posted: {date: 2026-11-29, x: "https://x.com/rhedak1/status/2126804102948814987"}
   - id: "2026-11-03-autumn-2"
     title: "Framing the autumn park"
     created: 2026-11-03
