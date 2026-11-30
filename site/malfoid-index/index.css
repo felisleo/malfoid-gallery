@@ -5,6 +5,18 @@
 .crumb { margin: 0 0 2px; font-size: 13px; }
 .crumb a { color: var(--silver-2); }
 
+/* Partner projects: right-aligned in the header on desktop, a centred row on phones */
+.partners { flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 5px; font-size: 13px; text-align: right; }
+.partners-label { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--silver-2); }
+.partners a { display: inline-flex; align-items: center; gap: 7px; color: var(--silver); text-decoration: none; }
+.partners a:hover { color: #8ff0c8; text-decoration: underline; }
+.partners img { width: 16px; height: 16px; border-radius: 3px; }
+.partners .pm { display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 3px; background: var(--emerald-deep); color: #effff8; font-size: 8.5px; font-weight: 700; }
+@media (max-width: 640px) {
+  .partners { flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 14px; text-align: center; }
+  .partners-label { flex-basis: 100%; }
+}
+
 .index-intro { margin: 18px 0 8px; padding: 0; border-radius: var(--radius); background: var(--panel); border: 1px solid var(--line); }
 .intro-toggle > summary { cursor: pointer; list-style: none; padding: 12px 20px; font-weight: 600; color: var(--silver); display: flex; align-items: center; gap: 10px; }
 .intro-toggle > summary::-webkit-details-marker { display: none; }
