@@ -89,7 +89,7 @@ works:
       - {url: "https://rumble.com/embed/v7g6mum/?pub=13iafn", label: "Episode 7", also: ["https://malfoid.duckdns.org/video/Galakushi%20(rhedak)/Harry%20Potter%20and%20Malfoid%20-%20S01E07%20%5B1f-mZLPhHm3Zr_1IU0wAnYgC_ZWc0gAZY%5D%20%5BGDrive%5D.mp4", "https://drive.google.com/file/d/1f-mZLPhHm3Zr_1IU0wAnYgC_ZWc0gAZY/view"]}
       - {url: "https://rumble.com/embed/v7g6mv8/?pub=13iafn", label: "Episode 8", also: ["https://malfoid.duckdns.org/video/Galakushi%20(rhedak)/Harry%20Potter%20and%20Malfoid%20-%20S01E08%20%5B188eRNmrQSZLJ5mEi4qCFy-ZKGd8mA2l3%5D%20%5BGDrive%5D.mp4", "https://drive.google.com/file/d/188eRNmrQSZLJ5mEi4qCFy-ZKGd8mA2l3/view", "https://x.com/galakushi/status/2120954786040430890"]}
       - {url: "https://rumble.com/embed/v7g8fd4/?pub=13iafn", label: "Harry Potter and Malfoid Anime OP", also: ["https://malfoid.duckdns.org/video/Galakushi%20(rhedak)/Harry%20Potter%20and%20Malfoid%20Opening%20%5B1V5tvPWkeYEaAp7-u45ndkW3inc8bq7UC%5D%20%5BGDrive%5D.mp4", "https://drive.google.com/file/d/1V5tvPWkeYEaAp7-u45ndkW3inc8bq7UC/view", "https://x.com/galakushi/status/2117542305062133777"]}
-      - {url: "https://x.com/galakushi/status/2126043312666636430", label: "Episode 9: Malfoid & Harry's flying lesson"}
+      - {url: "https://x.com/galakushi/status/2126043312666636430", label: "Episode 9: Malfoid & Harry's flying lesson", also: ["https://malfoid.duckdns.org/video/Galakushi/2026-11-26%20Episode%209%EF%BC%9A%20Malfoid%20%26%20Harry%27s%20flying%20lesson.mp4"]}
     summary: "Galakushi makes Malfoid anime on YouTube: the Malfoid and Harry series, episodes 1 to 8 (Diagon Alley, the Hogwarts Express, the Sorting Ceremony and more), plus the Harry Potter and Malfoid Anime OP, and the Malfoid and Harry's wish series. Episodes 1 to 6 and 8 and the OP also link to their X posts; episode 7 is not on X. Also on X and Linktree."
     tags: [anime, series, episodes, video, youtube, x]
   - id: "article-zerohedge-malfoid-leftists"
@@ -1441,7 +1441,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=yz_W05Hds44", label: "Malfoid Learns She Can’t Have Children", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-14%20Malfoid%20Learns%20She%20Can%E2%80%99t%20Have%20Children.mp4"]}
       - {url: "https://www.youtube.com/watch?v=n6FYt5zcm6M", label: "Malifoid Fixes Harry Potter (Here's Why)", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-13%20Malifoid%20Fixes%20Harry%20Potter%20%28Here%27s%20Why%29.mp4"]}
       - {url: "https://www.youtube.com/watch?v=YtzvRU3X59U", label: "Malfoid And Harry Potter: Witch Hunter Arc", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-17%20Malfoid%20And%20Harry%20Potter%EF%BC%9A%20Witch%20Hunter%20Arc.mp4"]}
-      - {url: "https://x.com/MalfoidSoftware/status/2127087701790802233", label: "Harry talks about Malfoid and Neville with Ginny"}
+      - {url: "https://x.com/MalfoidSoftware/status/2127087701790802233", label: "Harry talks about Malfoid and Neville with Ginny", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-29%20Harry%20talks%20about%20Malfoid%20and%20Neville%20with%20Ginny.mp4"]}
     added: 2026-11-08
     summary: "Malfoid Software on X and YouTube, with 12 videos on the channel and a Patreon for support."
     tags: [youtube, patreon, x]
@@ -1678,9 +1678,9 @@ works:
       - {url: "https://www.youtube.com/watch?v=yITj1RHFKAc", label: "Say You Don't Know Me | A Malfoy Manor Duet", also: ["https://malfoid.duckdns.org/video/Zandran/2026-11-19%20Say%20You%20Don%27t%20Know%20Me%20%EF%BD%9C%20A%20Malfoy%20Manor%20Duet.mp4"]}
       - {url: "https://www.youtube.com/watch?v=nJg8CF406CA", label: "Catch the Snitch, Not Feelings | A Quidditch Pep-Talk Gone Wrong", also: ["https://malfoid.duckdns.org/video/Zandran/2026-11-19%20Catch%20the%20Snitch%2C%20Not%20Feelings%20%EF%BD%9C%20A%20Quidditch%20Pep-Talk%20Gone%20Wrong.mp4"]}
       - {url: "https://www.youtube.com/watch?v=ve3HAbHgTUk", label: "Where the Rules Fell Out | A Night Heist", also: ["https://malfoid.duckdns.org/video/Zandran/2026-11-19%20Where%20the%20Rules%20Fell%20Out%20%EF%BD%9C%20A%20Night%20Heist.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=RE92gaAGjSw", label: "We Never Got to Meet Her"}
-      - {url: "https://www.youtube.com/watch?v=ECBT9lxDR3k", label: "It's Not a Date (It's a Rematch)"}
-      - {url: "https://www.youtube.com/watch?v=8J7QRUbwKx0", label: "That's My Boy"}
+      - {url: "https://www.youtube.com/watch?v=RE92gaAGjSw", label: "We Never Got to Meet Her", also: ["https://malfoid.duckdns.org/music/zandran2/2026-11-29%20We%20Never%20Got%20to%20Meet%20Her.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=ECBT9lxDR3k", label: "It's Not a Date (It's a Rematch)", also: ["https://malfoid.duckdns.org/music/zandran2/2026-11-29%20It%27s%20Not%20a%20Date%20%28It%27s%20a%20Rematch%29.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=8J7QRUbwKx0", label: "That's My Boy", also: ["https://malfoid.duckdns.org/music/zandran2/2026-11-30%20That%27s%20My%20Boy.mp4"]}
     tags: [music, video, x, youtube]
   - id: "video-foyege-malfoy-story"
     thumb: "https://i.ytimg.com/vi/Waim1H0GR_A/hqdefault.jpg"
@@ -2248,7 +2248,7 @@ works:
     summary: "An AI anime creator on YouTube, making the series Malfoid Won't Admit It, with Episodes 0 to 5 so far. All episodes are embedded below."
     also: ["https://x.com/ZeyHashimoto", "https://linktr.ee/zeyhashimoto", "https://malfoid.duckdns.org/video/Zey%20(ZeyHashimoto)/"]
     videos:
-      - {url: "https://x.com/ZeyHashimoto/status/2126460481506619421", label: "Malfoid video, 2026-11-28"}
+      - {url: "https://x.com/ZeyHashimoto/status/2126460481506619421", label: "Malfoid video, 2026-11-28", also: ["https://malfoid.duckdns.org/video/Zey%20%28ZeyHashimoto%29/2026-11-27%20Malfoid%20video%2C%202026-11-28.mp4"]}
       - {url: "https://www.youtube.com/watch?v=MhNOO2ersyQ", label: "Malfoid Won't Admit It — Episode 0", also: ["https://malfoid.duckdns.org/video/Zey%20%28ZeyHashimoto%29/2026-10-26%20Malfoid%20Won%27t%20Admit%20It%20%E2%80%94%20Episode%200.mp4"]}
       - {url: "https://www.youtube.com/watch?v=Z5GlHofhKog", label: "Malfoid Won't Admit It — Episode 1", also: ["https://malfoid.duckdns.org/video/Zey%20%28ZeyHashimoto%29/2026-10-18%20Malfoid%20Won%27t%20Admit%20It%20%E2%80%94%20Episode%201.mp4"]}
       - {url: "https://www.youtube.com/watch?v=7-HgfuSXjUI", label: "Malfoid Won't Admit It — Episode 2", also: ["https://malfoid.duckdns.org/video/Zey%20%28ZeyHashimoto%29/2026-10-21%20Malfoid%20Won%27t%20Admit%20It%20%E2%80%94%20Episode%202.mp4"]}
@@ -3810,7 +3810,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=G6ROTk93ccs", label: "Malfoy Won't Be Honest Ep.27: What Did You Do with My Face? (English Dub)", also: ["https://malfoid.duckdns.org/video/Karma%20Moe%20-%20%E8%87%AA%E6%A5%AD%E8%87%AA%E8%90%8C%20%28zerozakiyamo%29/2026-11-19%20Malfoy%20Won%27t%20Be%20Honest%20Ep.27%EF%BC%9A%20What%20Did%20You%20Do%20with%20My%20Face%EF%BC%9F%20%28English%20Dub%29.mp4"]}
       - {url: "https://www.youtube.com/watch?v=5YKfEGMUgP0", label: "\"A very consistent printing error.\" Malfoy 📒 | The Quibbler Extra #malfoy #malfoid", also: ["https://malfoid.duckdns.org/video/Karma%20Moe%20-%20%E8%87%AA%E6%A5%AD%E8%87%AA%E8%90%8C%20%28zerozakiyamo%29/2026-11-19%20%EF%BC%82A%20very%20consistent%20printing%20error.%EF%BC%82%20Malfoy%20%F0%9F%93%92%20%EF%BD%9C%20The%20Quibbler%20Extra%20%23malfoy%20%23malfoid.mp4"]}
       - {url: "https://www.youtube.com/watch?v=HaFQxx_0T9Q", label: "\"That was not helping. That was lending.\" Crabbe 🧥 | The Quibbler Extra #malfoy #malfoid", also: ["https://malfoid.duckdns.org/video/Karma%20Moe%20-%20%E8%87%AA%E6%A5%AD%E8%87%AA%E8%90%8C%20%28zerozakiyamo%29/2026-11-19%20%EF%BC%82That%20was%20not%20helping.%20That%20was%20lending.%EF%BC%82%20Crabbe%20%F0%9F%A7%A5%20%EF%BD%9C%20The%20Quibbler%20Extra%20%23malfoy%20%23malfoid.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=0stCSLSvRg8", label: "Malfoy Won't Be Honest Ep.1-15: The Complete English Dub (Full Collection)"}
+      - {url: "https://www.youtube.com/watch?v=0stCSLSvRg8", label: "Malfoy Won't Be Honest Ep.1-15: The Complete English Dub (Full Collection)", also: ["https://malfoid.duckdns.org/video/Karma%20Moe%20-%20%E8%87%AA%E6%A5%AD%E8%87%AA%E8%90%8C%20%28zerozakiyamo%29/2026-11-29%20Malfoy%20Won%27t%20Be%20Honest%20Ep.1-15%EF%BC%9A%20The%20Complete%20English%20Dub%20%28Full%20Collection%29.mp4"]}
     items:
       - title: "TS Malfoy: neat right to the knot (AI art)"
         url: "https://x.com/zerozakiyamo/status/2125892829444784418"
@@ -4240,7 +4240,7 @@ works:
     summary: "Makes Malfoid animations on YouTube, including the Malfoid Anime Main Story series, Entering Hogwarts and the Female Malfoy anime episode. Five YouTube Shorts are embedded below."
     also: ["https://x.com/CatG5835"]
     videos:
-      - {url: "https://x.com/CatG5835/status/2126322299825795365", label: "Malfoid Side Story | Selling Potter Merch, EP. 2"}
+      - {url: "https://x.com/CatG5835/status/2126322299825795365", label: "Malfoid Side Story | Selling Potter Merch, EP. 2", also: ["https://malfoid.duckdns.org/video/CatG%20%28%EC%BA%A3%EC%A5%90%29/2026-11-27%20Malfoid%20Side%20Story%20%EF%BD%9C%20Selling%20Potter%20Merch%2C%20EP.%202.mp4"]}
       - {url: "https://malfoid.duckdns.org/video/CatG%20%28%EC%BA%A3%EC%A5%90%29/2026-11-10%20Malfoid%20Side%20Story%EF%BC%9A%20Future%20Arc%28The%20Bathroom%20Duel%29%20teaser.mp4", label: "Malfoid Side Story: Future Arc(The Bathroom Duel) teaser.", also: ["ignored: https://www.youtube.com/watch?v=ipMX5p79Gnk"]}
       - {url: "https://malfoid.duckdns.org/video/CatG%20%28%EC%BA%A3%EC%A5%90%29/2026-11-10%20Entering%20Hogwarts%21%20%5BTS%20Malfoid%20Animation%20-%20E.P%202%5D.mp4", label: "Entering Hogwarts! [TS Malfoid Animation - E.P 2]", also: ["ignored: https://www.youtube.com/watch?v=D5s8yK-6VAA"]}
       - {url: "https://rumble.com/embed/v7gc5ii/?pub=13iafn", label: "[Malfoid] Detective Hermione", also: ["https://www.youtube.com/watch?v=-j4ez-XG1Fc"]}
@@ -4700,9 +4700,9 @@ works:
       - {url: "https://www.youtube.com/watch?v=MLUEhfLQqVc", label: "[Full] Malfoid x Harry Potter | foyege part 4 & part 5 fanmade final release", also: ["https://malfoid.duckdns.org/video/Draconia%20Malfoid/2026-11-10%20%5BFull%5D%20Malfoid%20x%20Harry%20Potter%20%EF%BD%9C%20foyege%20part%204%20%26%20part%205%20fanmade%20final%20release.mp4"]}
       - {url: "https://www.youtube.com/watch?v=dC5Adm1uv-w", label: "Draconia Malfoid x Harry Potter: Spring With Me", also: ["https://malfoid.duckdns.org/video/Draconia%20Malfoid/2026-11-09%20Draconia%20Malfoid%20x%20Harry%20Potter%EF%BC%9A%20Spring%20With%20Me.mp4"]}
       - {url: "https://www.youtube.com/watch?v=RRonPgbTe1s", label: "Draconia Malfoid: The Movie Love Story | foyege part 4 & part 5", also: ["https://malfoid.duckdns.org/video/Draconia%20Malfoid/2026-11-08%20Draconia%20Malfoid%EF%BC%9A%20The%20Movie%20Love%20Story%20%EF%BD%9C%20foyege%20part%204%20%26%20part%205.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=iCX53zV2Yvs", label: "Malfoid x Ginny x Chang - Who Will He Choose for The Yule Ball? (School Life Romance | Special Eps)"}
-      - {url: "https://www.youtube.com/watch?v=3qjIyaoulOI", label: "Malfoid x Harry | School Life Romance 💘 | EP.01: The Herbology Accident (Draconia Malfoid)"}
-      - {url: "https://www.youtube.com/watch?v=wJgmIBCGZtU", label: "Malfoid x Harry | School Life Romance 💘 | EP.02: Pinned Against the Wall (Draconia Malfoid)"}
+      - {url: "https://www.youtube.com/watch?v=iCX53zV2Yvs", label: "Malfoid x Ginny x Chang - Who Will He Choose for The Yule Ball? (School Life Romance | Special Eps)", also: ["https://malfoid.duckdns.org/video/Draconia%20Malfoid/2026-11-29%20Malfoid%20x%20Ginny%20x%20Chang%20-%20Who%20Will%20He%20Choose%20for%20The%20Yule%20Ball%EF%BC%9F%20%28School%20Life%20Romance%20%EF%BD%9C%20Special%20Eps%29.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=3qjIyaoulOI", label: "Malfoid x Harry | School Life Romance 💘 | EP.01: The Herbology Accident (Draconia Malfoid)", also: ["https://malfoid.duckdns.org/video/Draconia%20Malfoid/2026-11-29%20Malfoid%20x%20Harry%20%EF%BD%9C%20School%20Life%20Romance%20%F0%9F%92%98%20%EF%BD%9C%20EP.01%EF%BC%9A%20The%20Herbology%20Accident%20%28Draconia%20Malfoid%29.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=wJgmIBCGZtU", label: "Malfoid x Harry | School Life Romance 💘 | EP.02: Pinned Against the Wall (Draconia Malfoid)", also: ["https://malfoid.duckdns.org/video/Draconia%20Malfoid/2026-11-29%20Malfoid%20x%20Harry%20%EF%BD%9C%20School%20Life%20Romance%20%F0%9F%92%98%20%EF%BD%9C%20EP.02%EF%BC%9A%20Pinned%20Against%20the%20Wall%20%28Draconia%20Malfoid%29.mp4"]}
   - id: "creator-enchanted-what-ifs"
     title: "Enchanted What Ifs"
     first_name: ""
@@ -4944,7 +4944,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=LdEGIjEqyvA", label: "Malfoid Episode 4 | Running Out of Time", also: ["https://malfoid.duckdns.org/video/Inspo%20%28Slopfacex%29/2026-11-18%20Malfoid%20Episode%204%20%EF%BD%9C%20Running%20Out%20of%20Time.mp4"]}
       - {url: "https://www.youtube.com/watch?v=FeLrM02LAPY", label: "Malfoid Episode 4 | Running Out of Time  #malfoid", also: ["https://malfoid.duckdns.org/video/Inspo%20%28Slopfacex%29/2026-11-18%20Malfoid%20Episode%204%20%EF%BD%9C%20Running%20Out%20of%20Time%20%23malfoid.mp4"]}
       - {url: "https://www.youtube.com/watch?v=55hpPRVPBts", label: "Malfoid Episode 4 | Running Out of Time  #malfoid", also: ["https://malfoid.duckdns.org/video/Inspo%20%28Slopfacex%29/2026-11-19%20Malfoid%20Episode%204%20%EF%BD%9C%20Running%20Out%20of%20Time%20%23malfoid.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=uENakjrgiKI", label: "Malfoid Episode 6 | A Sky of Our Own"}
+      - {url: "https://www.youtube.com/watch?v=uENakjrgiKI", label: "Malfoid Episode 6 | A Sky of Our Own", also: ["https://malfoid.duckdns.org/video/Inspo%20%28Slopfacex%29/2026-11-29%20Malfoid%20Episode%206%20%EF%BD%9C%20A%20Sky%20of%20Our%20Own.mp4"]}
   - id: "creator-j4mbo"
     title: "James Harvey (@J4MBO)"
     first_name: ""
@@ -5013,7 +5013,7 @@ works:
       - {url: "https://rumble.com/embed/v7gc4ak/?pub=13iafn", label: "May we Never Stop Yearning for Malfoid", also: ["https://drive.google.com/file/d/1pekrP1kU7NduBOZgIeKxuul0UcNiY7bw/view?usp=drive_link", "https://malfoid.duckdns.org/video/MadMax%20%28MadMax000%29/2026-11-05%20May%20we%20Never%20Stop%20Yearning%20for%20Malfoid.mp4"]}
       - {url: "https://rumble.com/embed/v7gc4di/?pub=13iafn", label: "Harry Wants Something from Malfoid", also: ["https://drive.google.com/file/d/1PA7dFjQNU2ct-eJfdhRg8kf89qaMrtVW/view?usp=drive_link", "https://malfoid.duckdns.org/video/MadMax%20%28MadMax000%29/2026-11-06%20Harry%20Wants%20Something%20from%20Malfoid.mp4"]}
       - {url: "https://x.com/MadMax_Series/status/2126712034373108137", label: "Draconia Malfoy and Harry Potter - Part 9: Who are you, Malfoy"}
-      - {url: "https://www.youtube.com/watch?v=Q37fmkXkKIk", label: "Ron & Pansy – Part 5: Detention", also: ["https://x.com/MadMax_Series/status/2127075874285482168"]}
+      - {url: "https://www.youtube.com/watch?v=Q37fmkXkKIk", label: "Ron & Pansy – Part 5: Detention", also: ["https://x.com/MadMax_Series/status/2127075874285482168", "https://malfoid.duckdns.org/video/MadMax%20%28MadMax000%29/2026-11-29%20Ron%20%26%20Pansy%20%E2%80%93%20Part%205%EF%BC%9A%20Detention.mp4"]}
   - id: "creator-malfoid-series"
     title: "Malfoid"
     first_name: ""
@@ -5425,7 +5425,7 @@ works:
       - {url: "https://www.instagram.com/reel/Dfzlj2xxu1Y/", label: "memory 29 — the worm", also: ["https://drive.google.com/file/d/11h0MrGR5hXBMW6Y3adz4ssxEOmGdLhn8/view"]}
       - {url: "https://www.instagram.com/reel/Df2PgVzx8NP/", label: "memory 30 — memories", also: ["https://drive.google.com/file/d/1FjB07S2U3s-LqR1tqGvy-GzrzM_NLcJy/view", "https://malfoid.duckdns.org/stories/Amory%20Hale%20%28haleamory%29/2026-11-17%20memory%2030%20%E2%80%94%20memories.mp4"]}
       - {url: "https://www.instagram.com/reel/Df457STRn-B/", label: "memory 31 — not a real one", also: ["https://drive.google.com/file/d/1Abd3glHMFnMoWJWHne55A3KAgx9VFPtt/view", "https://malfoid.duckdns.org/stories/Amory%20Hale%20%28haleamory%29/2026-11-18%20memory%2031%20%E2%80%94%20not%20a%20real%20one.mp4"]}
-      - {url: "https://x.com/haleamory/status/2127062754385141952", label: "memory 41 - the swing"}
+      - {url: "https://x.com/haleamory/status/2127062754385141952", label: "memory 41 - the swing", also: ["https://malfoid.duckdns.org/video/haleamory/2026-11-29%20memory%2041%20-%20the%20swing.mp4"]}
     tags: [youtube, shorts, romance]
   - id: "article-bcwarr-substack-malfoid-commentary"
     title: "Malfoid commentary on Substack (bcwarr)"
@@ -35156,14 +35156,14 @@ works:
       - {url: "https://x.com/RinOkumurakkkk/status/2125433693908980001", label: "Malfoid video, 2026-11-25", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-25%20Malfoid%20video%2C%202026-11-25%20%283%29.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2123982922688409873", label: "Malfoid video, 2026-11-21", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-21%20Malfoid%20video%2C%202026-11-21.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2123237146056085939", label: "Malfoid video, 2026-11-19", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-19%20Malfoid%20video%2C%202026-11-19%20%288%29.mp4"]}
-      - {url: "https://x.com/RinOkumurakkkk/status/2125048963434963097", label: "Malfoid video, 2026-11-24"}
+      - {url: "https://x.com/RinOkumurakkkk/status/2125048963434963097", label: "Malfoid video, 2026-11-24", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-24%20Malfoid%20video%2C%202026-11-24.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2121630931702141000", label: "Malfoid video, 2026-11-14", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-14%20Malfoid%20video%2C%202026-11-14.mp4"]}
-      - {url: "https://x.com/RinOkumurakkkk/status/2125038638740246827", label: "Malfoid video, 2026-11-24"}
+      - {url: "https://x.com/RinOkumurakkkk/status/2125038638740246827", label: "Malfoid video, 2026-11-24", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-24%20Malfoid%20video%2C%202026-11-24%20%282%29.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2124862214922240130", label: "Malfoid video, 2026-11-23", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-23%20Malfoid%20video%2C%202026-11-23%20%283%29.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2124257918702768513", label: "Malfoid video, 2026-11-21", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-21%20Malfoid%20video%2C%202026-11-21%20%283%29.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2123538352116761083", label: "Malfoid video, 2026-11-19", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-19%20Malfoid%20video%2C%202026-11-19%20%282%29.mp4"]}
-      - {url: "https://x.com/RinOkumurakkkk/status/2126822255992668634", label: "Malfoid anime video (#harrypotter #harryxmalfoid), 2026-11-29"}
-      - {url: "https://x.com/RinOkumurakkkk/status/2126746019513708695", label: "Malfoid anime video (#harrypotter #harryxmalfoid), 2026-11-29"}
+      - {url: "https://x.com/RinOkumurakkkk/status/2126822255992668634", label: "Malfoid anime video (#harrypotter #harryxmalfoid), 2026-11-29", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-28%20Malfoid%20anime%20video%20%28%23harrypotter%20%23harryxmalfoid%29%2C%202026-11-29.mp4"]}
+      - {url: "https://x.com/RinOkumurakkkk/status/2126746019513708695", label: "Malfoid anime video (#harrypotter #harryxmalfoid), 2026-11-29", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-28%20Malfoid%20anime%20video%20%28%23harrypotter%20%23harryxmalfoid%29%2C%202026-11-29%20%282%29.mp4"]}
     tags: [video, x]
   - id: "creator-edu-andy24"
     title: "ANDY"
@@ -35185,7 +35185,7 @@ works:
       - {url: "https://x.com/edu_andy24/status/2120225016461631803", label: "Malfoid video, 2026-11-10"}
       - {url: "https://x.com/edu_andy24/status/2117051227490091295", label: "Malfoid video, 2026-11-02", also: ["https://malfoid.duckdns.org/music/ANDY%20%28edu_andy24%29/2026-11-02%20Malfoid%20video%2C%202026-11-02.mp4"]}
       - {url: "https://x.com/edu_andy24/status/2112978055262060891", label: "Malfoid video, 2026-10-21", also: ["https://malfoid.duckdns.org/music/ANDY%20%28edu_andy24%29/2026-10-21%20Malfoid%20video%2C%202026-10-21.mp4"]}
-      - {url: "https://x.com/edu_andy24/status/2124923910101590065", label: "Malfoid video, 2026-11-23"}
+      - {url: "https://x.com/edu_andy24/status/2124923910101590065", label: "Malfoid video, 2026-11-23", also: ["https://malfoid.duckdns.org/music/ANDY%20%28edu_andy24%29/2026-11-23%20Malfoid%20video%2C%202026-11-23.mp4"]}
       - {url: "https://x.com/edu_andy24/status/2122311672626806857", label: "Malfoid video, 2026-11-16", also: ["https://malfoid.duckdns.org/music/ANDY%20%28edu_andy24%29/2026-11-16%20Malfoid%20video%2C%202026-11-16.mp4"]}
       - {url: "https://x.com/edu_andy24/status/2120550168671944790", label: "Malfoid video, 2026-11-11", also: ["https://malfoid.duckdns.org/music/ANDY%20%28edu_andy24%29/2026-11-11%20Malfoid%20video%2C%202026-11-11.mp4"]}
       - {url: "https://x.com/edu_andy24/status/2116291909312446712", label: "Malfoid video, 2026-10-30", also: ["https://malfoid.duckdns.org/music/ANDY%20%28edu_andy24%29/2026-10-30%20Malfoid%20video%2C%202026-10-30.mp4"]}
@@ -35202,7 +35202,7 @@ works:
     added: 2026-11-26
     summary: "Art reveal video on X, posted with #malfoid."
     videos:
-      - {url: "https://x.com/llullabye/status/2125648539027902680", label: "Revealing my art until I become Malfoid"}
+      - {url: "https://x.com/llullabye/status/2125648539027902680", label: "Revealing my art until I become Malfoid", also: ["https://malfoid.duckdns.org/video/llullabye/2026-11-25%20Revealing%20my%20art%20until%20I%20become%20Malfoid.mp4"]}
     tags: [video, x]
   - id: "creator-malfoidsoftware"
     title: "Malfoid Software"
@@ -35214,12 +35214,12 @@ works:
     added: 2026-11-26
     summary: "AI-made Malfoid videos. This clip is from a video in progress."
     videos:
-      - {url: "https://x.com/MalfoidSoftware/status/2126507994712265103", label: "Malfoid video, 2026-11-28"}
-      - {url: "https://x.com/MalfoidSoftware/status/2126303233853333838", label: "Malfoid video, 2026-11-27 (clip from Walking a mile)"}
-      - {url: "https://x.com/MalfoidSoftware/status/2125737319189901730", label: "Walking a mile in one another's shoes (clip from the next Malfoid video)"}
+      - {url: "https://x.com/MalfoidSoftware/status/2126507994712265103", label: "Malfoid video, 2026-11-28", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-28%20Malfoid%20video%2C%202026-11-28.mp4"]}
+      - {url: "https://x.com/MalfoidSoftware/status/2126303233853333838", label: "Malfoid video, 2026-11-27 (clip from Walking a mile)", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-27%20Malfoid%20video%2C%202026-11-27%20%28clip%20from%20Walking%20a%20mile%29.mp4"]}
+      - {url: "https://x.com/MalfoidSoftware/status/2125737319189901730", label: "Walking a mile in one another's shoes (clip from the next Malfoid video)", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-25%20Walking%20a%20mile%20in%20one%20another%27s%20shoes%20%28clip%20from%20the%20next%20Malfoid%20video%29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2120534808606458072", label: "Malfoid video, 2026-11-11", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-11%20Malfoid%20video%2C%202026-11-11%20%282%29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2114037591041269967", label: "Malfoid video, 2026-10-24", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-24%20Malfoid%20video%2C%202026-10-24.mp4"]}
-      - {url: "https://x.com/MalfoidSoftware/status/2124532249324388759", label: "Malfoid video, 2026-11-22"}
+      - {url: "https://x.com/MalfoidSoftware/status/2124532249324388759", label: "Malfoid video, 2026-11-22", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-22%20Malfoid%20video%2C%202026-11-22.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2122032372233191434", label: "Malfoid video, 2026-11-15", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-15%20Malfoid%20video%2C%202026-11-15.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2124265244847427666", label: "Malfoid video, 2026-11-21", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-21%20Malfoid%20video%2C%202026-11-21.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2112357093139448200", label: "Malfoid video, 2026-10-20", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-20%20Malfoid%20video%2C%202026-10-20.mp4"]}
@@ -35241,7 +35241,7 @@ works:
       - {url: "https://x.com/MalfoidSoftware/status/2117778936554021204", label: "Malfoid video, 2026-11-04", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-04%20Malfoid%20video%2C%202026-11-04%20%282%29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2115953239996633359", label: "Malfoid video, 2026-10-29", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-29%20Malfoid%20video%2C%202026-10-29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2123615497505939551", label: "Malfoid video, 2026-11-20", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-20%20Malfoid%20video%2C%202026-11-20.mp4"]}
-      - {url: "https://x.com/MalfoidSoftware/status/2124299395097325744", label: "Malfoid video, 2026-11-22"}
+      - {url: "https://x.com/MalfoidSoftware/status/2124299395097325744", label: "Malfoid video, 2026-11-22", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-22%20Malfoid%20video%2C%202026-11-22%20%282%29.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2117329733990174747", label: "Malfoid video, 2026-11-02", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-02%20Malfoid%20video%2C%202026-11-02.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2116578272569897430", label: "Malfoid video, 2026-10-31", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-31%20Malfoid%20video%2C%202026-10-31.mp4"]}
       - {url: "https://x.com/MalfoidSoftware/status/2110875123091673181", label: "Malfoid video, 2026-10-15", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-15%20Malfoid%20video%2C%202026-10-15%20%282%29.mp4"]}
@@ -35399,7 +35399,7 @@ works:
     added: 2026-11-28
     summary: "Fan-made Draconia Malfoy films on X, including the Multiverse of Malevolent Malfunctions."
     videos:
-      - {url: "https://x.com/hogwashXaccount/status/2126607216396624104", label: "Draconia Malfoy and the Multiverse of Malevolent Malfunctions (fan film)"}
+      - {url: "https://x.com/hogwashXaccount/status/2126607216396624104", label: "Draconia Malfoy and the Multiverse of Malevolent Malfunctions (fan film)", also: ["https://malfoid.duckdns.org/video/hogwashXaccount/2026-11-28%20Draconia%20Malfoy%20and%20the%20Multiverse%20of%20Malevolent%20Malfunctions%20%28fan%20film%29.mp4"]}
     tags: [video, x, fan-film]
   - id: "creator-shinya-manyu"
     title: "深夜漫遊放送"
@@ -35411,7 +35411,7 @@ works:
     added: 2026-11-28
     summary: "Malfoid video on X by shinya_manyu."
     videos:
-      - {url: "https://x.com/shinya_manyu/status/2126612711245299914", label: "Our first winter together at Hogwarts"}
+      - {url: "https://x.com/shinya_manyu/status/2126612711245299914", label: "Our first winter together at Hogwarts", also: ["https://malfoid.duckdns.org/video/shinya_manyu/2026-11-28%20Our%20first%20winter%20together%20at%20Hogwarts.mp4"]}
     tags: [video, x]
   - id: "creator-highstakestory"
     title: "HighStakeStories"
@@ -35423,7 +35423,7 @@ works:
     added: 2026-11-28
     summary: "Malfoid clips on X by HighStakeStories, including a dance clip."
     videos:
-      - {url: "https://x.com/HighStakeStory/status/2126321742402789548", label: "Dance clip, 2026-11-27"}
+      - {url: "https://x.com/HighStakeStory/status/2126321742402789548", label: "Dance clip, 2026-11-27", also: ["https://malfoid.duckdns.org/video/HighStakeStory/2026-11-27%20Dance%20clip%2C%202026-11-27.mp4"]}
     tags: [video, x]
   - id: "creator-anigirl-draconia"
     title: "Anigirl Draconia"
@@ -35435,10 +35435,10 @@ works:
     added: 2026-11-28
     summary: "Short Draconia and Harry clips on X by Anigirl Draconia."
     videos:
-      - {url: "https://x.com/AnigirlDraconia/status/2126441042459422960", label: "Draconia and Harry are trying to hide their love, 2026-11-27"}
-      - {url: "https://x.com/AnigirlDraconia/status/2126390002611519975", label: "Harry Potter and Draconia Malfoy becoming even closer, 2026-11-27"}
-      - {url: "https://x.com/AnigirlDraconia/status/2127165252534174015", label: "Harry & Draconia, Hospital Wing #Malfoid"}
-      - {url: "https://x.com/AnigirlDraconia/status/2127049598636023830", label: "Snow war between Draconia #Malfoid and #HarryPotter"}
+      - {url: "https://x.com/AnigirlDraconia/status/2126441042459422960", label: "Draconia and Harry are trying to hide their love, 2026-11-27", also: ["https://malfoid.duckdns.org/video/AnigirlDraconia/2026-11-27%20Draconia%20and%20Harry%20are%20trying%20to%20hide%20their%20love%2C%202026-11-27.mp4"]}
+      - {url: "https://x.com/AnigirlDraconia/status/2126390002611519975", label: "Harry Potter and Draconia Malfoy becoming even closer, 2026-11-27", also: ["https://malfoid.duckdns.org/video/AnigirlDraconia/2026-11-27%20Harry%20Potter%20and%20Draconia%20Malfoy%20becoming%20even%20closer%2C%202026-11-27.mp4"]}
+      - {url: "https://x.com/AnigirlDraconia/status/2127165252534174015", label: "Harry & Draconia, Hospital Wing #Malfoid", also: ["https://malfoid.duckdns.org/video/AnigirlDraconia/2026-11-29%20Harry%20%26%20Draconia%2C%20Hospital%20Wing%20%23Malfoid.mp4"]}
+      - {url: "https://x.com/AnigirlDraconia/status/2127049598636023830", label: "Snow war between Draconia #Malfoid and #HarryPotter", also: ["https://malfoid.duckdns.org/video/AnigirlDraconia/2026-11-29%20Snow%20war%20between%20Draconia%20%23Malfoid%20and%20%23HarryPotter.mp4"]}
     tags: [video, x]
   - id: "creator-lohvo"
     title: "Shiv"
@@ -35450,8 +35450,8 @@ works:
     added: 2026-11-28
     summary: "Short Malfoid clips on X by Shiv (@Lohvo_)."
     videos:
-      - {url: "https://x.com/Lohvo_/status/2126496297448337776", label: "Malfoid video, 2026-11-28"}
-      - {url: "https://x.com/Lohvo_/status/2126405703468515381", label: "Malfoid video, 2026-11-27"}
+      - {url: "https://x.com/Lohvo_/status/2126496297448337776", label: "Malfoid video, 2026-11-28", also: ["https://malfoid.duckdns.org/video/Lohvo_/2026-11-28%20Malfoid%20video%2C%202026-11-28.mp4"]}
+      - {url: "https://x.com/Lohvo_/status/2126405703468515381", label: "Malfoid video, 2026-11-27", also: ["https://malfoid.duckdns.org/video/Lohvo_/2026-11-27%20Malfoid%20video%2C%202026-11-27.mp4"]}
     tags: [video, x]
   - id: "creator-kookey-studio"
     title: "Kookey Studio"
@@ -35463,7 +35463,7 @@ works:
     added: 2026-11-30
     summary: "Short Malfoid clips by Kookey Studio, on YouTube and X."
     videos:
-      - {url: "https://www.youtube.com/watch?v=gROhYox0EFc", label: "Malfoid Don't Want To Be Left Alone!", also: ["https://x.com/Kookey_69/status/2126942834699989426"]}
+      - {url: "https://www.youtube.com/watch?v=gROhYox0EFc", label: "Malfoid Don't Want To Be Left Alone!", also: ["https://x.com/Kookey_69/status/2126942834699989426", "https://malfoid.duckdns.org/video/Kookey%20Studio%20%28Kookey_69%29/2026-11-29%20Malfoid%20Don%27t%20Want%20To%20Be%20Left%20Alone%21.mp4"]}
     tags: [video, x]
   - id: "creator-callmebeckley"
     title: "Beckley"
@@ -35487,7 +35487,7 @@ works:
     added: 2026-11-30
     summary: "AI-generated Malfoid scene on X by Martix (LolityMartin)."
     videos:
-      - {url: "https://x.com/LolityMartin/status/2126992952777924696", label: "AI scene 2, Harry and Draconia arguing, 2026-11-29"}
+      - {url: "https://x.com/LolityMartin/status/2126992952777924696", label: "AI scene 2, Harry and Draconia arguing, 2026-11-29", also: ["https://malfoid.duckdns.org/video/LolityMartin/2026-11-29%20AI%20scene%202%2C%20Harry%20and%20Draconia%20arguing%2C%202026-11-29.mp4"]}
     tags: [video, x]
   - id: "creator-bebop-xx"
     title: "Ryan Theodorou"
