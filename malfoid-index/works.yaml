@@ -1441,6 +1441,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=yz_W05Hds44", label: "Malfoid Learns She Can’t Have Children", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-14%20Malfoid%20Learns%20She%20Can%E2%80%99t%20Have%20Children.mp4"]}
       - {url: "https://www.youtube.com/watch?v=n6FYt5zcm6M", label: "Malifoid Fixes Harry Potter (Here's Why)", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-13%20Malifoid%20Fixes%20Harry%20Potter%20%28Here%27s%20Why%29.mp4"]}
       - {url: "https://www.youtube.com/watch?v=YtzvRU3X59U", label: "Malfoid And Harry Potter: Witch Hunter Arc", also: ["https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-17%20Malfoid%20And%20Harry%20Potter%EF%BC%9A%20Witch%20Hunter%20Arc.mp4"]}
+      - {url: "https://x.com/MalfoidSoftware/status/2127087701790802233", label: "Harry talks about Malfoid and Neville with Ginny"}
     added: 2026-11-08
     summary: "Malfoid Software on X and YouTube, with 12 videos on the channel and a Patreon for support."
     tags: [youtube, patreon, x]
@@ -1880,6 +1881,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=Hcr1k2DZnUg", label: "PROJECT MALFOID REBORN - Announcement", also: ["https://malfoid.duckdns.org/video/Project%20Malfoid%20%28projectmalfoid%29/2026-11-14%20PROJECT%20MALFOID%20REBORN%20-%20Announcement.mp4"]}
       - {url: "https://www.youtube.com/watch?v=li_5kWm0CWY", label: "PROJECT MALFOID - FREE Teaser", also: ["https://malfoid.duckdns.org/video/Project%20Malfoid%20%28projectmalfoid%29/2026-11-04%20PROJECT%20MALFOID%20-%20FREE%20Teaser.mp4"]}
       - {url: "https://www.youtube.com/watch?v=-iQoW9f837U", label: "PROJECT MALFOID - BOOK 1", also: ["https://malfoid.duckdns.org/video/Project%20Malfoid%20%28projectmalfoid%29/2026-11-16%20PROJECT%20MALFOID%20-%20BOOK%201.mp4", "https://x.com/projectmalfoid/status/2122443270131253540"]}
+      - {url: "https://x.com/projectmalfoid/status/2126788931685433713", label: "PROJECT MALFOID - BOOK 2 TRAILER"}
     tags: [video, compilation, x, youtube]
   - id: "creator-malfoveil"
     thumb: "https://i.ytimg.com/vi/zxSyvt4wl78/hqdefault.jpg"
@@ -2253,6 +2255,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=WRj-kosCpUg", label: "Malfoid Won't Admit It — Episode 3", also: ["https://malfoid.duckdns.org/video/Zey%20%28ZeyHashimoto%29/2026-10-28%20Malfoid%20Won%27t%20Admit%20It%20%E2%80%94%20Episode%203.mp4"]}
       - {url: "https://www.youtube.com/watch?v=bMwDafoW6Ts", label: "Malfoid Won't Admit It — Episode 4", also: ["https://malfoid.duckdns.org/video/Zey%20%28ZeyHashimoto%29/2026-11-05%20Malfoid%20Won%27t%20Admit%20It%20%E2%80%94%20Episode%204.mp4"]}
       - {url: "https://www.youtube.com/watch?v=NgN3rxn1nz8", label: "Malfoid Won't Admit It — Episode 5", also: ["https://malfoid.duckdns.org/video/Zey%20%28ZeyHashimoto%29/2026-11-11%20Malfoid%20Won%27t%20Admit%20It%20%E2%80%94%20Episode%205.mp4"]}
+      - {url: "https://x.com/ZeyHashimoto/status/2126731384941064245", label: "What if she was a bully? #Malfoid"}
     tags: [video, series, episodes, ai-generated, x, youtube]
   - id: "creator-jinartworth"
     title: "Jin"
@@ -4252,6 +4255,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=AEWyBgP5ltI", label: "[Malfoid] Female Malfoy anime EP.", also: ["https://malfoid.duckdns.org/video/CatG%20%28%EC%BA%A3%EC%A5%90%29/2026-10-12%20%5BMalfoid%5D%20Female%20Malfoy%20anime%20EP.mp4"]}
       - {url: "https://www.youtube.com/watch?v=pM2fkcGKGtE", label: "Malfoid: \"Potter merch is worth at least $67,000.\"", also: ["https://malfoid.duckdns.org/video/CatG%20%28%EC%BA%A3%EC%A5%90%29/2026-11-18%20Malfoid%EF%BC%9A%20%EF%BC%82Potter%20merch%20is%20worth%20at%20least%20%2467%2C000.%EF%BC%82.mp4"]}
       - {url: "https://malfoid.duckdns.org/video/CatG%20%28%EC%BA%A3%EC%A5%90%29/2026-11-17%20%5BMalfoid%5D%20The%20Philosopher%E2%80%99s%20Stone%20MV.mp4", label: "[Malfoid] The Philosopher’s Stone MV", also: ["ignored: https://www.youtube.com/watch?v=4r2vSaY6Zk0"]}
+      - {url: "https://x.com/CatG5835/status/2126905864246468983", label: "Malfoid Side Story | Selling Potter Merch: Final Episode"}
     tags: [animation, video, youtube, x]
   - id: "game-night-of-the-zomfoids"
     title: "Night of the Zomfoids"
@@ -5008,6 +5012,8 @@ works:
       - {url: "https://www.youtube.com/watch?v=Fb0bp8yc7HQ", label: "Hermione is getting jealous of Malfoid", also: ["https://malfoid.duckdns.org/video/MadMax%20%28MadMax000%29/2026-10-13%20Hermione%20is%20getting%20jealous%20of%20Malfoid.mp4"]}
       - {url: "https://rumble.com/embed/v7gc4ak/?pub=13iafn", label: "May we Never Stop Yearning for Malfoid", also: ["https://drive.google.com/file/d/1pekrP1kU7NduBOZgIeKxuul0UcNiY7bw/view?usp=drive_link", "https://malfoid.duckdns.org/video/MadMax%20%28MadMax000%29/2026-11-05%20May%20we%20Never%20Stop%20Yearning%20for%20Malfoid.mp4"]}
       - {url: "https://rumble.com/embed/v7gc4di/?pub=13iafn", label: "Harry Wants Something from Malfoid", also: ["https://drive.google.com/file/d/1PA7dFjQNU2ct-eJfdhRg8kf89qaMrtVW/view?usp=drive_link", "https://malfoid.duckdns.org/video/MadMax%20%28MadMax000%29/2026-11-06%20Harry%20Wants%20Something%20from%20Malfoid.mp4"]}
+      - {url: "https://x.com/MadMax_Series/status/2126712034373108137", label: "Draconia Malfoy and Harry Potter - Part 9: Who are you, Malfoy"}
+      - {url: "https://www.youtube.com/watch?v=Q37fmkXkKIk", label: "Ron & Pansy – Part 5: Detention", also: ["https://x.com/MadMax_Series/status/2127075874285482168"]}
   - id: "creator-malfoid-series"
     title: "Malfoid"
     first_name: ""
@@ -5419,6 +5425,7 @@ works:
       - {url: "https://www.instagram.com/reel/Dfzlj2xxu1Y/", label: "memory 29 — the worm", also: ["https://drive.google.com/file/d/11h0MrGR5hXBMW6Y3adz4ssxEOmGdLhn8/view"]}
       - {url: "https://www.instagram.com/reel/Df2PgVzx8NP/", label: "memory 30 — memories", also: ["https://drive.google.com/file/d/1FjB07S2U3s-LqR1tqGvy-GzrzM_NLcJy/view", "https://malfoid.duckdns.org/stories/Amory%20Hale%20%28haleamory%29/2026-11-17%20memory%2030%20%E2%80%94%20memories.mp4"]}
       - {url: "https://www.instagram.com/reel/Df457STRn-B/", label: "memory 31 — not a real one", also: ["https://drive.google.com/file/d/1Abd3glHMFnMoWJWHne55A3KAgx9VFPtt/view", "https://malfoid.duckdns.org/stories/Amory%20Hale%20%28haleamory%29/2026-11-18%20memory%2031%20%E2%80%94%20not%20a%20real%20one.mp4"]}
+      - {url: "https://x.com/haleamory/status/2127062754385141952", label: "memory 41 - the swing"}
     tags: [youtube, shorts, romance]
   - id: "article-bcwarr-substack-malfoid-commentary"
     title: "Malfoid commentary on Substack (bcwarr)"
@@ -35155,6 +35162,8 @@ works:
       - {url: "https://x.com/RinOkumurakkkk/status/2124862214922240130", label: "Malfoid video, 2026-11-23", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-23%20Malfoid%20video%2C%202026-11-23%20%283%29.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2124257918702768513", label: "Malfoid video, 2026-11-21", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-21%20Malfoid%20video%2C%202026-11-21%20%283%29.mp4"]}
       - {url: "https://x.com/RinOkumurakkkk/status/2123538352116761083", label: "Malfoid video, 2026-11-19", also: ["https://malfoid.duckdns.org/video/RinOkumurakkkk/2026-11-19%20Malfoid%20video%2C%202026-11-19%20%282%29.mp4"]}
+      - {url: "https://x.com/RinOkumurakkkk/status/2126822255992668634", label: "Malfoid anime video (#harrypotter #harryxmalfoid), 2026-11-29"}
+      - {url: "https://x.com/RinOkumurakkkk/status/2126746019513708695", label: "Malfoid anime video (#harrypotter #harryxmalfoid), 2026-11-29"}
     tags: [video, x]
   - id: "creator-edu-andy24"
     title: "ANDY"
@@ -35428,6 +35437,8 @@ works:
     videos:
       - {url: "https://x.com/AnigirlDraconia/status/2126441042459422960", label: "Draconia and Harry are trying to hide their love, 2026-11-27"}
       - {url: "https://x.com/AnigirlDraconia/status/2126390002611519975", label: "Harry Potter and Draconia Malfoy becoming even closer, 2026-11-27"}
+      - {url: "https://x.com/AnigirlDraconia/status/2127165252534174015", label: "Harry & Draconia, Hospital Wing #Malfoid"}
+      - {url: "https://x.com/AnigirlDraconia/status/2127049598636023830", label: "Snow war between Draconia #Malfoid and #HarryPotter"}
     tags: [video, x]
   - id: "creator-lohvo"
     title: "Shiv"
@@ -35441,4 +35452,64 @@ works:
     videos:
       - {url: "https://x.com/Lohvo_/status/2126496297448337776", label: "Malfoid video, 2026-11-28"}
       - {url: "https://x.com/Lohvo_/status/2126405703468515381", label: "Malfoid video, 2026-11-27"}
+    tags: [video, x]
+  - id: "creator-kookey-studio"
+    title: "Kookey Studio"
+    first_name: ""
+    kind: [creator, video]
+    creator: "Kookey Studio (@Kookey_69)"
+    url: "https://x.com/Kookey_69"
+    language: "English"
+    added: 2026-11-30
+    summary: "Short Malfoid clips by Kookey Studio, on YouTube and X."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=gROhYox0EFc", label: "Malfoid Don't Want To Be Left Alone!", also: ["https://x.com/Kookey_69/status/2126942834699989426"]}
+    tags: [video, x]
+  - id: "creator-callmebeckley"
+    title: "Beckley"
+    first_name: ""
+    kind: [creator, video]
+    creator: "Beckley (@callmeBeckley)"
+    url: "https://x.com/callmeBeckley"
+    language: "English"
+    added: 2026-11-30
+    summary: "Short Malfoid clip on X by callmeBeckley."
+    videos:
+      - {url: "https://x.com/callmeBeckley/status/2127042495678759397", label: "Malfoid got her first Christmas present from Potter, 2026-11-29"}
+    tags: [video, x]
+  - id: "creator-lolitymartin"
+    title: "Martix"
+    first_name: ""
+    kind: [creator, video]
+    creator: "Martix (@LolityMartin)"
+    url: "https://x.com/LolityMartin"
+    language: "English"
+    added: 2026-11-30
+    summary: "AI-generated Malfoid scene on X by Martix (LolityMartin)."
+    videos:
+      - {url: "https://x.com/LolityMartin/status/2126992952777924696", label: "AI scene 2, Harry and Draconia arguing, 2026-11-29"}
+    tags: [video, x]
+  - id: "creator-bebop-xx"
+    title: "Ryan Theodorou"
+    first_name: ""
+    kind: [creator, video]
+    creator: "Ryan Theodorou (@Bebop_XX)"
+    url: "https://x.com/Bebop_XX"
+    language: "English"
+    added: 2026-11-30
+    summary: "Malfoid intro clip on X by Ryan Theodorou (Bebop_XX)."
+    videos:
+      - {url: "https://x.com/Bebop_XX/status/2127265034921533796", label: "Priori Incantatem - Intro, 2026-11-30"}
+    tags: [video, x]
+  - id: "creator-andrio-rio"
+    title: "Andrio Pratama"
+    first_name: ""
+    kind: [creator, video]
+    creator: "Andrio Pratama (@Andrio_Rio)"
+    url: "https://x.com/Andrio_Rio"
+    language: "English"
+    added: 2026-11-30
+    summary: "Malfoy/Malfoid multiverse AI series on X by Andrio Pratama."
+    videos:
+      - {url: "https://x.com/Andrio_Rio/status/2126900659895283827", label: "Malfoy/Malfoid multiverse of madness, episode"}
     tags: [video, x]
