@@ -1677,6 +1677,9 @@ works:
       - {url: "https://www.youtube.com/watch?v=yITj1RHFKAc", label: "Say You Don't Know Me | A Malfoy Manor Duet", also: ["https://malfoid.duckdns.org/video/Zandran/2026-11-19%20Say%20You%20Don%27t%20Know%20Me%20%EF%BD%9C%20A%20Malfoy%20Manor%20Duet.mp4"]}
       - {url: "https://www.youtube.com/watch?v=nJg8CF406CA", label: "Catch the Snitch, Not Feelings | A Quidditch Pep-Talk Gone Wrong", also: ["https://malfoid.duckdns.org/video/Zandran/2026-11-19%20Catch%20the%20Snitch%2C%20Not%20Feelings%20%EF%BD%9C%20A%20Quidditch%20Pep-Talk%20Gone%20Wrong.mp4"]}
       - {url: "https://www.youtube.com/watch?v=ve3HAbHgTUk", label: "Where the Rules Fell Out | A Night Heist", also: ["https://malfoid.duckdns.org/video/Zandran/2026-11-19%20Where%20the%20Rules%20Fell%20Out%20%EF%BD%9C%20A%20Night%20Heist.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=RE92gaAGjSw", label: "We Never Got to Meet Her"}
+      - {url: "https://www.youtube.com/watch?v=ECBT9lxDR3k", label: "It's Not a Date (It's a Rematch)"}
+      - {url: "https://www.youtube.com/watch?v=8J7QRUbwKx0", label: "That's My Boy"}
     tags: [music, video, x, youtube]
   - id: "video-foyege-malfoy-story"
     thumb: "https://i.ytimg.com/vi/Waim1H0GR_A/hqdefault.jpg"
@@ -3804,6 +3807,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=G6ROTk93ccs", label: "Malfoy Won't Be Honest Ep.27: What Did You Do with My Face? (English Dub)", also: ["https://malfoid.duckdns.org/video/Karma%20Moe%20-%20%E8%87%AA%E6%A5%AD%E8%87%AA%E8%90%8C%20%28zerozakiyamo%29/2026-11-19%20Malfoy%20Won%27t%20Be%20Honest%20Ep.27%EF%BC%9A%20What%20Did%20You%20Do%20with%20My%20Face%EF%BC%9F%20%28English%20Dub%29.mp4"]}
       - {url: "https://www.youtube.com/watch?v=5YKfEGMUgP0", label: "\"A very consistent printing error.\" Malfoy 📒 | The Quibbler Extra #malfoy #malfoid", also: ["https://malfoid.duckdns.org/video/Karma%20Moe%20-%20%E8%87%AA%E6%A5%AD%E8%87%AA%E8%90%8C%20%28zerozakiyamo%29/2026-11-19%20%EF%BC%82A%20very%20consistent%20printing%20error.%EF%BC%82%20Malfoy%20%F0%9F%93%92%20%EF%BD%9C%20The%20Quibbler%20Extra%20%23malfoy%20%23malfoid.mp4"]}
       - {url: "https://www.youtube.com/watch?v=HaFQxx_0T9Q", label: "\"That was not helping. That was lending.\" Crabbe 🧥 | The Quibbler Extra #malfoy #malfoid", also: ["https://malfoid.duckdns.org/video/Karma%20Moe%20-%20%E8%87%AA%E6%A5%AD%E8%87%AA%E8%90%8C%20%28zerozakiyamo%29/2026-11-19%20%EF%BC%82That%20was%20not%20helping.%20That%20was%20lending.%EF%BC%82%20Crabbe%20%F0%9F%A7%A5%20%EF%BD%9C%20The%20Quibbler%20Extra%20%23malfoy%20%23malfoid.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=0stCSLSvRg8", label: "Malfoy Won't Be Honest Ep.1-15: The Complete English Dub (Full Collection)"}
     items:
       - title: "TS Malfoy: neat right to the knot (AI art)"
         url: "https://x.com/zerozakiyamo/status/2125892829444784418"
@@ -4692,6 +4696,9 @@ works:
       - {url: "https://www.youtube.com/watch?v=MLUEhfLQqVc", label: "[Full] Malfoid x Harry Potter | foyege part 4 & part 5 fanmade final release", also: ["https://malfoid.duckdns.org/video/Draconia%20Malfoid/2026-11-10%20%5BFull%5D%20Malfoid%20x%20Harry%20Potter%20%EF%BD%9C%20foyege%20part%204%20%26%20part%205%20fanmade%20final%20release.mp4"]}
       - {url: "https://www.youtube.com/watch?v=dC5Adm1uv-w", label: "Draconia Malfoid x Harry Potter: Spring With Me", also: ["https://malfoid.duckdns.org/video/Draconia%20Malfoid/2026-11-09%20Draconia%20Malfoid%20x%20Harry%20Potter%EF%BC%9A%20Spring%20With%20Me.mp4"]}
       - {url: "https://www.youtube.com/watch?v=RRonPgbTe1s", label: "Draconia Malfoid: The Movie Love Story | foyege part 4 & part 5", also: ["https://malfoid.duckdns.org/video/Draconia%20Malfoid/2026-11-08%20Draconia%20Malfoid%EF%BC%9A%20The%20Movie%20Love%20Story%20%EF%BD%9C%20foyege%20part%204%20%26%20part%205.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=iCX53zV2Yvs", label: "Malfoid x Ginny x Chang - Who Will He Choose for The Yule Ball? (School Life Romance | Special Eps)"}
+      - {url: "https://www.youtube.com/watch?v=3qjIyaoulOI", label: "Malfoid x Harry | School Life Romance 💘 | EP.01: The Herbology Accident (Draconia Malfoid)"}
+      - {url: "https://www.youtube.com/watch?v=wJgmIBCGZtU", label: "Malfoid x Harry | School Life Romance 💘 | EP.02: Pinned Against the Wall (Draconia Malfoid)"}
   - id: "creator-enchanted-what-ifs"
     title: "Enchanted What Ifs"
     first_name: ""
@@ -4933,6 +4940,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=LdEGIjEqyvA", label: "Malfoid Episode 4 | Running Out of Time", also: ["https://malfoid.duckdns.org/video/Inspo%20%28Slopfacex%29/2026-11-18%20Malfoid%20Episode%204%20%EF%BD%9C%20Running%20Out%20of%20Time.mp4"]}
       - {url: "https://www.youtube.com/watch?v=FeLrM02LAPY", label: "Malfoid Episode 4 | Running Out of Time  #malfoid", also: ["https://malfoid.duckdns.org/video/Inspo%20%28Slopfacex%29/2026-11-18%20Malfoid%20Episode%204%20%EF%BD%9C%20Running%20Out%20of%20Time%20%23malfoid.mp4"]}
       - {url: "https://www.youtube.com/watch?v=55hpPRVPBts", label: "Malfoid Episode 4 | Running Out of Time  #malfoid", also: ["https://malfoid.duckdns.org/video/Inspo%20%28Slopfacex%29/2026-11-19%20Malfoid%20Episode%204%20%EF%BD%9C%20Running%20Out%20of%20Time%20%23malfoid.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=uENakjrgiKI", label: "Malfoid Episode 6 | A Sky of Our Own"}
   - id: "creator-j4mbo"
     title: "James Harvey (@J4MBO)"
     first_name: ""
@@ -8289,6 +8297,28 @@ works:
     language: "English"
     added: 2026-11-30
     summary: "Malfoid video on YouTube by The Restricted Shelf."
+    tags: [video, youtube]
+  - id: "video-yt-JlCImS1jGo0"
+    title: "THE ENEMY I FELL FOR – EPISODE 1 | Harry × Draconia Malfoy"
+    first_name: ""
+    kind: video
+    creator: "Hidden Potter"
+    url: "https://www.youtube.com/watch?v=JlCImS1jGo0"
+    embed: "https://www.youtube.com/watch?v=JlCImS1jGo0"
+    language: "English"
+    added: 2026-11-30
+    summary: "Malfoid video on YouTube by Hidden Potter."
+    tags: [video, youtube]
+  - id: "video-yt-ADinza7It2M"
+    title: "Draconia Malfoy and the Secret Her Family Buried | Harry Potter Anime | SCAR & SILVER Ep. 2"
+    first_name: ""
+    kind: video
+    creator: "SCAR & SILVER"
+    url: "https://www.youtube.com/watch?v=ADinza7It2M"
+    embed: "https://www.youtube.com/watch?v=ADinza7It2M"
+    language: "English"
+    added: 2026-11-30
+    summary: "Malfoid video on YouTube by SCAR & SILVER."
     tags: [video, youtube]
   - id: "video-yt-gSVQBD2K6Xs"
     title: "What If Harry Was Reborn as Draco Malfoy With All His Memories?"
