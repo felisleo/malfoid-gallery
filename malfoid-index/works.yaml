@@ -8004,6 +8004,17 @@ works:
     added: 2026-11-22
     summary: "Malfoid video on YouTube by Aryaflix."
     tags: [video, youtube]
+  - id: "video-yt-n7UwpKtGDng"
+    title: "MALFOID: A Brief History of Magical Indiscretions part 7 | Malfoy x Harry | Malfoy x Harry Potter |"
+    first_name: ""
+    kind: video
+    creator: "Aryaflix"
+    url: "https://www.youtube.com/watch?v=n7UwpKtGDng"
+    embed: "https://www.youtube.com/watch?v=n7UwpKtGDng"
+    language: "English"
+    added: 2026-11-30
+    summary: "Malfoid video on YouTube by Aryaflix."
+    tags: [video, youtube]
   - id: "video-yt-jABFpZCCjq0"
     title: "Malfoid - Zero Out | Cyberpunk Anime Music Video"
     first_name: ""
@@ -8255,6 +8266,28 @@ works:
     embed: "https://www.youtube.com/watch?v=dQjSx_3oaQc"
     language: "English"
     added: 2026-11-22
+    summary: "Malfoid video on YouTube by The Restricted Shelf."
+    tags: [video, youtube]
+  - id: "video-yt-7EK6dleWT8o"
+    title: "Chapter 31 P1 | The Villainess Malfoy [Podfic]"
+    first_name: ""
+    kind: video
+    creator: "The Restricted Shelf"
+    url: "https://www.youtube.com/watch?v=7EK6dleWT8o"
+    embed: "https://www.youtube.com/watch?v=7EK6dleWT8o"
+    language: "English"
+    added: 2026-11-30
+    summary: "Malfoid video on YouTube by The Restricted Shelf."
+    tags: [video, youtube]
+  - id: "video-yt-TyqZuHyuHpA"
+    title: "Chapter 31 P2 | The Villainess Malfoy [Podfic]"
+    first_name: ""
+    kind: video
+    creator: "The Restricted Shelf"
+    url: "https://www.youtube.com/watch?v=TyqZuHyuHpA"
+    embed: "https://www.youtube.com/watch?v=TyqZuHyuHpA"
+    language: "English"
+    added: 2026-11-30
     summary: "Malfoid video on YouTube by The Restricted Shelf."
     tags: [video, youtube]
   - id: "video-yt-gSVQBD2K6Xs"
