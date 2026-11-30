@@ -27,7 +27,7 @@ entries:
     input: "input/2026-11-03-christmas-1.yaml"
     image: "images/2026-11-03-christmas-1.jpg"
     planned: 2026-11-30
-    posted:
+    posted: {date: 2026-11-30, x: "https://x.com/rhedak1/status/2127170821445873683"}
   - id: "2026-11-03-christmas-2"
     title: "Hot cocoa by the fireplace"
     created: 2026-11-03
