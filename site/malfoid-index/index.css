@@ -9,12 +9,24 @@
 .partners { flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 5px; font-size: 13px; text-align: right; }
 .partners-label { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--silver-2); }
 .partners a { display: inline-flex; align-items: center; gap: 7px; color: var(--silver); text-decoration: none; }
+.partners a { position: relative; }
 .partners a:hover { color: #8ff0c8; text-decoration: underline; }
+/* Tooltip: shows on hover and keyboard focus, below the link */
+.partners a::after {
+  content: attr(data-tip); position: absolute; top: calc(100% + 8px); right: 0; z-index: 20;
+  width: max-content; max-width: 240px; padding: 7px 10px; border-radius: 8px;
+  background: var(--panel); border: 1px solid var(--line-2); color: var(--silver);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .45); font-size: 12.5px; line-height: 1.4; text-align: left; white-space: normal;
+  opacity: 0; visibility: hidden; transform: translateY(-3px); transition: opacity .15s, transform .15s, visibility .15s; pointer-events: none;
+}
+.partners a:hover::after, .partners a:focus-visible::after { opacity: 1; visibility: visible; transform: none; }
 .partners img { width: 16px; height: 16px; border-radius: 3px; }
 .partners .pm { display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 3px; background: var(--emerald-deep); color: #effff8; font-size: 8.5px; font-weight: 700; }
 @media (max-width: 640px) {
   .partners { flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 14px; text-align: center; }
   .partners-label { flex-basis: 100%; }
+  .partners a::after { right: auto; left: 50%; transform: translate(-50%, -3px); }
+  .partners a:hover::after, .partners a:focus-visible::after { transform: translate(-50%, 0); }
 }
 
 .index-intro { margin: 18px 0 8px; padding: 0; border-radius: var(--radius); background: var(--panel); border: 1px solid var(--line); }
