@@ -35375,11 +35375,8 @@ works:
     added: 2026-11-26
     summary: "Audiobook and visual-novel readings of The Villainess Malfoy (the 2020 story), in chapters, with the author's approval as the user checked."
     videos:
-      - {url: "https://www.youtube.com/watch?v=lLeK23LEz80", label: "Harry Kisses Malfoy's Ring | The Villainess Malfoy Ch. 41 | Malfoid Audiobook/Visual Novel", also: ["https://malfoid.duckdns.org/stories/Moonquill%20Theater/2026-11-25%20Harry%20Kisses%20Malfoy%27s%20Ring%20%EF%BD%9C%20The%20Villainess%20Malfoy%20Ch.%2041%20%EF%BD%9C%20Malfoid%20Audiobook%E2%A7%B8Visual%20Novel.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=k8weBjMrPp4", label: "Moody's Truth Serum Corners Malfoy | The Villainess Malfoy Ch. 40 | Malfoid Audiobook/Visual Novel", also: ["https://malfoid.duckdns.org/stories/Moonquill%20Theater/2026-11-25%20Moody%27s%20Truth%20Serum%20Corners%20Malfoy%20%EF%BD%9C%20The%20Villainess%20Malfoy%20Ch.%2040%20%EF%BD%9C%20Malfoid%20Audiobook%E2%A7%B8Visual%20Novel.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=FCJNOh8uLU4", label: "「Audiobook」Malfoid: Fire and Dignity - The Villainess Malfoy Book 2 (Ch27-Ch38)", also: ["https://malfoid.duckdns.org/stories/Moonquill%20Theater/2026-11-24%20%E3%80%8CAudiobook%E3%80%8DMalfoid%EF%BC%9A%20Fire%20and%20Dignity%20-%20The%20Villainess%20Malfoy%20Book%202%20%28Ch27-Ch38%29.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=f1DFtCPJNvE", label: "Malfoy Breaks Down Alone | The Villainess Malfoy Ch. 50 | Malfoid Audiobook/Visual Novel"}
-      - {url: "https://www.youtube.com/watch?v=BRJG1cYzTfg", label: "Harry Fools Cedric Diggory | The Villainess Malfoy Ch. 51 | Malfoid Audiobook/Visual Novel"}
+      - {url: "https://www.youtube.com/watch?v=_jsLO5lUpNk", label: "Malfoy Calls Harry Potter All Hype | The Villainess Malfoy Ch. 1 | Malfoid Audiobook/Visual Novel", also: ["https://www.youtube.com/playlist?list=PLErRlVSu9WwE"]}
+      - {url: "https://www.youtube.com/watch?v=5Dh-1RBfvuo", label: "The Villainess Malfoy | Anime Opening + Book 1 Out Now | Malfoid Audiobook/Visual Novel", also: ["https://www.youtube.com/playlist?list=PLX30gbMGcXvg"]}
     tags: [video, youtube, audiobook, visual-novel]
   - id: "creator-asithlawd"
     title: "A SITH LAWD?"

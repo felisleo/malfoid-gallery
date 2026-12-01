@@ -317,6 +317,7 @@
   function siteName(href) {
     var host = new URL(href).hostname.replace(/^www\./, "");
     if (host === "x.com" || host === "twitter.com") return "X";
+    if ((host === "youtube.com" || host === "youtu.be") && new URL(href).pathname === "/playlist") return "YouTube Playlist";
     if (host === "youtube.com" || host === "youtu.be") return "YouTube";
     if (host === "rumble.com") return "Rumble";
     if (host === "drive.google.com") return "Google Drive";
