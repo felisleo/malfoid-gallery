@@ -39,7 +39,7 @@ SIMILAR = 0.85  # title similarity above this counts as a possible duplicate
 
 
 def blocked_accounts():
-    """The blocked accounts in malfoid-index/blocklist.txt (see scripts/blocklist.py)."""
+    """The blocked accounts in malfoid-index/blocklist.json (see scripts/blocklist.py)."""
     accounts, _domains = blocklist.load()
     return accounts
 

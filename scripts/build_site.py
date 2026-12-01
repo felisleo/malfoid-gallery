@@ -32,7 +32,7 @@ sys.path.insert(0, os.path.join(ROOT, "scripts"))
 import miniyaml  # noqa: E402
 
 # The Malfoid Index blocklist (accounts that sell AI fan content, reuploaders; sites that sell access to it)
-# lives in malfoid-index/blocklist.txt, so it can be checked and changed by pull request. The build fails
+# lives in malfoid-index/blocklist.json, so it can be checked and changed by pull request. The build fails
 # if any work's creator, url, handles or `also` link points at one of them.
 import blocklist  # noqa: E402
 BLOCKED_ACCOUNTS, BLOCKED_DOMAINS = blocklist.load()
@@ -561,7 +561,7 @@ def build_works():
         bad = blocked_handle(w)
         if bad:
             # Fail the build rather than hide the work: a listed account must not be added or kept.
-            sys.exit("error: %r links to a blocked account or site %r (see malfoid-index/blocklist.txt)"
+            sys.exit("error: %r links to a blocked account or site %r (see malfoid-index/blocklist.json)"
                      % (text(w.get("title")), bad))
         tags = w.get("tags") or []
         # a creator with many works lists them under `items`; the sub page shows these
