@@ -596,16 +596,6 @@ works:
     summary: "Malfoid videos by Aqui é o Juninho, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unclear (text)
-  - id: "creator-ma-arczero-0"
-    title: "Arc Zero"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Arc Zero (@ArcZero_0)"
-    url: "https://www.youtube.com/@ArcZero_0"
-    also: ["https://malfoid.duckdns.org/video/Arc%20Zero%20(ArcZero_0)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Arc Zero, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # other (text)
   - id: "creator-ma-arkanumrap"
     title: "ArkanumRap"
@@ -1003,16 +993,6 @@ works:
     summary: "Malfoid videos by CanningTown, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unclear (text)
-  - id: "creator-ma-canonunderoath"
-    title: "Canon Under Oath"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Canon Under Oath (@CanonUnderOath)"
-    url: "https://www.youtube.com/@CanonUnderOath"
-    also: ["https://malfoid.duckdns.org/video/Canon%20Under%20Oath/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Canon Under Oath, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # other (text)
   - id: "creator-ma-capainvisible"
     title: "Capa Invisible"
@@ -2605,16 +2585,6 @@ works:
     summary: "Malfoid videos by League of legends casual gameplay w/boombeachhqs, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # other (text)
-  - id: "creator-ma-leahjones-y9k"
-    title: "Leah Joness"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Leah Joness (@LeahJones-y9k)"
-    url: "https://www.youtube.com/@LeahJones-y9k"
-    also: ["https://malfoid.duckdns.org/video/Leah%20Joness%20(LeahJones-y9k)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Leah Joness, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # other (text)
   - id: "creator-ma-lechuzaequivocada"
     title: "Lechuza Equivocada"
@@ -2701,27 +2671,7 @@ works:
     summary: "Malfoid videos by Lina🍵, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unclear (text)
-  - id: "creator-ma-ilynx"
-    title: "Lince"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Lince (@iLynx..)"
-    url: "https://www.youtube.com/@iLynx.."
-    also: ["https://malfoid.duckdns.org/video/Lince%20(iLynx..)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Lince, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # unclear (text)
-  - id: "creator-ma-literaturedevil"
-    title: "Literature Devil"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Literature Devil (@LiteratureDevil)"
-    url: "https://www.youtube.com/@LiteratureDevil"
-    also: ["https://malfoid.duckdns.org/video/Literature%20Devil/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Literature Devil, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # other (text)
   - id: "creator-ma-livemier"
     title: "Livemier"
@@ -2766,16 +2716,6 @@ works:
     summary: "Malfoid videos by Lost Pause, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unclear (text)
-  - id: "creator-ma-loveofstorytelling"
-    title: "Love of Storytelling"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Love of Storytelling (@loveofstorytelling)"
-    url: "https://www.youtube.com/@loveofstorytelling"
-    also: ["https://malfoid.duckdns.org/video/Love%20of%20Storytelling/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Love of Storytelling, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # unclear (text)
   - id: "creator-ma-lowestfromheaven"
     title: "LowestFromHeaven"
@@ -3071,27 +3011,7 @@ works:
     summary: "Malfoid videos by MariYumeReacts, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # other (text)
-  - id: "creator-ma-marianygd"
-    title: "Mariany GD"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Mariany GD (@MARIANYGD)"
-    url: "https://www.youtube.com/@MARIANYGD"
-    also: ["https://malfoid.duckdns.org/video/Mariany%20GD/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Mariany GD, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # other (text)
-  - id: "creator-ma-marieexuperyasmr"
-    title: "Marie Exupery ASMR"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Marie Exupery ASMR (@MarieExuperyASMR)"
-    url: "https://www.youtube.com/@MarieExuperyASMR"
-    also: ["https://malfoid.duckdns.org/video/Marie%20Exupery%20ASMR/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Marie Exupery ASMR, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # other (text)
   - id: "creator-ma-matespace"
     title: "MateSpace"
@@ -3203,16 +3123,6 @@ works:
     summary: "Malfoid videos by Memes Talker, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # other (text)
-  - id: "creator-ma-memo-vision"
-    title: "Memovision"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Memovision (@memo-vision)"
-    url: "https://www.youtube.com/@memo-vision"
-    also: ["https://malfoid.duckdns.org/video/Memovision/", "https://malfoid.duckdns.org/video/Memovision%20(memo-vision)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Memovision, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # other (text)
   - id: "creator-ma-memovisionhd"
     title: "Memovision HD"
@@ -4846,16 +4756,6 @@ works:
     tags: [video, archive]
   # unknown (no sample)
   # unclear (text)
-  - id: "creator-ma-sydneynicoleaddams"
-    title: "Sydney Nicole Addams"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Sydney Nicole Addams (@sydneynicoleaddams)"
-    url: "https://www.youtube.com/@sydneynicoleaddams"
-    also: ["https://malfoid.duckdns.org/video/Sydney%20Nicole%20Addams/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Sydney Nicole Addams, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # other (text)
   - id: "creator-ma-system-ly6de"
     title: "System32"
@@ -5074,16 +4974,6 @@ works:
     summary: "Malfoid videos by TomW, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unknown (no sample)
-  - id: "creator-ma-treymykel"
-    title: "Trey Mykel"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Trey Mykel (@treymykel)"
-    url: "https://www.youtube.com/@treymykel"
-    also: ["https://malfoid.duckdns.org/video/Trey%20Mykel/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Trey Mykel, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-alicedark-s2v"
     title: "alicedark-s2v"
@@ -5270,16 +5160,6 @@ works:
     summary: "Malfoid videos by VelvetEternal, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unknown (no sample)
-  - id: "creator-ma-itsveyris"
-    title: "Veyris"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Veyris (@ItsVeyris)"
-    url: "https://www.youtube.com/@ItsVeyris"
-    also: ["https://malfoid.duckdns.org/video/Veyris%20(ItsVeyris)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Veyris, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-victsverseespanol"
     title: "Victs Verse Español"
@@ -5863,16 +5743,6 @@ works:
     summary: "Malfoid videos by Alejandro Librado, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unknown (no sample)
-  - id: "creator-ma-itsanatinus"
-    title: "anatinus"
-    first_name: ""
-    kind: [creator, video]
-    creator: "anatinus (@itsanatinus)"
-    url: "https://www.youtube.com/@itsanatinus"
-    also: ["https://malfoid.duckdns.org/video/anatinus%20(itsanatinus)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by anatinus, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-animax-0100"
     title: "animaX"
@@ -6710,16 +6580,6 @@ works:
     summary: "Malfoid videos by Александр Саргарус, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unknown (no sample)
-  - id: "creator-ma-darenshy"
-    title: "Бешеный Дед"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Бешеный Дед (@Darenshy)"
-    url: "https://www.youtube.com/@Darenshy"
-    also: ["https://malfoid.duckdns.org/video/%D0%91%D0%B5%D1%88%D0%B5%D0%BD%D1%8B%D0%B9%20%D0%94%D0%B5%D0%B4%20(Darenshy)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Бешеный Дед, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-boris-31"
     title: "Борис Назаренко"
@@ -6794,16 +6654,6 @@ works:
     summary: "Malfoid videos by Синти-Василёк, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unknown (no sample)
-  - id: "creator-ma-write-words-and-thoughts"
-    title: "Слова и Мысли"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Слова и Мысли (@write_words_and_thoughts)"
-    url: "https://www.youtube.com/@write_words_and_thoughts"
-    also: ["https://malfoid.duckdns.org/video/%D0%A1%D0%BB%D0%BE%D0%B2%D0%B0%20%D0%B8%20%D0%9C%D1%8B%D1%81%D0%BB%D0%B8%20(write_words_and_thoughts)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Слова и Мысли, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-snezha-39"
     title: "Снежа"
@@ -6826,16 +6676,6 @@ works:
     summary: "Malfoid videos by Тимур, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unknown (no sample)
-  - id: "creator-ma-isekai-hikicha"
-    title: "Хикич"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Хикич (@Isekai_Hikicha)"
-    url: "https://www.youtube.com/@Isekai_Hikicha"
-    also: ["https://malfoid.duckdns.org/video/%D0%A5%D0%B8%D0%BA%D0%B8%D1%87%20(Isekai_Hikicha)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Хикич, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-sharoh"
     title: "Шарон"
@@ -6922,16 +6762,6 @@ works:
     summary: "Malfoid videos by 【公式】Nicholas Light TV Official JP, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unknown (no sample)
-  - id: "creator-ma-sumiaojiji"
-    title: "すみれ&あおいの時事ニュース【すみあお時事】"
-    first_name: ""
-    kind: [creator, video]
-    creator: "すみれ&あおいの時事ニュース【すみあお時事】 (@sumiaojiji)"
-    url: "https://www.youtube.com/@sumiaojiji"
-    also: ["https://malfoid.duckdns.org/video/%E3%81%99%E3%81%BF%E3%82%8C%26%E3%81%82%E3%81%8A%E3%81%84%E3%81%AE%E6%99%82%E4%BA%8B%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%80%90%E3%81%99%E3%81%BF%E3%81%82%E3%81%8A%E6%99%82%E4%BA%8B%E3%80%91%20(sumiaojiji)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by すみれ&あおいの時事ニュース【すみあお時事】, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-e3-81-aa-e3-82-93-e3-81-a7-e3-82-82-e3-82-b7-e3-83-a7-e3-83-bc-e3-83-841"
     title: "なんでもショーツ"
@@ -7845,16 +7675,6 @@ works:
     summary: "Malfoid videos by 소니쇼게임방송, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unknown (no sample)
-  - id: "creator-ma-sddaeri"
-    title: "스테리"
-    first_name: ""
-    kind: [creator, video]
-    creator: "스테리 (@Sddaeri)"
-    url: "https://www.youtube.com/@Sddaeri"
-    also: ["https://malfoid.duckdns.org/video/%EC%8A%A4%ED%85%8C%EB%A6%AC%20(Sddaeri)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by 스테리, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-eb-b9-8c-eb-9f-b0s"
     title: "스튜디오 빌런 (Studio Villain)"
@@ -7900,16 +7720,6 @@ works:
     summary: "Malfoid videos by 씨네코드, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unknown (no sample)
-  - id: "creator-ma-anniehan-lab"
-    title: "애니한 콘텐츠랩"
-    first_name: ""
-    kind: [creator, video]
-    creator: "애니한 콘텐츠랩 (@anniehan_lab)"
-    url: "https://www.youtube.com/@anniehan_lab"
-    also: ["https://malfoid.duckdns.org/video/%EC%95%A0%EB%8B%88%ED%95%9C%20%EC%BD%98%ED%85%90%EC%B8%A0%EB%9E%A9%20(anniehan_lab)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by 애니한 콘텐츠랩, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-yantteutteu"
     title: "얀트트"
@@ -7944,16 +7754,6 @@ works:
     summary: "Malfoid videos by 여운, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unknown (no sample)
-  - id: "creator-ma-ec-9b-80-ed-8c-8c-eb-a3-b8-ed-8c-8c"
-    title: "움파룸파"
-    first_name: ""
-    kind: [creator, video]
-    creator: "움파룸파 (@%EC%9B%80%ED%8C%8C%EB%A3%B8%ED%8C%8C)"
-    url: "https://www.youtube.com/@%EC%9B%80%ED%8C%8C%EB%A3%B8%ED%8C%8C"
-    also: ["https://malfoid.duckdns.org/video/%EC%9B%80%ED%8C%8C%EB%A3%B8%ED%8C%8C/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by 움파룸파, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-umptvt"
     title: "움프티비"
@@ -7977,16 +7777,6 @@ works:
     summary: "Malfoid videos by 원이셋넷, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unknown (no sample)
-  - id: "creator-ma-ec-9c-a0-eb-8b-88-eb-b0-9c-eb-8b-a6-ea-b0-9c"
-    title: "유니 발닦개"
-    first_name: ""
-    kind: [creator, video]
-    creator: "유니 발닦개 (@%EC%9C%A0%EB%8B%88%EB%B0%9C%EB%8B%A6%EA%B0%9C)"
-    url: "https://www.youtube.com/@%EC%9C%A0%EB%8B%88%EB%B0%9C%EB%8B%A6%EA%B0%9C"
-    also: ["https://malfoid.duckdns.org/video/%EC%9C%A0%EB%8B%88%20%EB%B0%9C%EB%8B%A6%EA%B0%9C/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by 유니 발닦개, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # unknown (no sample)
   # unknown (no sample)
   - id: "creator-ma-ukon60"
@@ -8000,27 +7790,7 @@ works:
     summary: "Malfoid videos by 유콘, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unknown (no sample)
-  - id: "creator-ma-ec-9c-a0-ed-9b-84-ec-9d-98-ea-b0-90-ec-9e-90-ec-a0-84"
-    title: "유후의 감자전"
-    first_name: ""
-    kind: [creator, video]
-    creator: "유후의 감자전 (@%EC%9C%A0%ED%9B%84%EC%9D%98%EA%B0%90%EC%9E%90%EC%A0%84)"
-    url: "https://www.youtube.com/@%EC%9C%A0%ED%9B%84%EC%9D%98%EA%B0%90%EC%9E%90%EC%A0%84"
-    also: ["https://malfoid.duckdns.org/video/%EC%9C%A0%ED%9B%84%EC%9D%98%20%EA%B0%90%EC%9E%90%EC%A0%84/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by 유후의 감자전, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # unknown (no sample)
-  - id: "creator-ma-ec-9c-a0-ed-9b-84-ec-9d-98-ed-94-bc-ec-95-84-eb-85-b8-eb-9e-98"
-    title: "유후의 피아노래"
-    first_name: ""
-    kind: [creator, video]
-    creator: "유후의 피아노래 (@%EC%9C%A0%ED%9B%84%EC%9D%98%ED%94%BC%EC%95%84%EB%85%B8%EB%9E%98)"
-    url: "https://www.youtube.com/@%EC%9C%A0%ED%9B%84%EC%9D%98%ED%94%BC%EC%95%84%EB%85%B8%EB%9E%98"
-    also: ["https://malfoid.duckdns.org/video/%EC%9C%A0%ED%9B%84%EC%9D%98%20%ED%94%BC%EC%95%84%EB%85%B8%EB%9E%98/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by 유후의 피아노래, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-igemeonde"
     title: "이게뭔데?"
@@ -8273,16 +8043,6 @@ works:
     summary: "Malfoid videos by 투닉스 toonaix, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unknown (no sample)
-  - id: "creator-ma-ed-95-98-eb-95-83-ec-a5-90"
-    title: "하땃쥐 Hatachi"
-    first_name: ""
-    kind: [creator, video]
-    creator: "하땃쥐 Hatachi (@%ED%95%98%EB%95%83%EC%A5%90)"
-    url: "https://www.youtube.com/@%ED%95%98%EB%95%83%EC%A5%90"
-    also: ["https://malfoid.duckdns.org/video/%ED%95%98%EB%95%83%EC%A5%90%20Hatachi%20(%ED%95%98%EB%95%83%EC%A5%90)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by 하땃쥐 Hatachi, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-ed-96-84-ec-bf-a0-eb-b9-84-ec-9d-98-ec-b3-87-eb-b0-94-ed-80-b4"
     title: "햄쿠비의 쳇바퀴"

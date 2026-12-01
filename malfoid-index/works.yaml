@@ -3144,29 +3144,6 @@ works:
         url: "https://x.com/crow_agito/status/2115458609844982209"
       - title: "Harry Potter and a Date in Halloween"
         url: "https://x.com/crow_agito/status/2115805533638996209"
-  - id: "creator-weeknight"
-    thumb: "https://i.ytimg.com/vi/oxIP3u9FleA/hqdefault.jpg"
-    title: "Weeknight"
-    first_name: ""
-    kind: [creator, video]
-    format: other
-    creator: "@Weeknight"
-    url: "https://www.youtube.com/@Weeknight"
-    also: ["https://www.youtube.com/playlist?list=PLDwcrQgy1CE8", "https://malfoid.duckdns.org/video/Weeknight/"]
-    language: "English"
-    added: 2026-11-10
-    summary: "YouTube commentary on the Malfoid trend and its side plots, including a playlist of seven videos titled Malfoid and Side Plot Content. Covers how the trend spread and rewrites of the Harry Potter books for Malfoid."
-    videos:
-      - {url: "https://www.youtube.com/watch?v=oxIP3u9FleA", label: "How the \"Malfoid\" Harry Potter Trend Revived a Vanished Artist", also: ["https://malfoid.duckdns.org/video/Weeknight/2026-11-13%20How%20the%20%EF%BC%82Malfoid%EF%BC%82%20Harry%20Potter%20Trend%20Revived%20a%20Vanished%20Artist.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=yAHGR_Ccnuc", label: "He Actually Rewrote Goblet of Fire for “Malfoid” (Feat. GuardBro)", also: ["https://malfoid.duckdns.org/video/Weeknight/2026-11-11%20He%20Actually%20Rewrote%20Goblet%20of%20Fire%20for%20%E2%80%9CMalfoid%E2%80%9D%20%28Feat.%20GuardBro%29.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=CWzwDP_8B5M", label: "What the \"Malfoid\" Harry Potter Trend Did to Hermione Is Unhinged", also: ["https://malfoid.duckdns.org/video/Weeknight/2026-11-04%20What%20the%20%EF%BC%82Malfoid%EF%BC%82%20Harry%20Potter%20Trend%20Did%20to%20Hermione%20Is%20Unhinged.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=YmP4ejzvTLI", label: "The \"Malfoid\" Side Plots Have Officially Gone Too Far", also: ["https://malfoid.duckdns.org/video/Weeknight/2026-10-28%20The%20%EF%BC%82Malfoid%EF%BC%82%20Side%20Plots%20Have%20Officially%20Gone%20Too%20Far.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=9B0tofNIjUo", label: "He's STILL Rewriting All 7 Harry Potter Books for \"Malfoid\" (Feat. GuardBro)", also: ["https://malfoid.duckdns.org/commentary/Malfoid%20Commentary%20Singles/2026-10-23%20He%27s%20STILL%20Rewriting%20All%207%20Harry%20Potter%20Books%20for%20%EF%BC%82Malfoid%EF%BC%82%20%28Feat.%20GuardBro%29.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=lVvQ2CX9BpQ", label: "The \"Malfoid\" Side Plots Somehow Got Worse", also: ["https://malfoid.duckdns.org/video/Weeknight/2026-10-21%20The%20%EF%BC%82Malfoid%EF%BC%82%20Side%20Plots%20Somehow%20Got%20Worse.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=-D0HrAxhL1g", label: "The Unhinged Side Plots of the \"Malfoid\" Cinematic Universe", also: ["https://malfoid.duckdns.org/video/Weeknight/2026-10-14%20The%20Unhinged%20Side%20Plots%20of%20the%20%EF%BC%82Malfoid%EF%BC%82%20Cinematic%20Universe.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=kAOp8s-Z-2U", label: "Rewriting All 7 Harry Potter Books for \"Malfoid\" (feat. GuardBro)", also: ["https://malfoid.duckdns.org/video/Weeknight/2026-10-08%20Rewriting%20All%207%20Harry%20Potter%20Books%20for%20%EF%BC%82Malfoid%EF%BC%82%20%28feat.%20GuardBro%29.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=hkZ_RIP0XOs", label: "How \"Malfoid\" Took Over the Internet (and Fixed Harry Potter)", also: ["https://malfoid.duckdns.org/video/Weeknight/2026-10-08%20How%20%EF%BC%82Malfoid%EF%BC%82%20Took%20Over%20the%20Internet%20%28and%20Fixed%20Harry%20Potter%29.mp4"]}
-    tags: [video, commentary, youtube]
   - id: "game-lady-malfoy-wants-to-hold-hands"
     title: "Lady Malfoy Wants to Hold Hands"
     first_name: ""
@@ -6734,16 +6711,6 @@ works:
       - {url: "https://www.youtube.com/watch?v=sn_Y7UokskY", label: "Fem-Malfoy Speed Draw (WATCH FULL VIDEO!)"}
       - {url: "https://www.youtube.com/watch?v=yfQyydSYjA0", label: "Malfoy Speed-Draw! (Short Rant!)"}
     tags: [video, archive]
-  - id: "creator-ma-amalgamyte"
-    title: "Amalgamyte"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Amalgamyte (@Amalgamyte)"
-    url: "https://www.youtube.com/@Amalgamyte"
-    also: ["https://malfoid.duckdns.org/video/Amalgamyte/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Amalgamyte, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   - id: "creator-ma-anivioletflame"
     title: "Ani, Empire"
     first_name: ""
@@ -6928,16 +6895,6 @@ works:
     added: 2026-11-20
     summary: "Malfoid videos by Branchline Studio, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
-  - id: "creator-ma-bryonyclaire"
-    title: "Bryony Claire"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Bryony Claire (@BryonyClaire)"
-    url: "https://www.youtube.com/@BryonyClaire"
-    also: ["https://malfoid.duckdns.org/video/Bryony%20Claire/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Bryony Claire, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   - id: "creator-ma-ucmjys5i8jurfe96gksksiyg"
     title: "Buni Media Hub - Topic"
     first_name: ""
@@ -6947,26 +6904,6 @@ works:
     also: ["https://malfoid.duckdns.org/video/Buni%20Media%20Hub%20-%20Topic/"]
     added: 2026-11-20
     summary: "Malfoid videos by Buni Media Hub - Topic, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  - id: "creator-ma-cganimefan1267"
-    title: "CG Anime Fan"
-    first_name: ""
-    kind: [creator, video]
-    creator: "CG Anime Fan (@cganimefan1267)"
-    url: "https://www.youtube.com/@cganimefan1267"
-    also: ["https://malfoid.duckdns.org/video/CG%20Anime%20Fan%20(cganimefan1267)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by CG Anime Fan, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  - id: "creator-ma-ch4ichan"
-    title: "CH4I Ch."
-    first_name: ""
-    kind: [creator, video]
-    creator: "CH4I Ch. (@ch4ichan)"
-    url: "https://www.youtube.com/@ch4ichan"
-    also: ["https://malfoid.duckdns.org/video/CH4I%20Ch.%20(ch4ichan)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by CH4I Ch., archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   - id: "creator-ma-cardiem89"
     title: "CaRpEdIeM"
@@ -7048,16 +6985,6 @@ works:
       - {url: "https://www.youtube.com/watch?v=7ZWG1qWGDGc", label: "Nothing Can Tear us Apart...#harrypotter #malfoy"}
       - {url: "https://www.youtube.com/watch?v=jyOk3tqMDxQ", label: "Miss Malfoy"}
       - {url: "https://www.youtube.com/watch?v=Zf3lZeYyz60", label: "Harry Potter & Malfoid: The Goblet of Fire | A Magical Story Reimagined"}
-    tags: [video, archive]
-  - id: "creator-ma-chibireviews"
-    title: "Chibi Reviews"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Chibi Reviews (@ChibiReviews)"
-    url: "https://www.youtube.com/@ChibiReviews"
-    also: ["https://malfoid.duckdns.org/video/Chibi%20Reviews/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Chibi Reviews, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   - id: "creator-ma-chrono-crusader-stream"
     title: "ChronoCrusader"
@@ -7234,16 +7161,6 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=NdrlsMmj8O8", label: "TS Malfoy Animation Process"}
     tags: [video, archive]
-  - id: "creator-ma-the-da"
-    title: "Derek Anderson - The D.A."
-    first_name: ""
-    kind: [creator, video]
-    creator: "Derek Anderson - The D.A. (@The_DA)"
-    url: "https://www.youtube.com/@The_DA"
-    also: ["https://malfoid.duckdns.org/video/Derek%20Anderson%20-%20The%20D.A%20(The_DA)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Derek Anderson - The D.A., archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   - id: "creator-ma-divanyya"
     title: "Diva Nyaa"
     first_name: ""
@@ -7396,16 +7313,6 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=iQ3r5b5ZJ10", label: "I Hate That I Love You 💗 | Female Draco Malfoy x Harry Potter | AI Anime Song (FuwaMusic)"}
     tags: [video, archive]
-  - id: "creator-ma-gachaweaver"
-    title: "GACHA WEAVER "
-    first_name: ""
-    kind: [creator, video]
-    creator: "GACHA WEAVER  (@gachaweaver)"
-    url: "https://www.youtube.com/@gachaweaver"
-    also: ["https://malfoid.duckdns.org/video/GACHA%20WEAVER/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by GACHA WEAVER , archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   - id: "creator-ma-happa77716"
     title: "Happa"
     first_name: ""
@@ -7493,16 +7400,6 @@ works:
       - {url: "https://www.youtube.com/watch?v=qcH8Ob4-Lf4", label: "Drea Malfoid**Part0**Before the Yule Ball"}
       - {url: "https://www.youtube.com/watch?v=AWIl8HI4aL0", label: "Malfoid:You are my date now！ #aifilm #movie #Malfoid"}
     tags: [video, archive]
-  - id: "creator-ma-invicta-vtube"
-    title: "Invicta VTube"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Invicta VTube (@Invicta_Vtube)"
-    url: "https://www.youtube.com/@Invicta_Vtube"
-    also: ["https://malfoid.duckdns.org/video/Invicta%20VTube%20(Invicta_Vtube)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Invicta VTube, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   - id: "creator-ma-irfan999shaikh"
     title: "Irfan Shaikh"
     first_name: ""
@@ -7579,16 +7476,6 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=8i4IqFlJhfE", label: "Miss Malfoy \"Poison in your goblet\" | Harry Potter"}
     tags: [video, archive]
-  - id: "creator-ma-kuzcopia"
-    title: "Kuzcopia"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Kuzcopia (@Kuzcopia)"
-    url: "https://www.youtube.com/@Kuzcopia"
-    also: ["https://malfoid.duckdns.org/video/Kuzcopia/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Kuzcopia, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   - id: "creator-ma-kyrian-w"
     title: "Kyrian"
     first_name: ""
@@ -7655,16 +7542,6 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=xUqrORfKD8o", label: "Harry Potter x Draconia Malfoid  Preview   EP 04"}
       - {url: "https://www.youtube.com/watch?v=Ew2W81tsZ8g", label: "Harry Potter x Draconia Malfoid  EP 03"}
-    tags: [video, archive]
-  - id: "creator-ma-loremasterleonus1306"
-    title: "Loremaster Leonus"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Loremaster Leonus (@loremasterleonus1306)"
-    url: "https://www.youtube.com/@loremasterleonus1306"
-    also: ["https://malfoid.duckdns.org/video/Loremaster%20Leonus%20(loremasterleonus1306)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Loremaster Leonus, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   - id: "creator-ma-luminor-84"
     title: "Luminor"
@@ -7891,16 +7768,6 @@ works:
       - {url: "https://www.youtube.com/watch?v=il3d-fertMY", label: "Draconia Malfoid takeover (Mr AiMusic)"}
       - {url: "https://www.youtube.com/watch?v=b1jZTnKHU-0", label: "Stupid Potter - Draconia Malfoid"}
       - {url: "https://www.youtube.com/watch?v=IXRkvxe0RRQ", label: "I've always loved you - Draconia Malfoid"}
-    tags: [video, archive]
-  - id: "creator-ma-mrhaori"
-    title: "Mr. Haori"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Mr. Haori (@MrHaori)"
-    url: "https://www.youtube.com/@MrHaori"
-    also: ["https://malfoid.duckdns.org/video/Mr.%20Haori/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Mr. Haori, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   - id: "creator-ma-mruse-v2q"
     title: "Mr. Use"
@@ -8202,16 +8069,6 @@ works:
     added: 2026-11-20
     summary: "Malfoid videos by R I Z E, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
-  - id: "creator-ma-rabo9d"
-    title: "Rabo9D"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Rabo9D (@rabo9d)"
-    url: "https://www.youtube.com/@rabo9d"
-    also: ["https://malfoid.duckdns.org/video/Rabo9D/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Rabo9D, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   - id: "creator-ma-radiofreeskysea"
     title: "Radio Free Skysea"
     first_name: ""
@@ -8252,16 +8109,6 @@ works:
       - {url: "https://www.youtube.com/watch?v=d4xzf0stWpc", label: "Malfoid falls in love with Harry | Malfoid and Harry Part 1 Fan Animation"}
       - {url: "https://www.youtube.com/watch?v=BWbOBjjh9uU", label: "Malfoid x Harry fan animation #malfoy #malfoid #harrypotter #animation"}
     tags: [video, archive]
-  - id: "creator-ma-ravenknightyt"
-    title: "Raven Knight"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Raven Knight (@RavenKnightYT)"
-    url: "https://www.youtube.com/@RavenKnightYT"
-    also: ["https://malfoid.duckdns.org/video/Raven%20Knight%20(RavenKnightYT)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Raven Knight, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   - id: "creator-ma-rebeat13channel"
     title: "ReBeat13 Ch. レビート"
     first_name: ""
@@ -8273,16 +8120,6 @@ works:
     summary: "Malfoid videos by ReBeat13 Ch. レビート, archived on the M.A. (Malfoid Archive)."
     videos:
       - {url: "https://www.youtube.com/watch?v=mgc3w5RBkU0", label: "Harry Potter X Malfoid Animation Compilation"}
-    tags: [video, archive]
-  - id: "creator-ma-reallifefakewizard"
-    title: "Real Life Fake Wizard"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Real Life Fake Wizard (@RealLifeFakeWizard)"
-    url: "https://www.youtube.com/@RealLifeFakeWizard"
-    also: ["https://malfoid.duckdns.org/video/Real%20Life%20Fake%20Wizard/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Real Life Fake Wizard, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   - id: "creator-ma-sophiegacha-gl"
     title: "ReallySophie"
@@ -8512,16 +8349,6 @@ works:
     added: 2026-11-20
     summary: "Malfoid videos by Shad M. Brooks - Topic, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
-  - id: "creator-ma-shonexel"
-    title: "Shonexel"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Shonexel (@Shonexel)"
-    url: "https://www.youtube.com/@Shonexel"
-    also: ["https://malfoid.duckdns.org/video/Shonexel/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Shonexel, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
   - id: "creator-ma-sioracc"
     title: "SioraCC"
     first_name: ""
@@ -8565,16 +8392,6 @@ works:
     also: ["https://malfoid.duckdns.org/video/SonikBuster/", "https://topovn.github.io/malfoid-artwork-archive/?artist=SonikBuster#gallery"]
     added: 2026-11-20
     summary: "Malfoid videos by SonikBuster, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  - id: "creator-ma-storydelverwdanfoley"
-    title: "Story Delver w/ Dan Foley"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Story Delver w/ Dan Foley (@StoryDelverwDanFoley)"
-    url: "https://www.youtube.com/@StoryDelverwDanFoley"
-    also: ["https://malfoid.duckdns.org/video/Story%20Delver%20w-%20Dan%20Foley/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Story Delver w/ Dan Foley, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   - id: "creator-ma-topua3586"
     title: "TOP A.U."
@@ -8655,16 +8472,6 @@ works:
       - {url: "https://www.youtube.com/watch?v=1CzTh5zNkKQ", label: "Female Draco Malfoy in the Library"}
       - {url: "https://www.youtube.com/watch?v=_QIwHwX1-Ak", label: "Female Draco Malfoy in the train"}
       - {url: "https://www.youtube.com/watch?v=IqnuQyOPPBg", label: "The hottest Female Draco Malfoy 👑         #shorts #harrypotter #dracomalfoy"}
-    tags: [video, archive]
-  - id: "creator-ma-nancenotes"
-    title: "Tim Nance (NanceNotes and Narwhals)"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Tim Nance (NanceNotes and Narwhals) (@Nancenotes)"
-    url: "https://www.youtube.com/@Nancenotes"
-    also: ["https://malfoid.duckdns.org/video/Tim%20Nance%20(NanceNotes%20and%20Narwhals)%20(Nancenotes)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Tim Nance (NanceNotes and Narwhals), archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   - id: "creator-ma-tnudubs"
     title: "Tnudubs"
