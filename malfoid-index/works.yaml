@@ -3786,7 +3786,7 @@ works:
     title: "零崎業萌"
     first_name: ""
     kind: [creator, art, video]
-    creator: "@zerozakiyamo"
+    creator: "Karma Moe (@zerozakiyamo)"
     url: "https://x.com/zerozakiyamo"
     also: ["https://www.youtube.com/@zerozakiyamo", "https://malfoid.duckdns.org/video/Karma%20Moe%20-%20%E8%87%AA%E6%A5%AD%E8%87%AA%E8%90%8C%20(zerozakiyamo)/"]
     language: "English"
@@ -3815,6 +3815,8 @@ works:
       - {url: "https://www.youtube.com/watch?v=HaFQxx_0T9Q", label: "\"That was not helping. That was lending.\" Crabbe 🧥 | The Quibbler Extra #malfoy #malfoid", also: ["https://malfoid.duckdns.org/video/Karma%20Moe%20-%20%E8%87%AA%E6%A5%AD%E8%87%AA%E8%90%8C%20%28zerozakiyamo%29/2026-11-19%20%EF%BC%82That%20was%20not%20helping.%20That%20was%20lending.%EF%BC%82%20Crabbe%20%F0%9F%A7%A5%20%EF%BD%9C%20The%20Quibbler%20Extra%20%23malfoy%20%23malfoid.mp4"]}
       - {url: "https://www.youtube.com/watch?v=0stCSLSvRg8", label: "Malfoy Won't Be Honest Ep.1-15: The Complete English Dub (Full Collection)", also: ["https://malfoid.duckdns.org/video/Karma%20Moe%20-%20%E8%87%AA%E6%A5%AD%E8%87%AA%E8%90%8C%20%28zerozakiyamo%29/2026-11-29%20Malfoy%20Won%27t%20Be%20Honest%20Ep.1-15%EF%BC%9A%20The%20Complete%20English%20Dub%20%28Full%20Collection%29.mp4"]}
       - {url: "https://www.youtube.com/watch?v=m9ohZBZZKy0", label: "Malfoy Won't Be Honest: Who Confessed? (English Dub) | The Quibbler Extra"}
+      - {url: "https://www.youtube.com/playlist?list=PLNa6YnRLBXlU", label: "Malfoy Won't Be Honest (Main Series)"}
+      - {url: "https://www.youtube.com/playlist?list=PLGQSeCKO91s8", label: "Malfoy Won't Be Honest (Quibbler Extras)"}
     items:
       - title: "TS Malfoy: neat right to the knot (AI art)"
         url: "https://x.com/zerozakiyamo/status/2125892829444784418"
