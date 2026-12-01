@@ -6325,13 +6325,14 @@ works:
     tags: [video, archive]
   - id: "creator-ma-filmgenstudios"
     title: "FilmGen"
-    first_name: ""
+    first_name: "Draconia"
     kind: [creator, video]
     creator: "FilmGen (@FilmGenStudios)"
     url: "https://www.youtube.com/@FilmGenStudios"
     also: ["https://malfoid.duckdns.org/video/FilmGen%20(FilmGenStudios)/"]
     videos:
       - {url: "https://www.youtube.com/watch?v=EMoglVT1OJs", label: "Draconia Malfoid Won’t Admit How She Feels About Harry Potter"}
+      - {url: "https://www.youtube.com/watch?v=ExhD5DyoAnY", label: "[FILMGEN ORIGINAL] Harrypotter And Miss Malfoy || Harry Asks Miss Malfoy to The Yule Ball Dance"}
     added: 2026-11-20
     summary: "Malfoid videos by FilmGen, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
@@ -35335,6 +35336,34 @@ works:
       - {url: "https://www.youtube.com/watch?v=V_ue8N0y5Ig", label: "Malfoid & Harry: Double Date in Paris | Live Action AI Movie", also: ["https://malfoid.duckdns.org/stories/Kkuljaem%20Lab%20%28%EA%BF%80%EC%9E%BC%EC%97%B0%EA%B5%AC%EC%86%8C%29/2026-11-23%20Malfoid%20%26%20Harry%EF%BC%9A%20Double%20Date%20in%20Paris%20%EF%BD%9C%20Live%20Action%20AI%20Movie.mp4"]}
       - {url: "https://www.youtube.com/watch?v=fG45rhsQYqE", label: "Malfoid Season 2 Part 1 Binge Tsundere Malfoy Ep.12–18 in One Go (55 min)", also: ["https://malfoid.duckdns.org/video/kkuljaem_lab/2026-11-22%20Malfoid%20Season%202%20Part%201%20Binge%20Tsundere%20Malfoy%20Ep.12%E2%80%9318%20in%20One%20Go%20%2855%20min%29.mp4"]}
       - {url: "https://www.youtube.com/watch?v=5eTcKM5T5WQ", label: "Draconia Spends His Birthday at the Burrow 😳💚 Tsundere Malfoy FULL Ep.24"}
+      - {url: "https://www.youtube.com/watch?v=M2brmwa-k30", label: "She Stole Harry's Seat… Then He Said GOODNIGHT 😳💚 Tsundere Malfoy FULL Ep.1"}
+      - {url: "https://www.youtube.com/watch?v=AI4Q5C-wLfM", label: "She Knitted Harry a Scarf… Then He Said It's Long Enough for TWO 😳💚 Tsundere Malfoy FULL Ep.2"}
+      - {url: "https://www.youtube.com/watch?v=glssn2mBdXQ", label: "She Smelled HARRY in the Love Potion… Then He Smelled HER 😳💚 Tsundere Malfoy FULL Ep.3"}
+      - {url: "https://www.youtube.com/watch?v=cw54f7kvnbM", label: "She Told Goyle to Hit His Broom… Then Dove to SAVE Him 😳💚 Tsundere Malfoy FULL Ep.4"}
+      - {url: "https://www.youtube.com/watch?v=2-8MEc2mYHc", label: "She Signed Her Valentine 'Definitely Not Malfoy'… 😳💚 Tsundere Malfoy FULL Ep.5"}
+      - {url: "https://www.youtube.com/watch?v=8Jmszwe5cww", label: "Her Boggart Became Harry… 'You're Like a SISTER to Me' 😳💚 Tsundere Malfoy FULL Ep.6"}
+      - {url: "https://www.youtube.com/watch?v=cAOkchGY-oo", label: "She Confessed to 'Goyle'… It Was HARRY All Along 😳💚 Tsundere Malfoy FULL Ep.7"}
+      - {url: "https://www.youtube.com/watch?v=nXSiuniEUQU", label: "She Secretly Brewed Him Pepperup… Then Blamed POMFREY 😳💚 Tsundere Malfoy BONUS Side Story"}
+      - {url: "https://www.youtube.com/watch?v=XNpAqGzIwXI", label: "Her Mom Read Her Letter to the WHOLE Hall… 4 Pages About HARRY 😳💚 Tsundere Malfoy FULL Ep.8"}
+      - {url: "https://www.youtube.com/watch?v=NDY9xYYj82I", label: "A Ravenclaw Asked HIM to the Ball… She Said \"He's BUSY.\" 😤💚 Tsundere Malfoy FULL Ep.9"}
+      - {url: "https://www.youtube.com/watch?v=kUI0FinTtv8", label: "His \"Practice\" Letter Reached HER… \"P.S. Wear Green.\" 😳💚 Tsundere Malfoy FULL Ep.10"}
+      - {url: "https://www.youtube.com/watch?v=Gt-1sOql0iY", label: "She Was 20 Minutes Late… Then She Walked In Wearing GREEN 😳💚 Tsundere Malfoy FULL Ep.11"}
+      - {url: "https://www.youtube.com/watch?v=5rntIAA8Nbw", label: "Malfoy Stays Up With You by the Fire 🔥 10 Hours Slytherin Common Room Fireplace ASMR for Sleep"}
+      - {url: "https://www.youtube.com/watch?v=9VQm36dhGx0", label: "Tsundere Malfoy Season 1 FULL Binge 😳💚 Ep.1–11 in One Go (55 min)"}
+      - {url: "https://www.youtube.com/watch?v=5DxTrpqlf1c", label: "Dear Diary, I Hate Potter. (I Don't.) 📖💚 Tsundere Malfoy's Secret Diary | Audiobook Ep.1-11"}
+      - {url: "https://www.youtube.com/watch?v=8ymeGhL9Dpw", label: "She Wrote 40 Rules For Harry To Survive ONE Dinner 📜💚 Tsundere Malfoy FULL Ep.12"}
+      - {url: "https://www.youtube.com/watch?v=ObvW7v8MbQo", label: "Harry Meets Her FATHER… She Forgot He Was Sitting RIGHT THERE 😳💚 Tsundere Malfoy FULL Ep.13"}
+      - {url: "https://www.youtube.com/watch?v=8vMu5-7JHGs", label: "Her FATHER Asked What Harry Is to Her… \"Just a Dance\" 😳💚 Tsundere Malfoy FULL Ep.14"}
+      - {url: "https://www.youtube.com/watch?v=SdCG_1TAJCk", label: "He KNITTED Her a Jumper… \"Hideous.\" She Never Took It Off 😳💚 Tsundere Malfoy FULL Ep.15"}
+      - {url: "https://www.youtube.com/watch?v=aNiAVy8c4Rg", label: "Her Father Banned Him in 5 Rules… She Found Every Loophole 😳💚 Tsundere Malfoy FULL Ep.16"}
+      - {url: "https://www.youtube.com/watch?v=dvGS2X0Aw-8", label: "He Told the Whole Hall She's BUSY… Then Made a Joke 😳💚 Tsundere Malfoy FULL Ep.17"}
+      - {url: "https://www.youtube.com/watch?v=IDyyPOeljTg", label: "Malfoid & Harry: Book Day | Live Action AI Movie 😳💚 Female Malfoy"}
+      - {url: "https://www.youtube.com/watch?v=YW2PFD8H2JQ", label: "Malfoy Sings Everything She Never Said in Ep.1–11 😳💚 | Animated MV"}
+      - {url: "https://www.youtube.com/watch?v=JgZk-9TwxfA", label: "Malfoid Made Him Jealous on Valentine's Day 😳 Tsundere Malfoy Ep.18"}
+      - {url: "https://www.youtube.com/watch?v=1tZIWFZYl7A", label: "\"Durmstrang's cold.\" He Gave Her His Scarf in Front of Her Father 😳💚 Tsundere Malfoy FULL Ep.21"}
+      - {url: "https://www.youtube.com/watch?v=aJgKNuNIkc8", label: "Double Date at a Korean Spa: She Tried to Rent the Whole Place 😳💚 Female Malfoy | AI Movie"}
+      - {url: "https://www.youtube.com/watch?v=M4-OF1Pivsk", label: "Her Father Read His Letter Aloud at Breakfast 😳💚 Tsundere Malfoy FULL Ep.22"}
+      - {url: "https://www.youtube.com/watch?v=xdQoGQUTPNw", label: "She Kissed Him In Front of Her Father 😳💚 Tsundere Malfoy FULL Ep.23"}
     tags: [video, youtube, ai, series]
   - id: "creator-moonquill-theater"
     title: "Moonquill Theater"
@@ -35576,6 +35605,7 @@ works:
     summary: "Short AI Malfoid clips on YouTube by Blackrecap."
     videos:
       - {url: "https://www.youtube.com/watch?v=neGfViYXacg", label: "Draconia Malfoid and Vivian The friends have their eyes on the same target, Potter."}
+      - {url: "https://www.youtube.com/watch?v=BlfAhWjdHDY", label: "Draconia Malfoid And Dina Malfoid They're waiting for you, Harry."}
     tags: [video, youtube, ai]
   - id: "creator-apoteker-anita"
     title: "Apoteker Anita"
@@ -35601,3 +35631,71 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=z7U1hukJ5Sc", label: "Harry & Draconia — Say It Like You Mean It | 4K Lyric Video"}
     tags: [video, youtube, ai, music]
+  - id: "creator-matespace"
+    title: "MateSpace"
+    first_name: "Draconia"
+    kind: [creator, video]
+    creator: "MateSpace (@matespace)"
+    url: "https://www.youtube.com/@matespace"
+    language: "English"
+    added: 2026-12-01
+    summary: "Malfoid videos and shorts by MateSpace: the Dracalia Malfoy series, Malfoid music videos and short edits."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=2DEZj8Daq9I", label: "Pt. 10.5 | Draconia has something to say | Dracalia Malfoy series | #malfoid #wholesome #sisters"}
+      - {url: "https://www.youtube.com/watch?v=DtZZQI2IHz0", label: "BLOOPERS for Christmas Decorations episode! | Dracalia Malfoy series | #malfoid #bloopers"}
+      - {url: "https://www.youtube.com/watch?v=lbqCA9TYOgc", label: "Christmas Decorations (feat. Draconia) | Dracalia Malfoy series | #malfoid #wholesome #romantic"}
+      - {url: "https://www.youtube.com/watch?v=t8B3EKHRBFA", label: "Pt. 9.5 | Debriefing with Draconia | Dracalia Malfoy series | #malfoid #sliceoflife #sisters"}
+      - {url: "https://www.youtube.com/watch?v=nzpJMX1ZvpE", label: "Pt. 9 | A Drive with Dracalia | Dracalia Malfoy series | #malfoid #sliceoflife"}
+      - {url: "https://www.youtube.com/watch?v=zBqxs579Yx8", label: "Behavioural Activation for Low Mood & Motivation | 3 minute guide | CBT | with Lia"}
+      - {url: "https://www.youtube.com/watch?v=V_O_iN3Yhb4", label: "Pt. 8 | A Bit of Freedom | Dracalia Malfoy series | #malfoid #sliceoflife #sisters"}
+      - {url: "https://www.youtube.com/watch?v=9BZffw10H1s", label: "Thanksgiving with Draconia, Dracalia, & Harry | Malfoy Sisters"}
+      - {url: "https://www.youtube.com/watch?v=Cfzqwl2bieY", label: "Pt. 7.5 | Hiding Lia's Wand (feat. Draconia) | Dracalia Malfoy series | #malfoid #sliceoflife"}
+      - {url: "https://www.youtube.com/watch?v=xN7GUyqlRRw", label: "Dracalia 'Lia' Malfoy Series | The Story So Far | Parts 1 - 7.5 | #malfoid #sliceoflife"}
+      - {url: "https://www.youtube.com/watch?v=MnUE3bAn_0c", label: "Pt. 7 | A Date at Diagon Alley | Dracalia Malfoy series | #malfoid #sliceoflife #romantic"}
+      - {url: "https://www.youtube.com/watch?v=b9deSiRLE_s", label: "Leaves on a Stream | Mindfulness for Overthinking and Worry | ACT Exercise | with Lia"}
+      - {url: "https://www.youtube.com/watch?v=sHqMNMXsNMI", label: "Pt. 6.5 | Room of Requirement (feat. Draconia) | Dracalia Malfoy series | #malfoid #sliceoflife"}
+      - {url: "https://www.youtube.com/watch?v=KveNOAvohNQ", label: "Pt. 6 | A Magic Carpet Ride | MV | Dracalia Malfoy series | #malfoid #sliceoflife #uplifting"}
+      - {url: "https://www.youtube.com/watch?v=uFAxTgjRa1w", label: "Pt. 5.5 | Repercussions | Dracalia Malfoy series | #malfoid #sliceoflife #familyissues"}
+      - {url: "https://www.youtube.com/watch?v=E4eTiXoViW4", label: "Pt. 5 | A Walk in the Gardens | MV | Dracalia Malfoy series | #malfoid #sliceoflife #wholesome"}
+      - {url: "https://www.youtube.com/watch?v=LsSPaJY2Nnw", label: "Pt. 4 | Dracalia Being Supportive | Dracalia Malfoy series | #malfoid #sliceoflife #mentalhealth"}
+      - {url: "https://www.youtube.com/watch?v=g6G1oRYnPew", label: "Introducing: Dracalia 'Lia' Malfoy | Visual Montage | #malfoid #oc"}
+      - {url: "https://www.youtube.com/watch?v=TsxnCajUB9M", label: "Pt. 3.5 | Why Dracalia was Late | Dracalia Malfoy series | #malfoid #sliceoflife #wholesome"}
+      - {url: "https://www.youtube.com/watch?v=SThePN7x71Y", label: "Breathing with Lia | Relaxation for Stress & Anxiety | Heart Tapping | Guided Breathing"}
+      - {url: "https://www.youtube.com/watch?v=29O6Qc8c77E", label: "Pt. 3 | Bowling with Dracalia | Dracalia Malfoy series | #malfoid #sliceoflife #anxiety #wholesome"}
+      - {url: "https://www.youtube.com/watch?v=oHZtSdzWLi8", label: "Dracalia - First Dance | Eyes on Me | Dracalia Malfoy series | #malfoid #sliceoflife"}
+      - {url: "https://www.youtube.com/watch?v=kc_AOnY08eQ", label: "Pt. 2 | Hanging Out with Dracalia | Dracalia Malfoy series | #malfoid #sliceoflife #wholesome"}
+      - {url: "https://www.youtube.com/watch?v=lc1HVahpRkg", label: "Pt. 1 | Meeting Draconia's Sister | Dracalia Malfoy series | #malfoid #sliceoflife #wholesome"}
+      - {url: "https://www.youtube.com/watch?v=Cv1ZDpS0eko", label: "Concept Video: Dracalia Malfoy | #malfoid #oc"}
+      - {url: "https://www.youtube.com/watch?v=mtyu7H46knQ", label: "Draconia Malfoid - 'Lucky' | Yearning Edit | Foyege"}
+      - {url: "https://www.youtube.com/watch?v=qMZN9LVvtFE", label: "Foyege Draconia Malfoid | The Movie | Chronological Order Ver. | Safe Edit"}
+      - {url: "https://www.youtube.com/watch?v=GAnF0qul3pI", label: "The One That Got Away | Draconia Malfoid MV | 2K"}
+      - {url: "https://www.youtube.com/watch?v=8x9lqWXZ6J8", label: "Run With You | Draconia Malfoid | RESCENE (리센느) - 'With' (Orchestra ver.) | Mini Drama | 너와 함께 달리기"}
+      - {url: "https://www.youtube.com/watch?v=Q78cf_ntINQ", label: "Draconia across Time | Sid Meier's Civilization 4 | Malfoid | Baba Yetu - Christopher Tin"}
+      - {url: "https://www.youtube.com/watch?v=MgkMg9T9MEI", label: "A Walk to Remember | Draconia Malfoid | 一段难忘的旅程 | 2K"}
+      - {url: "https://www.youtube.com/watch?v=Im2-rsOFoBU", label: "Draconia Malfoid | Have Yourself a Merry Little Christmas | 2K | FMV"}
+      - {url: "https://www.youtube.com/shorts/mr4L3Gf_vgo", label: "Guardian of the Pies (feat. Harry) | Malfoy Sisters | Dracalia and Draconia | #malfoid"}
+      - {url: "https://www.youtube.com/shorts/U7WcDcVq3E4", label: "A Midnight Snack | Malfoy Sisters | Dracalia and Draconia | #malfoid"}
+      - {url: "https://www.youtube.com/shorts/nsb2ikJzKY8", label: "A Magic Carpet Ride | Short ver. | Dracalia Malfoy series | #malfoid #sliceoflife #uplifting"}
+      - {url: "https://www.youtube.com/shorts/X1A4eMp45NE", label: "Pt. 4.5 | Eavesdropping | Dracalia Malfoy series | #malfoid #sliceoflife"}
+      - {url: "https://www.youtube.com/shorts/Bd2dye271r8", label: "Leaves on a Stream | Mindfulness for Overthinking and Worry | ACT Exercise | with Lia"}
+      - {url: "https://www.youtube.com/shorts/wH1BBOy-oso", label: "A Walk in the Gardens | Dracalia Malfoy series | #malfoid #sliceoflife #uplifting"}
+      - {url: "https://www.youtube.com/shorts/NPSzCBWFUl4", label: "(vertical ver.) Dracalia 'Lia' Malfoy | Visual Montage | #malfoid"}
+      - {url: "https://www.youtube.com/shorts/WTOhZbc-RHo", label: "Breathing with Dracalia Malfoy | Relaxation for Stress & Anxiety | Heart Tapping | Guided Breathing"}
+      - {url: "https://www.youtube.com/shorts/LAuYqAvCL58", label: "[Prequel] Malfoy Sisters - Dracalia Getting Ready | #malfoid #draconiamalfoy"}
+      - {url: "https://www.youtube.com/shorts/UGMYDuIoCi8", label: "Concept Video: Dracalia Malfoy | #malfoid #oc"}
+      - {url: "https://www.youtube.com/shorts/Lu4gRXCjc6g", label: "The One That Got Away | Malfoid MV | #2 | #malfoid"}
+      - {url: "https://www.youtube.com/shorts/O071PXKudl8", label: "The One That Got Away | Music Video | Malfoid x Potter | #3 | #malfoid"}
+      - {url: "https://www.youtube.com/shorts/2FS_VTR6Us4", label: "The One That Got Away | Music Video | Malfoy x Potter | #1"}
+      - {url: "https://www.youtube.com/shorts/ri2mP18g_98", label: "Run With You | Malfoid | RESCENE (리센느) - 'With' (Orchestra ver.) | Mini Drama | 너와 함께 달리기"}
+      - {url: "https://www.youtube.com/shorts/6fzj9BcOGys", label: "Pt 9. (Finale) Love Across Time (feat. Draconia) | Malfoy x Potter | #draconiamalfoy #civilization"}
+      - {url: "https://www.youtube.com/shorts/e6V5hXPH1Os", label: "Pt 8. Love Across Time (feat. Draconia) | Malfoy x Potter | #draconiamalfoy #civilization"}
+      - {url: "https://www.youtube.com/shorts/T6DVp7-VB5Q", label: "Pt 7. Love Across Time (feat. Draconia) | Malfoy x Potter | #draconiamalfoy #civilization"}
+      - {url: "https://www.youtube.com/shorts/hY2cKVU7EJs", label: "Pt 6. Love Across Time (feat. Draconia) | Malfoy x Potter | #draconiamalfoy #civilization"}
+      - {url: "https://www.youtube.com/shorts/cy6v-1QIs1k", label: "Pt 5. Love Across Time (feat. Draconia) | Malfoy x Potter | #draconiamalfoy #civilization"}
+      - {url: "https://www.youtube.com/shorts/0x0eWwN7SDY", label: "Pt 4. Love Across Time (feat. Draconia) | Malfoy x Potter | #draconiamalfoy #civilization"}
+      - {url: "https://www.youtube.com/shorts/4wlZA4MDymo", label: "Pt 3. Love Across Time (feat. Draconia) | Malfoy x Potter | #draconiamalfoy #civilization"}
+      - {url: "https://www.youtube.com/shorts/keD-YBE732g", label: "Pt 2. Love Across Time (feat. Draconia) | Malfoy x Potter | #draconiamalfoy #civilization"}
+      - {url: "https://www.youtube.com/shorts/J8DqfToouq4", label: "Pt 1. Love Across Time (feat. Draconia) | Malfoy x Potter | #draconiamalfoy #civilization"}
+      - {url: "https://www.youtube.com/shorts/GGZCT12vB-g", label: "Draconia Malfoy x Potter | A Walk to Remember | #bach"}
+      - {url: "https://www.youtube.com/shorts/6i_Qc0vbL4I", label: "Draconia Malfoy x Potter | Have Yourself a Merry Little Christmas | Vertical | #draconiamalfoy"}
+    tags: [video, youtube]

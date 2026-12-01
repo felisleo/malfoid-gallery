@@ -3100,9 +3100,6 @@ works:
     creator: "MateSpace (@matespace)"
     url: "https://www.youtube.com/@matespace"
     also: ["https://malfoid.duckdns.org/video/MateSpace/"]
-    videos:
-      - {url: "https://www.youtube.com/watch?v=2DEZj8Daq9I", label: "Pt. 10.5 | Draconia has something to say | Dracalia Malfoy series | #malfoid #wholesome #sisters"}
-      - {url: "https://www.youtube.com/watch?v=DtZZQI2IHz0", label: "BLOOPERS for Christmas Decorations episode! | Dracalia Malfoy series | #malfoid #bloopers"}
     added: 2026-11-20
     summary: "Malfoid videos by MateSpace, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
