@@ -12,3 +12,4 @@ references/malfoid-artwork-archive.png
 
 # macOS Finder metadata
 .DS_Store
+scripts/archive_sync/data/
