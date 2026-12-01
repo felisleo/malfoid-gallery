@@ -35711,3 +35711,27 @@ works:
       - {url: "https://www.youtube.com/shorts/GGZCT12vB-g", label: "Draconia Malfoy x Potter | A Walk to Remember | #bach"}
       - {url: "https://www.youtube.com/shorts/6i_Qc0vbL4I", label: "Draconia Malfoy x Potter | Have Yourself a Merry Little Christmas | Vertical | #draconiamalfoy"}
     tags: [video, youtube]
+  - id: "creator-antilitist"
+    title: "Antilitist"
+    first_name: "Draconia"
+    kind: [creator, video]
+    creator: "@Antilitist"
+    url: "https://x.com/Antilitist"
+    language: "English"
+    added: 2026-12-01
+    summary: "Malfoid AI music video on X by @Antilitist."
+    videos:
+      - {url: "https://x.com/Antilitist/status/2127640090096886161", label: "Still not there. Are you still Yearning? (AI music video), 2026-12-01"}
+    tags: [video, x]
+  - id: "creator-joshrother"
+    title: "JoshRother"
+    first_name: ""
+    kind: [creator, video]
+    creator: "@JoshRother"
+    url: "https://x.com/JoshRother"
+    language: "English"
+    added: 2026-12-01
+    summary: "Malfoid story video on X by @JoshRother."
+    videos:
+      - {url: "https://x.com/JoshRother/status/2127399997264310409", label: "A year after the Yule Ball, after things were going so well (story video), 2026-11-30"}
+    tags: [video, x]

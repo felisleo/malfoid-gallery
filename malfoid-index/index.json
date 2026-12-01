@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-01",
-  "count": 4086,
+  "count": 4088,
   "greylisted_count": 805,
   "works": [
     {
@@ -96799,6 +96799,66 @@
         {
           "url": "https://www.youtube.com/shorts/6i_Qc0vbL4I",
           "label": "Draconia Malfoy x Potter | Have Yourself a Merry Little Christmas | Vertical | #draconiamalfoy",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-antilitist",
+      "title": "Antilitist",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "@Antilitist",
+      "first_name": "Draconia",
+      "url": "https://x.com/Antilitist",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-01",
+      "summary": "Malfoid AI music video on X by @Antilitist.",
+      "tags": [
+        "video",
+        "x"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://x.com/Antilitist/status/2127640090096886161",
+          "label": "Still not there. Are you still Yearning? (AI music video), 2026-12-01",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-joshrother",
+      "title": "JoshRother",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "@JoshRother",
+      "first_name": "",
+      "url": "https://x.com/JoshRother",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-01",
+      "summary": "Malfoid story video on X by @JoshRother.",
+      "tags": [
+        "video",
+        "x"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://x.com/JoshRother/status/2127399997264310409",
+          "label": "A year after the Yule Ball, after things were going so well (story video), 2026-11-30",
           "also": []
         }
       ],
