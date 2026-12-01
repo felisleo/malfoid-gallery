@@ -1,0 +1,11 @@
+id: "2026-12-01-31days-21"
+title: "Day 21: Secret Santa"
+theme: "31days"
+tags: ["31days", "christmas", "secret-santa"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the reference images for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. Do not copy outfits or backgrounds from the references.\n\nShe has exactly two arms and two hands. No extra limbs.\n\nNo third arm behind her back unless that hand is her real second hand — in that case the other hand must be empty or the only other hand.\n\nScene: Secret Santa at a cozy party. She stands in a decorated living room, holding out a beautifully wrapped green-and-gold gift in both hands toward the viewer, while a second, clearly jokey gift peeks from under her arm: a small lump of decorative coal tied with a cute red bow. Smug as if both gifts are perfectly appropriate. Other wrapped gifts on a table behind her, no other people clearly shown. Both hands visible and correctly attached.\n\nOutfit: a forest-green knit sweater and grey pleated skirt, black knee socks. Not a ball gown.\n\nExpression: mischievous tsundere smirk, blush, looking at the viewer as if this is a completely normal Secret Santa gift.\n\nWarm party lighting, full scene background, three-quarter body. SFW, modest clothing, adult proportions. No text, letters, numerals, name tags with writing, watermarks, or logos."
+image: "images/2026-12-01-31days-21.jpg"
+size: "864x1152"
+notes: "Batch 2 of #31DaysOfMalfoid. Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152). A nice gift in both hands and a bow-tied lump of coal tucked under her arm. No advent-card overlap."

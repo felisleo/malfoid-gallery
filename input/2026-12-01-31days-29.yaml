@@ -1,0 +1,12 @@
+id: "2026-12-01-31days-29"
+title: "Day 29: Awkward holiday portrait"
+theme: "31days"
+tags: ["31days", "christmas", "photo"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+pose_ref: "references/poses/shisei-U001-front.webp"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the first two reference images for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. The third image is a faceless mannequin used ONLY for pose: both hands forming a heart shape in front of her chest. Copy only that hand pose, not the mannequin's look.\n\nShe has exactly two arms and two hands, both making the heart. No extra limbs. Five fingers on each hand as needed for a heart shape, not fused badly.\n\nScene: an awkward Christmas-card portrait. She is posed stiffly in front of a slightly cheesy studio or formal backdrop: a decorated Christmas tree, a plain festive drape, maybe a few gifts at her feet, soft portrait lighting. It looks like a holiday card photo she is reluctantly posing for. No other people in the portrait.\n\nOutfit: a tasteful but slightly stiff festive red sweater with a simple cream-and-green snowflake pattern (NOT the garish ugly reindeer sweater), grey pleated skirt, black knee socks. Modest. Not a ball gown. No Santa hat.\n\nExpression: a forced, slightly stiff almost-smile that is still tsundere, deep blush, eyes a little deadpan, as if she was told to make a heart and hates every second of it.\n\nClean portrait lighting, full or three-quarter body, studio-like background. SFW, modest clothing, adult proportions. No text, letters, numerals, 'Merry Christmas' banners, watermarks, or logos."
+image: "images/2026-12-01-31days-29.jpg"
+size: "864x1152"
+notes: "Batch 2 of #31DaysOfMalfoid. Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152). pose_ref: shisei-U001-front (both hands heart at chest). Distinct from Day 7 (ugly reindeer sweater). No advent-card overlap."

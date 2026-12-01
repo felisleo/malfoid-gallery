@@ -1,0 +1,11 @@
+id: "2026-12-01-31days-27"
+title: "Day 27: Lazy holiday"
+theme: "31days"
+tags: ["31days", "christmas", "lazy"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the reference images for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. Do not copy outfits or backgrounds from the references.\n\nShe has exactly two arms and two hands. No extra limbs.\n\nScene: a lazy holiday day, not a movie-night TV portrait and not a food-coma slump. She is still in pajamas at midday, sprawled comfortably on a sofa with a video-game controller in both hands, a plate of leftover pie on the coffee table, a window showing bright winter daylight, a blanket over her legs. Soft unproductive bliss. No television as the focus (if a screen is on it is a game with no readable text). Both hands visible on the controller.\n\nOutfit: modest long-sleeved forest-green pajamas, fully covering, maybe slightly sloppy, hair a little less perfectly tidy than usual but the side braid remains. No Santa hat.\n\nExpression: smug lazy tsundere, small smile, blush, zero intention of being productive.\n\nBright daytime indoor lighting, full scene background, three-quarter body. SFW, modest clothing, adult proportions. No text, letters, numerals, watermarks, or logos, including none on the controller or any screen."
+image: "images/2026-12-01-31days-27.jpg"
+size: "864x1152"
+notes: "Batch 2 of #31DaysOfMalfoid. Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152). Distinct from Day 14 (movie night) and Day 26 (food coma): daytime pajamas, gaming, leftover pie."

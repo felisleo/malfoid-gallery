@@ -1,0 +1,11 @@
+id: "2026-12-01-31days-18"
+title: "Day 18: Dear Santa"
+theme: "31days"
+tags: ["31days", "christmas", "letter"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the reference images for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. Do not copy outfits or backgrounds from the references.\n\nShe has exactly two arms and two hands. No extra limbs.\n\nScene: Dear Santa. She sits at a wooden desk in a cozy lamp-lit room, writing a long Christmas list. A sheet of cream paper trails off the desk, very long, with only messy illegible scribbles and loops for handwriting — no readable letters, words or numbers anywhere on the letter, envelope, or in the scene. A quill or pen in one hand, the other hand holding the paper steady. A few crumpled rejected drafts (also unreadable scribbles) in a small pile. A window with snow at night, a candle, a tiny sprig of holly. Both hands visible.\n\nOutfit: white shirt, grey school vest, green-and-silver striped tie, grey pleated skirt. Not a ball gown.\n\nExpression: concentrated tsundere thinking face, slight smirk, blush, as if the list is not entirely serious.\n\nWarm desk-lamp lighting, full scene background, three-quarter body. SFW, modest clothing, adult proportions. No text, letters, numerals, watermarks, or logos — including no readable writing on the letter."
+image: "images/2026-12-01-31days-18.jpg"
+size: "864x1152"
+notes: "Batch 2 of #31DaysOfMalfoid. Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152). The letter is long cursive scribble, not readable words. No advent-card overlap."

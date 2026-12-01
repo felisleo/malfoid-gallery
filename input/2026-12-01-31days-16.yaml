@@ -1,0 +1,11 @@
+id: "2026-12-01-31days-16"
+title: "Day 16: Snowball fight, no mercy"
+theme: "31days"
+tags: ["31days", "christmas", "snowball"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the reference images for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. Do not copy outfits or backgrounds from the references.\n\nCRITICAL ANATOMY: exactly two arms and two hands, correctly attached to her shoulders. Her right arm is drawn back holding a packed snowball, ready to throw; her left arm is forward for balance. No extra arms, no extra hands, no broken wrists, no fused fingers.\n\nScene: a no-mercy snowball fight in a snowy castle courtyard in daylight. Snowballs mid-air, snow exploding on a stone wall, her hair and coat dusted with snow. A faint optional wisp of green-silver sparkle around the snowball in her throwing hand, hinting at a little magic. She is the only clearly visible person. Both hands visible.\n\nOutfit: a dark green wool coat, cream scarf, grey pleated skirt, black knee socks, mittens or bare hands (if bare, only two hands). Not a ball gown.\n\nExpression: fierce playful tsundere smirk, blush, competitive fire in her green eyes. No mercy.\n\nCool winter daylight, full scene background, full or three-quarter body, dynamic action pose. SFW, modest clothing, adult proportions. No text, letters, numerals, watermarks, or logos."
+image: "images/2026-12-01-31days-16.jpg"
+size: "864x1152"
+notes: "Batch 2 of #31DaysOfMalfoid. Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152). First pass had orange fire / heterochromia on one eye; a second GenerateImage edit pass kept the composition and made both eyes green, with magic only around the snowball. No advent-card overlap."

@@ -1,0 +1,12 @@
+id: "2026-12-01-31days-11"
+title: "Day 11: Santa's little helper"
+theme: "31days"
+tags: ["31days", "christmas", "elf"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+pose_ref: "references/poses/shisei-P018-front.webp"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the first two reference images for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. The third image is a faceless mannequin used ONLY for pose and camera angle: standing facing forward with both hands firmly on her hips, elbows out. Copy only that pose and angle, not the mannequin's look.\n\nShe has exactly two arms and two hands, both on her hips. No extra limbs.\n\nScene: she has been recruited as Santa's little helper and is not happy about it. A cozy workshop or North-Pole-like gift room behind her (shelves of wrapped gifts, a workbench, fairy lights), but she is the only person.\n\nOutfit: a modest, fully covering Christmas-elf costume on an adult woman: a green tunic dress with red and white trim that reaches mid-thigh over opaque red-and-green striped tights, a brown belt, curly-toed elf shoes with bells, and a green elf hat with a white trim and a bell. Not revealing, not tight, not lingerie, not a sexy elf. Not a ball gown. Her ears stay normal human ears (no elf ear redesign). The side braid still shows under the hat.\n\nExpression: deeply unimpressed tsundere scowl, heavy blush, glaring at the viewer as if this hat was not her idea.\n\nWarm workshop lighting, full scene background, full or three-quarter body so the costume is clear. SFW, modest clothing, adult proportions. No text, letters, numerals, watermarks, or logos."
+image: "images/2026-12-01-31days-11.jpg"
+size: "864x1152"
+notes: "Batch 2 of #31DaysOfMalfoid. Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152). pose_ref: shisei-P018-front (both hands on hips). Modest adult elf costume, no advent-card overlap."

@@ -1,0 +1,12 @@
+id: "2026-12-01-31days-08"
+title: "Day 8: Excessive Christmas decorating"
+theme: "31days"
+tags: ["31days", "christmas", "decorating"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+pose_ref: "references/poses/shisei-P019-diag.webp"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the first two reference images for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. The third image is a faceless mannequin used ONLY for pose and camera angle: standing with both arms stretched straight up high overhead. Copy only that pose and angle, not the mannequin's look.\n\nShe has exactly two arms and two hands. No extra limbs.\n\nScene: decorating the HOUSE for Christmas, not decorating a tree as the main action. She stands on a small step in a living room, arms stretched overhead, hanging yet another evergreen garland along already overcrowded picture-rail moulding. The room is excessively decorated: wreaths on every door and window, garlands on the mantel, banister and shelves, too many fairy lights, hanging ornaments, candles. A Christmas tree may appear already finished in the background, but the joke is the rest of the house. Both hands visible holding the garland up.\n\nOutfit: a forest-green knit sweater and grey pleated skirt, black knee socks and loafers. Not a ball gown.\n\nExpression: smug tsundere pride, faint blush, as if this is exactly the right amount of decoration and anyone who disagrees is wrong.\n\nWarm indoor lighting, full scene background, full or three-quarter body. SFW, modest clothing, adult proportions. No text, letters, numerals, watermarks, or logos."
+image: "images/2026-12-01-31days-08.jpg"
+size: "864x1152"
+notes: "Batch 2 of #31DaysOfMalfoid. Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152). pose_ref: shisei-P019-diag (arms stretched overhead). Distinct from Day 1 / Advent 4 / Advent 23 (tree decorating) and Advent 17 (wreath crafting): the house itself is over-decorated."

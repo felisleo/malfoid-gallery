@@ -1,0 +1,11 @@
+id: "2026-12-01-31days-10"
+title: "Day 10: Reluctant carolling"
+theme: "31days"
+tags: ["31days", "christmas", "carolling"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the reference images for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. Do not copy outfits or backgrounds from the references.\n\nShe has exactly two arms and two hands. No extra limbs.\n\nScene: reluctant Christmas carolling outdoors at night, NOT at a piano. She stands on a snowy village street under a lamp, holding an open songbook (the pages show only musical-staff-like scribbles or blank staves, no readable words or letters). She is mid-phrase, singing reluctantly, looking away. Blurred backs of other carollers may appear in the background, but she is the only clearly drawn person. Falling snow, wreaths on doors, warm windows. Both hands visible holding the book.\n\nOutfit: a dark green wool coat, cream knit scarf, grey skirt, black knee socks and loafers. Not a ball gown. Not an evening dress.\n\nExpression: classic tsundere reluctance, annoyed pout, blush, as if someone dragged her here against her will and she is only singing because she has to.\n\nCool night lighting with warm window glow, full scene background, three-quarter or full body. SFW, modest clothing, adult proportions. No text, letters, numerals, lyrics, watermarks, or logos."
+image: "images/2026-12-01-31days-10.jpg"
+size: "864x1152"
+notes: "Batch 2 of #31DaysOfMalfoid. Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152). Distinct from Advent 13 (carols at the piano): outdoor reluctant carolling. The songbook shows staves and notes but no lyrics."

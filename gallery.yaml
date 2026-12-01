@@ -721,3 +721,171 @@ entries:
     image: "images/2026-12-01-31days-07.jpg"
     planned: 2026-12-07
     posted:
+  - id: "2026-12-01-31days-08"
+    title: "Day 8: Excessive Christmas decorating"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-08.yaml"
+    image: "images/2026-12-01-31days-08.jpg"
+    planned: 2026-12-08
+    posted:
+  - id: "2026-12-01-31days-09"
+    title: "Day 9: A snow-Malfoid"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-09.yaml"
+    image: "images/2026-12-01-31days-09.jpg"
+    planned: 2026-12-09
+    posted:
+  - id: "2026-12-01-31days-10"
+    title: "Day 10: Reluctant carolling"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-10.yaml"
+    image: "images/2026-12-01-31days-10.jpg"
+    planned: 2026-12-10
+    posted:
+  - id: "2026-12-01-31days-11"
+    title: "Day 11: Santa's little helper"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-11.yaml"
+    image: "images/2026-12-01-31days-11.jpg"
+    planned: 2026-12-11
+    posted:
+  - id: "2026-12-01-31days-12"
+    title: "Day 12: Baking catastrophe"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-12.yaml"
+    image: "images/2026-12-01-31days-12.jpg"
+    planned: 2026-12-12
+    posted:
+  - id: "2026-12-01-31days-13"
+    title: "Day 13: Mistletoe ambush"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-13.yaml"
+    image: "images/2026-12-01-31days-13.jpg"
+    planned: 2026-12-13
+    posted:
+  - id: "2026-12-01-31days-14"
+    title: "Day 14: Christmas movie night"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-14.yaml"
+    image: "images/2026-12-01-31days-14.jpg"
+    planned: 2026-12-14
+    posted:
+  - id: "2026-12-01-31days-15"
+    title: "Day 15: Ridiculous gingerbread castle"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-15.yaml"
+    image: "images/2026-12-01-31days-15.jpg"
+    planned: 2026-12-15
+    posted:
+  - id: "2026-12-01-31days-16"
+    title: "Day 16: Snowball fight, no mercy"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-16.yaml"
+    image: "images/2026-12-01-31days-16.jpg"
+    planned: 2026-12-16
+    posted:
+  - id: "2026-12-01-31days-17"
+    title: "Day 17: Padoru Malfoid"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-17.yaml"
+    image: "images/2026-12-01-31days-17.jpg"
+    planned: 2026-12-17
+    posted:
+  - id: "2026-12-01-31days-18"
+    title: "Day 18: Dear Santa"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-18.yaml"
+    image: "images/2026-12-01-31days-18.jpg"
+    planned: 2026-12-18
+    posted:
+  - id: "2026-12-01-31days-19"
+    title: "Day 19: Christmas dinner disaster"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-19.yaml"
+    image: "images/2026-12-01-31days-19.jpg"
+    planned: 2026-12-19
+    posted:
+  - id: "2026-12-01-31days-20"
+    title: "Day 20: Cozy by the fire, with owl"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-20.yaml"
+    image: "images/2026-12-01-31days-20.jpg"
+    planned: 2026-12-20
+    posted:
+  - id: "2026-12-01-31days-21"
+    title: "Day 21: Secret Santa"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-21.yaml"
+    image: "images/2026-12-01-31days-21.jpg"
+    planned: 2026-12-21
+    posted:
+  - id: "2026-12-01-31days-22"
+    title: "Day 22: Ice skating, not falling (mostly)"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-22.yaml"
+    image: "images/2026-12-01-31days-22.jpg"
+    planned: 2026-12-22
+    posted:
+  - id: "2026-12-01-31days-23"
+    title: "Day 23: Reindeer Malfoid"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-23.yaml"
+    image: "images/2026-12-01-31days-23.jpg"
+    planned: 2026-12-23
+    posted:
+  - id: "2026-12-01-31days-24"
+    title: "Day 24: Christmas Eve, sneaking a gift"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-24.yaml"
+    image: "images/2026-12-01-31days-24.jpg"
+    planned: 2026-12-24
+    posted:
+  - id: "2026-12-01-31days-25"
+    title: "Day 25: Christmas morning"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-25.yaml"
+    image: "images/2026-12-01-31days-25.jpg"
+    planned: 2026-12-25
+    posted:
+  - id: "2026-12-01-31days-26"
+    title: "Day 26: Holiday food coma"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-26.yaml"
+    image: "images/2026-12-01-31days-26.jpg"
+    planned: 2026-12-26
+    posted:
+  - id: "2026-12-01-31days-27"
+    title: "Day 27: Lazy holiday"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-27.yaml"
+    image: "images/2026-12-01-31days-27.jpg"
+    planned: 2026-12-27
+    posted:
+  - id: "2026-12-01-31days-28"
+    title: "Day 28: Snowed in"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-28.yaml"
+    image: "images/2026-12-01-31days-28.jpg"
+    planned: 2026-12-28
+    posted:
+  - id: "2026-12-01-31days-29"
+    title: "Day 29: Awkward holiday portrait"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-29.yaml"
+    image: "images/2026-12-01-31days-29.jpg"
+    planned: 2026-12-29
+    posted:
+  - id: "2026-12-01-31days-30"
+    title: "Day 30: Holiday magic"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-30.yaml"
+    image: "images/2026-12-01-31days-30.jpg"
+    planned: 2026-12-30
+    posted:
+  - id: "2026-12-01-31days-31"
+    title: "Day 31: New Year's Eve"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-31.yaml"
+    image: "images/2026-12-01-31days-31.jpg"
+    planned: 2026-12-31
+    posted:

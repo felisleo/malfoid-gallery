@@ -1,0 +1,11 @@
+id: "2026-12-01-31days-17"
+title: "Day 17: Padoru Malfoid"
+theme: "31days"
+tags: ["31days", "christmas", "padoru"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+prompt: "Polished anime illustration, portrait 3:4, of Padoru Malfoid: a chibi, super-deformed festive meme treatment of Draconia Malfoid, a 21-year-old character. Keep her identity: pale-blonde hair with a side braid, bright green eyes, silver teardrop earrings, a hint of tsundere blush. Chibi proportions (large head, small body), clean polished anime coloring, not a rough doodle.\n\nShe has exactly two arms, two hands, two legs and two feet. No extra limbs.\n\nPose: the classic Padoru running pose. She is running toward the viewer's right, one knee lifted high in a mid-stride run, the other leg kicking back, both arms pumping in a cheerful running motion. Full body clearly in frame, centered, with a little empty space around her.\n\nOutfit: a classic red Santa dress with thick white fur trim at the hem, collar and cuffs, a black belt, a floppy red Santa hat with white trim and a white pom-pom, white mittens, and simple black shoes or boots. Modest chibi clothing, fully covering. Not a sexy costume.\n\nExpression: a bright, slightly forced festive smile with a tsundere blush, as if she was made to do the meme pose and is committing anyway.\n\nBackground: simple soft cream or pale festive gradient with a few gentle snowflakes and tiny sparkles, no busy scenery, no other characters.\n\nSFW, cute chibi, adult character in chibi form. No text, no letters, no 'PADORU' word, no numerals, no watermarks, no logos."
+image: "images/2026-12-01-31days-17.jpg"
+size: "864x1152"
+notes: "Batch 2 of #31DaysOfMalfoid. Also used references/draconia-vest-fullbody.jpg and images/2026-11-03-christmas-1.jpg as character references, interpreted as chibi. Generated with cursor.studio GenerateImage at 3:4 (864x1152). Classic running Santa-chibi treatment, no PADORU lettering. No advent-card overlap."

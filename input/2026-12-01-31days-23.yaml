@@ -1,0 +1,11 @@
+id: "2026-12-01-31days-23"
+title: "Day 23: Reindeer Malfoid"
+theme: "31days"
+tags: ["31days", "christmas", "reindeer"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the reference images for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. Do not copy outfits or backgrounds from the references.\n\nShe has exactly two arms and two hands. No extra limbs.\n\nShe stays a human woman in a costume, not a transformed animal, not furry, no muzzle. Normal human face with a small shiny red clown-style nose stuck on, and a pair of brown reindeer antlers on a headband in her hair. Her side braid is still visible.\n\nScene: Reindeer Malfoid, mortified in costume. She stands indoors at a festive gathering, wearing the antlers and red nose, a string of sleigh bells around her waist or as a sash, maybe a simple brown or tan capelet with white trim over her regular clothes. She tugs at the bells or the nose with one hand, the other hand at her side or half-hiding her face. Both hands visible.\n\nOutfit: modest, fully covering: cream sweater, grey pleated skirt, the capelet and bells, black knee socks. Not a ball gown. Not an ugly Christmas sweater. SFW, no suggestive costume.\n\nExpression: mortified tsundere, deep blush, offended pout, looking away, as if someone made her wear the nose.\n\nWarm indoor party lighting, full scene background, three-quarter or full body. Adult proportions. No text, letters, numerals, watermarks, or logos."
+image: "images/2026-12-01-31days-23.jpg"
+size: "864x1152"
+notes: "Batch 2 of #31DaysOfMalfoid. Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152). Costume only (antlers, red nose, capelet, sleigh bells), not a transformation. No advent-card overlap."

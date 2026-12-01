@@ -1,0 +1,12 @@
+id: "2026-12-01-31days-31"
+title: "Day 31: New Year's Eve"
+theme: "31days"
+tags: ["31days", "new-year", "fireworks"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+pose_ref: "references/poses/shisei-P029-front.webp"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the first two reference images for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. The third image is a faceless mannequin used ONLY for a standing pose with long hair flowing in the wind, arms relaxed. Copy only that sense of pose and wind, not the mannequin's look.\n\nShe has exactly two arms and two hands. No extra limbs.\n\nScene: New Year's Eve. She stands on a stone balcony or at tall open doors, night sky filled with colorful fireworks (gold, green, silver, red bursts), a winter wind moving her hair and dress. She holds a champagne flute in one hand (she is 21), the other hand on the balcony rail. Streamers or a paper crown slightly askew may hint at party chaos. No clock face with numbers, no countdown numerals, no readable party signs. Both hands visible.\n\nOutfit: her elegant green-and-silver embroidered evening gown from the gown reference, with a modest neckline, plus a cream shawl against the cold. Formal, SFW, adult.\n\nExpression: a rare soft almost-happy look at the fireworks, blush, then a hint of tsundere as if she did not come out here to be sentimental.\n\nCool night and warm firework glow, full scene background, three-quarter or full body. SFW, modest formal clothing, adult proportions. No text, letters, numerals, watermarks, or logos."
+image: "images/2026-12-01-31days-31.jpg"
+size: "864x1152"
+notes: "Batch 2 of #31DaysOfMalfoid. Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152). pose_ref: shisei-P029-front (hair flowing in the wind). No countdown numerals. No advent-card overlap."

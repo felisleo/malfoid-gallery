@@ -1,0 +1,11 @@
+id: "2026-12-01-31days-09"
+title: "Day 9: A snow-Malfoid"
+theme: "31days"
+tags: ["31days", "christmas", "snowman"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the reference images for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. Do not copy outfits or backgrounds from the references.\n\nShe has exactly two arms and two hands. No extra limbs.\n\nScene: she has built a snow-sculpture of HERSELF, not a generic three-ball snowman with a carrot. The snow-Malfoid stands beside her: a snow figure with a sculpted side braid, a green-and-silver striped scarf, stick-thin smug eyebrows, and a little proud smirk carved in the snow. She stands next to her snow double in a snowy castle garden in daytime, one hand adjusting the scarf on the snow figure, the other hand at her side. Both hands visible.\n\nOutfit: a dark green wool coat, cream scarf, grey pleated skirt, black knee socks, gloves in one pocket or already off one hand so she can adjust the scarf. Not a ball gown. No Santa hat.\n\nExpression: embarrassed tsundere blush, looking aside as if she did not sculpt her own face on purpose.\n\nCool winter daylight, falling snow, full scene background, full or three-quarter body. SFW, modest clothing, adult proportions. No text, letters, numerals, watermarks, or logos."
+image: "images/2026-12-01-31days-09.jpg"
+size: "864x1152"
+notes: "Batch 2 of #31DaysOfMalfoid. Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152). Distinct from Advent 15 (building a generic snowman): this is a snow sculpture of herself."

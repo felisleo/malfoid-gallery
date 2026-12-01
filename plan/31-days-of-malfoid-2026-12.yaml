@@ -1,4 +1,4 @@
-# #31DaysOfMalfoid: December 2026 posting plan (batch 1, Days 1-7).
+# #31DaysOfMalfoid: December 2026 posting plan (Days 1-31).
 # These are ADDITIONS alongside the Daily Malfoid Advent cards in
 # plan/daily-malfoid-2026-12.yaml (advent-01..24). That file is unchanged.
 # December will have two posts a day: the Advent / Daily Malfoid card, and this
@@ -13,8 +13,8 @@
 # Rednote: Chinese title max ~20 chars, body, tags (max 5); tick 内容由AI生成 when posting.
 series: "#31DaysOfMalfoid"
 month: "2026-12"
-batch: 1
-days_covered: "1-7"
+batch: "1-2"
+days_covered: "1-31"
 suggested_slot: "07:00 JST (a suggestion for the second daily post, beside the Advent evening slot; adjust freely)"
 ai_disclosure:
   x: "#AIart in the hashtags; use any AI/content label X offers when posting"
@@ -184,4 +184,557 @@ days:
       body: "#31DaysOfMalfoid Day 7 🧥\n我是被激将的，这件毛衣以后不许再提\n不准笑\nI was dared. Stop smiling."
       tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
 
-# Gallery index entries for these days are in gallery.yaml (appended, same planned dates).
+  - date: 2026-12-08
+    label: "#31DaysOfMalfoid Day 8"
+    id: "2026-12-01-31days-08"
+    type: image
+    media: "images/2026-12-01-31days-08.jpg"
+    image: "images/2026-12-01-31days-08.jpg"
+    theme: "Day 8: Excessive Christmas decorating"
+    x:
+      caption: "#31DaysOfMalfoid Day 8 🏠 There is no such thing as too many wreaths. I measured."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 8 🏠 Garlands, wreaths, lights, and then one more garland. She measured. This is the correct amount."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "there is no such thing as too many wreaths 🏠"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "装饰再多也不够🏠"
+      body: "#31DaysOfMalfoid Day 8 🏠\n花环再多也不够，我量过了\n这就是刚好的量\nThere is no such thing as too many wreaths."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-09
+    label: "#31DaysOfMalfoid Day 9"
+    id: "2026-12-01-31days-09"
+    type: image
+    media: "images/2026-12-01-31days-09.jpg"
+    image: "images/2026-12-01-31days-09.jpg"
+    theme: "Day 9: A snow-Malfoid"
+    x:
+      caption: "#31DaysOfMalfoid Day 9 ⛄ It is a perfectly normal snowman. The resemblance is a coincidence."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 9 ⛄ She built a snow-Malfoid and is pretending the braid, the scarf and the smirk are a coincidence."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "she built a snowman that looks exactly like her ⛄"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "雪人长得像我才怪⛄"
+      body: "#31DaysOfMalfoid Day 9 ⛄\n这是个很普通的雪人\n长得像我纯属巧合\nThe resemblance is a coincidence."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-10
+    label: "#31DaysOfMalfoid Day 10"
+    id: "2026-12-01-31days-10"
+    type: image
+    media: "images/2026-12-01-31days-10.jpg"
+    image: "images/2026-12-01-31days-10.jpg"
+    theme: "Day 10: Reluctant carolling"
+    x:
+      caption: "#31DaysOfMalfoid Day 10 🎶 I was not dragged here. I am simply... participating. Under protest."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 10 🎶 Outdoor carols, a songbook, and a tsundere who was definitely not dragged along. She is participating. Under protest."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "she is carolling under protest 🎶"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "唱诗是被拉来的🎶"
+      body: "#31DaysOfMalfoid Day 10 🎶\n我才不是被拉来的\n只是在抗议性地参加\nParticipating. Under protest."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-11
+    label: "#31DaysOfMalfoid Day 11"
+    id: "2026-12-01-31days-11"
+    type: image
+    media: "images/2026-12-01-31days-11.jpg"
+    image: "images/2026-12-01-31days-11.jpg"
+    theme: "Day 11: Santa's little helper"
+    x:
+      caption: "#31DaysOfMalfoid Day 11 🧝 This hat was not my idea. The bells are a hostage situation."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 11 🧝 Recruited as Santa's little helper, hands on hips, deeply unimpressed. The hat was not her idea."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "she was recruited as an elf and she is not happy 🧝"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "这顶帽子不是我的主意🧝"
+      body: "#31DaysOfMalfoid Day 11 🧝\n这顶帽子不是我的主意\n铃铛也是绑票现场\nThis hat was not my idea."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-12
+    label: "#31DaysOfMalfoid Day 12"
+    id: "2026-12-01-31days-12"
+    type: image
+    media: "images/2026-12-01-31days-12.jpg"
+    image: "images/2026-12-01-31days-12.jpg"
+    theme: "Day 12: Baking catastrophe"
+    x:
+      caption: "#31DaysOfMalfoid Day 12 🍪 The flour started it. The cookies are still salvageable. Probably."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 12 🍪 Flour in her hair, dough on the counter, and a tray of slightly betrayed gingerbread. The flour started it."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "christmas baking was going so well 🍪"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "面粉先动手的🍪"
+      body: "#31DaysOfMalfoid Day 12 🍪\n面粉先动手的\n饼干大概……还能抢救\nThe flour started it. Probably salvageable."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-13
+    label: "#31DaysOfMalfoid Day 13"
+    id: "2026-12-01-31days-13"
+    type: image
+    media: "images/2026-12-01-31days-13.jpg"
+    image: "images/2026-12-01-31days-13.jpg"
+    theme: "Day 13: Mistletoe ambush"
+    x:
+      caption: "#31DaysOfMalfoid Day 13 💋 I didn't hang this. I'm just... holding it. Don't look up."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 13 💋 Caught on the stairs with a sprig of mistletoe in her hand. She didn't hang this. She's just holding it. Don't look up."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "she's just holding the mistletoe, allegedly 💋"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "槲寄生我只是拿着💋"
+      body: "#31DaysOfMalfoid Day 13 💋\n我没有挂这个，只是拿着而已\n不许抬头\nI'm just holding it. Don't look up."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-14
+    label: "#31DaysOfMalfoid Day 14"
+    id: "2026-12-01-31days-14"
+    type: image
+    media: "images/2026-12-01-31days-14.jpg"
+    image: "images/2026-12-01-31days-14.jpg"
+    theme: "Day 14: Christmas movie night"
+    x:
+      caption: "#31DaysOfMalfoid Day 14 🎬 I'm not watching. I'm supervising the movie. Stop staring."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 14 🎬 Pajamas, a blanket, popcorn, and a holiday movie she is definitely only supervising. Stop staring."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "she's not watching, she's supervising 🎬"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "我才没有在认真看🎬"
+      body: "#31DaysOfMalfoid Day 14 🎬\n我没有在看，我只是在监督这部电影\n不许盯着我\nI'm supervising the movie. Stop staring."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-15
+    label: "#31DaysOfMalfoid Day 15"
+    id: "2026-12-01-31days-15"
+    type: image
+    media: "images/2026-12-01-31days-15.jpg"
+    image: "images/2026-12-01-31days-15.jpg"
+    theme: "Day 15: Ridiculous gingerbread castle"
+    x:
+      caption: "#31DaysOfMalfoid Day 15 🏰 It's supposed to be that tall. The leaning tower is a feature."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 15 🏰 An extremely extra gingerbread castle, one turret already leaning, and a tsundere who is very proud of it. It's a feature."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "the gingerbread castle is supposed to be that tall 🏰"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "姜饼城堡就要这么高🏰"
+      body: "#31DaysOfMalfoid Day 15 🏰\n就要这么高，斜塔是设计\nThe leaning tower is a feature."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-16
+    label: "#31DaysOfMalfoid Day 16"
+    id: "2026-12-01-31days-16"
+    type: image
+    media: "images/2026-12-01-31days-16.jpg"
+    image: "images/2026-12-01-31days-16.jpg"
+    theme: "Day 16: Snowball fight, no mercy"
+    x:
+      caption: "#31DaysOfMalfoid Day 16 ☃️ No rules. No mercy. Magic is just efficient."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 16 ☃️ Snowball fight in the courtyard: no rules, no mercy, and a little green-silver magic because it is more efficient."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "no rules, no mercy, magic optional ☃️"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "打雪仗没有规矩☃️"
+      body: "#31DaysOfMalfoid Day 16 ☃️\n没有规矩，也不会手软\n魔法只是更有效率\nNo rules. No mercy. Magic is just efficient."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-17
+    label: "#31DaysOfMalfoid Day 17"
+    id: "2026-12-01-31days-17"
+    type: image
+    media: "images/2026-12-01-31days-17.jpg"
+    image: "images/2026-12-01-31days-17.jpg"
+    theme: "Day 17: Padoru Malfoid"
+    x:
+      caption: "#31DaysOfMalfoid Day 17 🎅 Don't call it that. I'm simply... running. Festively."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 17 🎅 Padoru Malfoid. She will not be calling it that. She is simply running. Festively."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "padoru malfoid, she will not be calling it that 🎅"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "不许那么叫我🎅"
+      body: "#31DaysOfMalfoid Day 17 🎅\n不许那么叫我\n我只是……在跑，节日性地\nI'm simply running. Festively."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-18
+    label: "#31DaysOfMalfoid Day 18"
+    id: "2026-12-01-31days-18"
+    type: image
+    media: "images/2026-12-01-31days-18.jpg"
+    image: "images/2026-12-01-31days-18.jpg"
+    theme: "Day 18: Dear Santa"
+    x:
+      caption: "#31DaysOfMalfoid Day 18 📝 The list is classified. Some of it is serious. Most of it isn't."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 18 📝 A very long Dear Santa list, mostly classified, only some of it serious. Don't try to read it."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "her dear santa list is classified 📝"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "给圣诞老人的清单📝"
+      body: "#31DaysOfMalfoid Day 18 📝\n清单是机密\n有一部分是认真的，大部分不是\nThe list is classified. Most of it isn't serious."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-19
+    label: "#31DaysOfMalfoid Day 19"
+    id: "2026-12-01-31days-19"
+    type: image
+    media: "images/2026-12-01-31days-19.jpg"
+    image: "images/2026-12-01-31days-19.jpg"
+    theme: "Day 19: Christmas dinner disaster"
+    x:
+      caption: "#31DaysOfMalfoid Day 19 🍗 I have everything under control. The gravy is improvising."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 19 🍗 Turkey, potatoes, cranberry, and a gravy boat that has started improvising. She has everything under control."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "the gravy is improvising 🍗"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "炖汁在自由发挥🍗"
+      body: "#31DaysOfMalfoid Day 19 🍗\n一切都在掌控之中\n只是炖汁在自由发挥\nI have everything under control. The gravy is improvising."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-20
+    label: "#31DaysOfMalfoid Day 20"
+    id: "2026-12-01-31days-20"
+    type: image
+    media: "images/2026-12-01-31days-20.jpg"
+    image: "images/2026-12-01-31days-20.jpg"
+    theme: "Day 20: Cozy by the fire, with owl"
+    x:
+      caption: "#31DaysOfMalfoid Day 20 🔥 I wasn't cozy. I was reading. The owl can stay."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 20 🔥 Fireplace, a blanket, a book, and a snowy owl on the armchair. She was not cozy. She was reading. The owl can stay."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "she wasn't cozy, she was reading 🔥"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "我只是在看书🔥"
+      body: "#31DaysOfMalfoid Day 20 🔥\n我没有在享受，我只是在看书\n猫头鹰可以留下\nI wasn't cozy. I was reading. The owl can stay."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-21
+    label: "#31DaysOfMalfoid Day 21"
+    id: "2026-12-01-31days-21"
+    type: image
+    media: "images/2026-12-01-31days-21.jpg"
+    image: "images/2026-12-01-31days-21.jpg"
+    theme: "Day 21: Secret Santa"
+    x:
+      caption: "#31DaysOfMalfoid Day 21 🎁 Secret Santa. One gift is nice. The other is a reminder. You're welcome."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 21 🎁 Secret Santa: a beautifully wrapped gift, and a lump of coal with a bow. One is nice. The other is a reminder. You're welcome."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "secret santa: one gift is nice, the other is a reminder 🎁"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "秘密圣诞礼物🎁"
+      body: "#31DaysOfMalfoid Day 21 🎁\n一份是心意，另一份是提醒\n不用谢\nOne gift is nice. The other is a reminder."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-22
+    label: "#31DaysOfMalfoid Day 22"
+    id: "2026-12-01-31days-22"
+    type: image
+    media: "images/2026-12-01-31days-22.jpg"
+    image: "images/2026-12-01-31days-22.jpg"
+    theme: "Day 22: Ice skating, not falling (mostly)"
+    x:
+      caption: "#31DaysOfMalfoid Day 22 ⛸️ I meant to be down here. It's a technique. Don't help me."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 22 ⛸️ Ice skating, except the technique is already on the ice. She meant to be down here. Don't help her."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "she meant to be down on the ice, it's a technique ⛸️"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "这是滑冰技巧⛸️"
+      body: "#31DaysOfMalfoid Day 22 ⛸️\n我本来就打算下来的，这是技巧\n不许扶我\nI meant to be down here. Don't help me."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-23
+    label: "#31DaysOfMalfoid Day 23"
+    id: "2026-12-01-31days-23"
+    type: image
+    media: "images/2026-12-01-31days-23.jpg"
+    image: "images/2026-12-01-31days-23.jpg"
+    theme: "Day 23: Reindeer Malfoid"
+    x:
+      caption: "#31DaysOfMalfoid Day 23 🦌 The nose comes off. The antlers were not my idea. Stop laughing."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 23 🦌 Antlers, sleigh bells, a red nose she is already trying to remove. The costume was not her idea. Stop laughing."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "the red nose was not her idea 🦌"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "红鼻子马上摘掉🦌"
+      body: "#31DaysOfMalfoid Day 23 🦌\n鼻子马上摘掉，鹿角也不是我的主意\n不准笑\nThe nose comes off. Stop laughing."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-24
+    label: "#31DaysOfMalfoid Day 24"
+    id: "2026-12-01-31days-24"
+    type: image
+    media: "images/2026-12-01-31days-24.jpg"
+    image: "images/2026-12-01-31days-24.jpg"
+    theme: "Day 24: Christmas Eve, sneaking a gift"
+    x:
+      caption: "#31DaysOfMalfoid Day 24 🌙 You didn't see this. It's a strategic Christmas Eve placement."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 24 🌙 Caught in pajamas, sneaking one last gift under the tree on Christmas Eve. You didn't see this."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "you didn't see the christmas eve placement 🌙"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "平安夜你没看见🌙"
+      body: "#31DaysOfMalfoid Day 24 🌙\n你没有看见\n这是战略性的平安夜投放\nYou didn't see this. It's a strategic placement."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-25
+    label: "#31DaysOfMalfoid Day 25"
+    id: "2026-12-01-31days-25"
+    type: image
+    media: "images/2026-12-01-31days-25.jpg"
+    image: "images/2026-12-01-31days-25.jpg"
+    theme: "Day 25: Christmas morning"
+    x:
+      caption: "#31DaysOfMalfoid Day 25 🎄 I opened one. The paper did the rest. I'm not excited."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 25 🎄 Christmas morning, wrapping paper everywhere, and a tsundere who opened one gift. The paper did the rest. She is not excited."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "she opened one, the paper did the rest 🎄"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "包装纸自己裂开的🎄"
+      body: "#31DaysOfMalfoid Day 25 🎄\n我只拆了一个，包装纸自己裂开的\n我没有很兴奋\nI opened one. I'm not excited."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-26
+    label: "#31DaysOfMalfoid Day 26"
+    id: "2026-12-01-31days-26"
+    type: image
+    media: "images/2026-12-01-31days-26.jpg"
+    image: "images/2026-12-01-31days-26.jpg"
+    theme: "Day 26: Holiday food coma"
+    x:
+      caption: "#31DaysOfMalfoid Day 26 😴 I did not eat too much. I'm just... resting my eyes. And my stomach."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 26 😴 Holiday food coma: leftover pie, a finished turkey, and a tsundere who did not eat too much. She is only resting her eyes. And her stomach."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "she did not eat too much, she's resting 😴"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "我没有吃太多😴"
+      body: "#31DaysOfMalfoid Day 26 😴\n我没有吃太多\n只是让眼睛……和肚子休息一下\nI did not eat too much. I'm just resting."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-27
+    label: "#31DaysOfMalfoid Day 27"
+    id: "2026-12-01-31days-27"
+    type: image
+    media: "images/2026-12-01-31days-27.jpg"
+    image: "images/2026-12-01-31days-27.jpg"
+    theme: "Day 27: Lazy holiday"
+    x:
+      caption: "#31DaysOfMalfoid Day 27 🛋️ Pajamas all day is a plan. The leftovers are part of it. Don't assign chores."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 27 🛋️ Midday pajamas, leftover pie, and a video game. Zero productivity. This is the plan. Don't assign chores."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "pajamas all day is the plan 🛋️"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "睡衣日就是计划🛋️"
+      body: "#31DaysOfMalfoid Day 27 🛋️\n一整天穿睡衣就是计划\n剩菜也算计划的一部分，别派活\nPajamas all day is a plan. Don't assign chores."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-28
+    label: "#31DaysOfMalfoid Day 28"
+    id: "2026-12-01-31days-28"
+    type: image
+    media: "images/2026-12-01-31days-28.jpg"
+    image: "images/2026-12-01-31days-28.jpg"
+    theme: "Day 28: Snowed in"
+    x:
+      caption: "#31DaysOfMalfoid Day 28 🌨️ The blizzard can take its time. I have a blanket. And two mugs."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 28 🌨️ Snowed in at the window, a blanket, and two mugs on the sill. The blizzard can take its time."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "snowed in, she has a blanket and two mugs 🌨️"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "暴风雪慢慢来🌨️"
+      body: "#31DaysOfMalfoid Day 28 🌨️\n暴风雪可以慢慢来\n我有毯子，窗台上还有两杯热饮\nThe blizzard can take its time. I have a blanket. And two mugs."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-29
+    label: "#31DaysOfMalfoid Day 29"
+    id: "2026-12-01-31days-29"
+    type: image
+    media: "images/2026-12-01-31days-29.jpg"
+    image: "images/2026-12-01-31days-29.jpg"
+    theme: "Day 29: Awkward holiday portrait"
+    x:
+      caption: "#31DaysOfMalfoid Day 29 📸 Smile, they said. Make a heart, they said. This is the last time."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 29 📸 The awkward Christmas-card portrait: a forced almost-smile and the heart she was told to make. This is the last time."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "smile they said, make a heart they said 📸"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "贺卡姿势最后一次📸"
+      body: "#31DaysOfMalfoid Day 29 📸\n他们说笑一个，再比个心\n这是最后一次\nSmile, they said. This is the last time."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-30
+    label: "#31DaysOfMalfoid Day 30"
+    id: "2026-12-01-31days-30"
+    type: image
+    media: "images/2026-12-01-31days-30.jpg"
+    image: "images/2026-12-01-31days-30.jpg"
+    theme: "Day 30: Holiday magic"
+    x:
+      caption: "#31DaysOfMalfoid Day 30 ✨ It was a small charm. I did not mean for it to look this pretty."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #christmas"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 30 ✨ Holiday magic: ornaments floating, green-silver sparkles, and a tsundere who only meant to cast a small charm."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "it was only a small charm ✨"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "小小的魔法而已✨"
+      body: "#31DaysOfMalfoid Day 30 ✨\n只是一个小小的咒语\n我没打算让它这么好看\nIt was a small charm. I did not mean for it to look this pretty."
+      tags: "#AI绘画 #傲娇 #圣诞 #DailyMalfoid #31DaysOfMalfoid"
+  - date: 2026-12-31
+    label: "#31DaysOfMalfoid Day 31"
+    id: "2026-12-01-31days-31"
+    type: image
+    media: "images/2026-12-01-31days-31.jpg"
+    image: "images/2026-12-01-31days-31.jpg"
+    theme: "Day 31: New Year's Eve"
+    x:
+      caption: "#31DaysOfMalfoid Day 31 🎆 Happy New Year. I came out for the air. The fireworks are incidental."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #AIart #NewYear"
+    instagram:
+      format: "feed post"
+      caption: "#31DaysOfMalfoid Day 31 🎆 New Year's Eve on the balcony, fireworks, a glass, a slightly askew crown. She came out for the air. The fireworks are incidental. Happy New Year."
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "happy new year, she came out for the air 🎆"
+      hashtags: "#31DaysOfMalfoid #DailyMalfoid #malfoid #tsundere #AIart"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "新年快乐顺便看看烟花🎆"
+      body: "#31DaysOfMalfoid Day 31 🎆\n新年快乐。我是出来透气的\n烟花只是顺便\nHappy New Year. I came out for the air."
+      tags: "#AI绘画 #傲娇 #跨年 #DailyMalfoid #31DaysOfMalfoid"
+
+# Gallery index entries for Days 1-31 are in gallery.yaml (appended, same planned dates).

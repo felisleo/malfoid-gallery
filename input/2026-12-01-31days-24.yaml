@@ -1,0 +1,12 @@
+id: "2026-12-01-31days-24"
+title: "Day 24: Christmas Eve, sneaking a gift"
+theme: "31days"
+tags: ["31days", "christmas", "christmas-eve"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+pose_ref: "references/poses/shisei-P033-diag.webp"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the first two reference images for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. The third image is a faceless mannequin used ONLY for pose and camera angle: a half-kneeling pose with one knee on the floor and the other foot planted in front, one hand resting on her front knee. Copy only that pose and angle, not the mannequin's look. She may use her other hand to quietly set a wrapped gift under a Christmas tree.\n\nShe has exactly two arms and two hands. No extra limbs.\n\nScene: Christmas Eve at night, sneaking a last gift under the tree, not a formal gown grand-finale portrait. A decorated tree with warm lights, presents already underneath, a dark quiet living room, snow at the window, a candle or two. She half-kneels in front of the tree, looking back over her shoulder as if checking that no one saw her. One visible hand on her raised knee, the other setting down a small green-wrapped gift. Soft magical glow from the tree.\n\nOutfit: modest long-sleeved winter pajamas in forest green with a cream robe or cardigan over them, fully covering. Not an elegant ball gown, not a red Santa cape.\n\nExpression: secretive tsundere, blush, a small guilty almost-smile, caught in the act.\n\nWarm tree-light and cool moonlight, full scene background, full or three-quarter body. SFW, modest clothing, adult proportions. No text, letters, numerals, watermarks, or logos."
+image: "images/2026-12-01-31days-24.jpg"
+size: "864x1152"
+notes: "Batch 2 of #31DaysOfMalfoid. Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152). pose_ref: shisei-P033-diag (half-kneeling); the result is a close kneel/crouch by the tree rather than a strict half-kneel. Distinct from Advent 24 (gown and red cape, gift grand finale)."

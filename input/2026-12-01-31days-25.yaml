@@ -1,0 +1,11 @@
+id: "2026-12-01-31days-25"
+title: "Day 25: Christmas morning"
+theme: "31days"
+tags: ["31days", "christmas", "christmas-morning"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the reference images for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. Do not copy outfits or backgrounds from the references.\n\nShe has exactly two arms and two hands. No extra limbs.\n\nScene: Christmas morning chaos. Bright morning light in a living room. She sits on the floor among a mess of torn wrapping paper, ribbons, open boxes and gifts, mid-unwrapping a present in her lap. A decorated tree with lights still on, more unopened gifts around her. She looks like she got carried away opening things and then remembered to look composed. Both hands visible on the gift.\n\nOutfit: modest long-sleeved forest-green winter pajamas, fully covering, maybe slightly rumpled from sleep, no Santa hat. Not a ball gown.\n\nExpression: a rare happy spark in her green eyes that she is trying to smother into a tsundere pout, heavy blush, as if she was not just excitedly tearing paper.\n\nWarm morning light, full scene background, three-quarter or full body. SFW, modest clothing, adult proportions. No text, letters, numerals, gift tags with writing, watermarks, or logos."
+image: "images/2026-12-01-31days-25.jpg"
+size: "864x1152"
+notes: "Batch 2 of #31DaysOfMalfoid. Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152). After Advent ends; no advent-card overlap."

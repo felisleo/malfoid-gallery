@@ -1,0 +1,11 @@
+id: "2026-12-01-31days-22"
+title: "Day 22: Ice skating, not falling (mostly)"
+theme: "31days"
+tags: ["31days", "christmas", "skating"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the reference images for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. Do not copy outfits or backgrounds from the references.\n\nCRITICAL ANATOMY: exactly two arms, two hands, two legs and two feet, all correctly attached. No extra limbs. Ice skates on both feet, correctly drawn.\n\nScene: ice skating, the opposite of a graceful glide. She is on an outdoor rink in daylight, desperately trying not to fall: knees wobbly and bent inward, arms windmilling for balance (only two arms), one skate sliding out, a panic blush. Snowy trees and rink boards in the background, a few blurred skaters far away. Not a confident pose and not a green skating dress. Both hands visible and empty, flailing.\n\nOutfit: a dark green wool coat, cream scarf, grey pleated skirt, black tights, white ice skates. Not a skating dress. Not a ball gown.\n\nExpression: alarmed tsundere panic, deep blush, teeth clenched, as if falling would be a personal insult.\n\nCool winter daylight, full scene background, full body so the skates and wobbly stance are clear. SFW, modest clothing, adult proportions. No text, letters, numerals, watermarks, or logos."
+image: "images/2026-12-01-31days-22.jpg"
+size: "864x1152"
+notes: "Batch 2 of #31DaysOfMalfoid. Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152). The result has her already down on her knees on the ice, still flailing, rather than mid-wobble; still the opposite of Advent 10 (graceful dusk glide in a skating dress) and of 2026-11-03-ice-rink-1."

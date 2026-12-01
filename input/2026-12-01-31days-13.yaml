@@ -1,0 +1,11 @@
+id: "2026-12-01-31days-13"
+title: "Day 13: Mistletoe ambush"
+theme: "31days"
+tags: ["31days", "christmas", "mistletoe"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the reference images for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. Do not copy outfits or backgrounds from the references.\n\nShe has exactly two arms and two hands. No extra limbs.\n\nShe is the only person in the frame; no other face or body.\n\nScene: mistletoe, a different spin from a calm doorway portrait. She has just looked UP and realized a sprig of mistletoe with red berries is hanging directly above her on a decorated staircase landing in a cozy house (garland on the banister, warm lamps). She is looking upward at the mistletoe with wide eyes, one hand half-raised toward it, the other hand at her chest. The viewer is implied to be standing with her, but no second person is shown. SFW, no kissing depicted, no intimate contact.\n\nOutfit: a burgundy knit sweater and grey pleated skirt, black knee socks. Not a green winter dress, not a cream cardigan, not a ball gown.\n\nExpression: startled then deeply flustered tsundere blush, mouth slightly open, as if this was an ambush.\n\nWarm indoor lighting, full scene background, three-quarter body. SFW, modest clothing, adult proportions. No text, letters, numerals, watermarks, or logos."
+image: "images/2026-12-01-31days-13.jpg"
+size: "864x1152"
+notes: "Batch 2 of #31DaysOfMalfoid. Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152). The result has her holding the mistletoe up herself on the stairs, looking at the viewer, rather than looking up at a hanging sprig; still a distinct SFW spin from Advent 20 (standing under doorway mistletoe, looking away, holding a scarf) and from 2026-11-03-castle-tsundere-4."
