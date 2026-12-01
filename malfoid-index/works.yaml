@@ -6083,11 +6083,19 @@ works:
     tags: [video, archive]
   - id: "creator-ma-cafebelleschansons"
     title: "Café Belles Chansons"
-    first_name: ""
+    first_name: "Draconia"
     kind: [creator, video]
     creator: "Café Belles Chansons (@cafebelleschansons)"
     url: "https://www.youtube.com/@cafebelleschansons"
     also: ["https://malfoid.duckdns.org/video/Caf%C3%A9%20Belles%20Chansons%20(cafebelleschansons)/"]
+    videos:
+      - {url: "https://www.youtube.com/watch?v=1kkc2l0F0WU", label: "「Cordis Lumen」 Draconia Malfoy ♥ Harry — AI Anime Fan MV (Original Song)"}
+      - {url: "https://www.youtube.com/watch?v=VFhgK04-qUY", label: "「Where It Hurts」🥀 Draconia Malfoy × Harry | Harry Potter Fan MV (Original Song)"}
+      - {url: "https://www.youtube.com/watch?v=zOmJQtOJs68", label: "DRACONIA MALFOY (If Draconia Malfoy Had an Anime Opening…) | Malfoid OP「プラチナ・コンステレーション」"}
+      - {url: "https://www.youtube.com/watch?v=MrRkseR0VBY", label: "« Three-Quarter Drunk » (A Waltz for Potter) — A Malfoy Waltz | Harry Potter Fan Song [Malfoid AMV]"}
+      - {url: "https://www.youtube.com/watch?v=YQ-E8rjaB2c", label: "DRACONIA MALFOY – Silver in the Snow 💔 Sad Harry Potter Anime Ballad [Malfoid AMV]"}
+      - {url: "https://www.youtube.com/watch?v=mLhDB1NbhF4", label: "DRACONIA MALFOY – 逆光の誇り (Pride Against the Light) | Harry Potter Anime MV [Malfoid]"}
+      - {url: "https://www.youtube.com/shorts/yABYTMJ_tkU", label: "【Malfoid OP】プラチナ・コンステレーション – Platinum Constellation | Draconia Anime Opening #aimusic #malfoid"}
     added: 2026-11-20
     summary: "Malfoid videos by Café Belles Chansons, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
