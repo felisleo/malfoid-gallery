@@ -1,0 +1,29 @@
+# Malfoid Index blocklist.
+#
+# Accounts and sites that must not be added to the Malfoid Index. The site build, the index export
+# and the YouTube check all read this file, and the build fails if a listed work's creator, url,
+# handles or `also` links point at one of them. CI checks this file on every pull request
+# (scripts/blocklist.py).
+#
+# To propose a change, open a pull request that edits this file. Add an `evidence` link where you
+# have one (an archived post, a page showing the paid subscription, a video) so reviewers can check it.
+# Keep reasons short and factual.
+#
+# accounts: handle in lower case, without the @
+# domains:  host only, no scheme, path or www.
+
+accounts:
+  - handle: katechon_studio
+    reason: "X: promotes a malfoid.tv subscription charging a monthly fee for AI fan content"
+  - handle: jack_demonkey
+    reason: "X: reposts other people's videos without credit"
+  - handle: nostalgiawizar
+    reason: "X: reuploads other creators' videos without credit"
+  - handle: 3danimationfamily
+    reason: "YouTube: reuploads other people's work"
+  - handle: maelle_gold
+    reason: "YouTube: reuploads other creators' videos (J.A. Vázquez's Harry Potter AU and Galakushi's series)"
+
+domains:
+  - host: malfoid.tv
+    reason: "paid subscription service for AI-made fan content of Malfoid and Potter"
