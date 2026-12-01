@@ -496,7 +496,7 @@ entries:
     input: "input/2026-11-06-advent-01.yaml"
     image: "images/2026-11-06-advent-01.jpg"
     planned: 2026-12-01
-    posted:
+    posted: {date: 2026-12-01, x: "https://x.com/rhedak1/status/2127530078733295942"}
   - id: "2026-11-06-advent-02"
     title: "Advent day 2: snowy lantern walk"
     created: 2026-11-06
