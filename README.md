@@ -91,6 +91,8 @@ input/<id>.yaml
 Fields of an input file: `id`, `title`, `theme`, `tags`, `created`, `tool`, `base_post`, `reference`,
 `pose_ref` (when a pose reference was used), `prompt`, `result_post`, `image`, `size`, `notes`.
 
+The #31DaysOfMalfoid set (and later entries whose `tool` is `cursor.studio GenerateImage`) is made with Grok Bot's built-in generator, so those input files have no `result_post` or `base_post`.
+
 ## Posting
 
 A daily routine (series **Daily Malfoid**) takes the entry in `gallery.yaml` whose `planned:` date is today,

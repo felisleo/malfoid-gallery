@@ -672,3 +672,52 @@ entries:
     image: "images/2026-11-25-6k-followers-1.jpg"
     gallery_only: true
     posted:
+  - id: "2026-12-01-31days-01"
+    title: "Day 1: Tangled in the tree lights"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-01.yaml"
+    image: "images/2026-12-01-31days-01.jpg"
+    planned: 2026-12-01
+    posted:
+  - id: "2026-12-01-31days-02"
+    title: "Day 2: Holiday shopping haul"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-02.yaml"
+    image: "images/2026-12-01-31days-02.jpg"
+    planned: 2026-12-02
+    posted:
+  - id: "2026-12-01-31days-03"
+    title: "Day 3: Gift-wrapping disaster"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-03.yaml"
+    image: "images/2026-12-01-31days-03.jpg"
+    planned: 2026-12-03
+    posted:
+  - id: "2026-12-01-31days-04"
+    title: "Day 4: First snowfall"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-04.yaml"
+    image: "images/2026-12-01-31days-04.jpg"
+    planned: 2026-12-04
+    posted:
+  - id: "2026-12-01-31days-05"
+    title: "Day 5: Holiday drinks at the cafe"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-05.yaml"
+    image: "images/2026-12-01-31days-05.jpg"
+    planned: 2026-12-05
+    posted:
+  - id: "2026-12-01-31days-06"
+    title: "Day 6: Stuffing the stockings"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-06.yaml"
+    image: "images/2026-12-01-31days-06.jpg"
+    planned: 2026-12-06
+    posted:
+  - id: "2026-12-01-31days-07"
+    title: "Day 7: Ugly Christmas sweater"
+    created: 2026-12-01
+    input: "input/2026-12-01-31days-07.yaml"
+    image: "images/2026-12-01-31days-07.jpg"
+    planned: 2026-12-07
+    posted:

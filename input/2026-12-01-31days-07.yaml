@@ -1,0 +1,11 @@
+id: "2026-12-01-31days-07"
+title: "Day 7: Ugly Christmas sweater"
+theme: "31days"
+tags: ["31days", "christmas", "sweater"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the reference images exactly for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. Do not copy the gown, gift, or backgrounds from the references.\n\nScene: ugly Christmas sweater humiliation. She stands indoors at a tasteful Christmas gathering (elegant tree, fairy lights, a punch bowl table in the background) wearing an aggressively ugly, over-the-top Christmas sweater that clashes with the refined room. The sweater is garish red and lime green, with a huge goofy cartoon reindeer face, a giant sparkly red pom-pom nose, sewn-on jingle bells, lopsided felt Christmas trees, pom-poms, and tacky battery fairy lights stitched into the knit. The sweater is modest, loose and fully covering, not tight or revealing. She tugs unhappily at the hem with both visible hands. Her hair and braid are still perfectly neat, which makes the sweater funnier.\n\nOutfit: only the ugly sweater, a grey pleated skirt, black knee socks and loafers. Not a ball gown. Not a tasteful snowflake sweater.\n\nExpression: mortified tsundere, deep blush, offended pout, looking sharply away from the viewer as if someone dared her to wear this and she will never forgive them.\n\nWarm indoor party lighting, full scene background, three-quarter or full body so the entire sweater is clearly visible. SFW, modest clothing, adult proportions. No text, letters, numerals, watermarks, or logos anywhere in the image."
+image: "images/2026-12-01-31days-07.jpg"
+size: "864x1152"
+notes: "Batch 1 of #31DaysOfMalfoid (Days 1-7). Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152); the tool does not support the advent set's 2:3 ratio. No advent-card overlap for this prompt. Distinct from images/2026-11-03-christmas-2.jpg, whose sweater is a tasteful snowflake knit worn with a Santa hat."

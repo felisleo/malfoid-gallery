@@ -1,0 +1,11 @@
+id: "2026-12-01-31days-02"
+title: "Day 2: Holiday shopping haul"
+theme: "31days"
+tags: ["31days", "christmas", "shopping"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the reference images exactly for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. Do not copy the gown, gift, or backgrounds from the references.\n\nScene: holiday shopping aftermath on a snowy city street just outside a grand department-store entrance (stone facade, wreaths, warm window displays), not a shopping mall atrium and not a Christmas market. She is buried under a ridiculous towering pile of green, gold, red and cream shopping bags in both arms and hanging from her elbows, one bag overflowing so a large questionable novelty reindeer plush peeks out. Blurred crowds of other shoppers in the background, snow falling gently. Both hands visible, struggling to keep the bags.\n\nOutfit: a dark green wool winter coat, a cream knit scarf, grey pleated skirt, black knee socks and loafers. Not a ball gown.\n\nExpression: tsundere glare and deep blush, looking aside as if she did not mean to buy this much and these are certainly not for anyone special.\n\nCool winter daylight plus warm shop-window glow, full scene background, three-quarter or full body in frame. SFW, modest clothing, adult proportions. No text, letters, numerals, sale signs with writing, watermarks, or logos anywhere in the image. Shop windows may show decorations but no readable lettering."
+image: "images/2026-12-01-31days-02.jpg"
+size: "864x1152"
+notes: "Batch 1 of #31DaysOfMalfoid (Days 1-7). Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152); the tool does not support the advent set's 2:3 ratio. First pass had lettering on a store sign and a bag; a second GenerateImage edit pass on that result removed the text (sign is now blank; bags are plain or patterned). Distinct from Advent 9 (Christmas market with chestnuts) and the Black Friday mall/street/checkout images: department-store exit haul with a questionable reindeer plush."

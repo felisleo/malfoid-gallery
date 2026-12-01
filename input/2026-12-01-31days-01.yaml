@@ -1,0 +1,11 @@
+id: "2026-12-01-31days-01"
+title: "Day 1: Tangled in the tree lights"
+theme: "31days"
+tags: ["31days", "christmas", "decorating"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the reference images exactly for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. Do not copy the gown, the gift, or the backgrounds from the references.\n\nScene: decorating a Christmas tree has gone very, very wrong. She stands in an elegant hall, hopelessly tangled in a chaotic snarl of warm gold fairy lights wrapped around her arms, torso and the tree. The tall tree is tipping sideways, about to fall, green and silver glass baubles bouncing and rolling across a polished floor. A wooden stepladder is knocked askew. One of her hands still clutches a green bauble; both hands are fully visible.\n\nOutfit: a cozy cream knit sweater and a grey-green pleated skirt, black knee socks and loafers. Not a ball gown. Not a school robe.\n\nExpression: classic tsundere, furious blush, embarrassed scowl, looking at the viewer as if this is somehow not her fault and she is definitely still in control.\n\nWarm indoor Christmas lighting, full scene background, full or three-quarter body in frame. SFW, modest clothing, adult proportions. No text, letters, numerals, signs, watermarks, or logos anywhere in the image."
+image: "images/2026-12-01-31days-01.jpg"
+size: "864x1152"
+notes: "Batch 1 of #31DaysOfMalfoid (Days 1-7). Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152); the tool does not support the advent set's 2:3 ratio. Distinct from Advent 4 (calm bauble decorating on a stool) and Advent 23 (placing the star): this is the decorating-gone-wrong spin."

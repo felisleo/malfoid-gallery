@@ -1,0 +1,11 @@
+id: "2026-12-01-31days-04"
+title: "Day 4: First snowfall"
+theme: "31days"
+tags: ["31days", "christmas", "snow"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the reference images exactly for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. Do not copy the gown, gift, or backgrounds from the references.\n\nScene: the first proper snowfall of December, in soft daytime light, not a night lantern walk and not a windy courtyard scarf pose. She has just stepped out through a stone castle doorway onto a short flight of steps, looking upward in wonder she cannot quite hide, one bare hand outstretched to catch fat falling snowflakes. Snow already dusts her hair, braid, eyelashes and coat shoulders. Heavy silent snowfall, pale overcast sky, quiet stone architecture, no lantern, no night lighting. Both hands visible.\n\nOutfit: she rushed outside, so a dark green wool coat is thrown on over her white shirt, grey vest, green-and-silver striped tie and grey pleated skirt, with black knee socks and loafers. No gloves. Not a ball gown. No Santa hat.\n\nExpression: a small amazed smile breaking through a tsundere pout, soft blush, green eyes wide and bright as she watches the snow.\n\nCool natural daylight, full scene background, three-quarter or full body in frame. SFW, modest clothing, adult proportions. No text, letters, numerals, signs, watermarks, or logos anywhere in the image."
+image: "images/2026-12-01-31days-04.jpg"
+size: "864x1152"
+notes: "Batch 1 of #31DaysOfMalfoid (Days 1-7). Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152); the tool does not support the advent set's 2:3 ratio. Distinct from Advent 2 (night lantern walk), Advent 7 (courtyard scarf in the wind) and Advent 12 (snowy owl tower): daytime first snowfall, catching flakes from the castle steps."

@@ -1,0 +1,11 @@
+id: "2026-12-01-31days-03"
+title: "Day 3: Gift-wrapping disaster"
+theme: "31days"
+tags: ["31days", "christmas", "wrapping"]
+created: 2026-12-01
+tool: "cursor.studio GenerateImage"
+reference: "references/draconia-vest-fullbody.jpg"
+prompt: "Polished anime illustration, portrait 3:4, of Draconia Malfoid, a 21-year-old adult woman. Match the reference images exactly for her face, long straight pale-blonde hair with a side braid over her left shoulder, bright green eyes, silver teardrop earrings, and clean polished anime style. Do not copy the gown, the neatly wrapped gift, or the backgrounds from the references.\n\nScene: an absolute gift-wrapping disaster, not a tidy wrapping table. She sits on a rug in a cozy sitting room surrounded by chaos: torn patterned wrapping paper, curls of red and gold ribbon everywhere, a tape dispenser stuck to one sleeve, a long red ribbon tangled through her side braid, a half-wrapped lopsided box in her lap, scissors and bows scattered on the floor. Ironically, one small perfectly wrapped gold-and-green gift sits untouched off to the side. Both hands visible, one still holding a hopeless wad of tape and paper.\n\nOutfit: white shirt, grey school vest, green-and-silver striped tie, grey pleated skirt, as in the vest reference. Not a ball gown. Not a cream sweater.\n\nExpression: flustered tsundere scowl, heavy blush, glaring at the mess (or at the viewer) as if the paper attacked her first.\n\nWarm indoor lamp light, full scene background, three-quarter or full body in frame. SFW, modest clothing, adult proportions. No text, letters, numerals, gift tags with writing, watermarks, or logos anywhere in the image."
+image: "images/2026-12-01-31days-03.jpg"
+size: "864x1152"
+notes: "Batch 1 of #31DaysOfMalfoid (Days 1-7). Also used images/2026-11-03-christmas-1.jpg as a face and style reference. Generated with cursor.studio GenerateImage at 3:4 (864x1152); the tool does not support the advent set's 2:3 ratio. Distinct from Advent 11 (neatly tying a bow at a table in a cream sweater): tape-and-ribbon disaster, with one perfect gift aside for contrast."
