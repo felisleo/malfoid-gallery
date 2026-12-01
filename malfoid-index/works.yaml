@@ -236,6 +236,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=pnt57sG3AyA", label: "YouTube: Episodes 5 and 6 - The Staircase Incident and The Rival", also: ["https://malfoid.duckdns.org/video/Shishir%20%28shishirdotai%29/YouTube%EF%BC%9A%20Episodes%205%20and%206%20-%20The%20Staircase%20Incident%20and%20The%20Rival.webm"]}
       - {url: "https://www.youtube.com/watch?v=FdKka74LpWA", label: "YouTube: Episodes 3 and 4 - The Race and Love Potion", also: ["https://malfoid.duckdns.org/video/Shishir%20%28shishirdotai%29/YouTube%EF%BC%9A%20Episodes%203%20and%204%20-%20The%20Race%20and%20Love%20Potion.webm"]}
       - {url: "https://www.youtube.com/watch?v=Mhl9va9S4oM", label: "YouTube: Episodes 1 and 2 - A Secret Date", also: ["https://malfoid.duckdns.org/video/Shishir%20%28shishirdotai%29/YouTube%EF%BC%9A%20Episodes%201%20and%202%20-%20A%20Secret%20Date.webm"]}
+      - {url: "https://www.youtube.com/watch?v=MQvrqHJBPgQ", label: "Malfoid & Pottah 💚 | Father's Order! - Episode 28"}
     language: "English"
     added: 2026-11-15
     summary: "A Harry Potter romantic comedy about Malfoid and Harry, told in short episodes. The 27 episodes are embedded from X. The YouTube channel (@shishirdotai) also has uploads of the series, which combine some episodes, and they are listed below."
@@ -35541,3 +35542,62 @@ works:
     added: 2026-11-30
     summary: "A curation site for Malfoid videos, series and audiobooks, mostly from YouTube, with a guides section on the fandom. Free, with no ads; supported by Ko-fi."
     tags: [website, video-curation, audiobooks, guides, youtube]
+  - id: "video-yt-t84AzqZ4orE"
+    title: "[The Mark] Green Light - Malfoy (Lyric Video) | Malfoid"
+    first_name: ""
+    kind: video
+    creator: "Batoodlin"
+    url: "https://www.youtube.com/watch?v=t84AzqZ4orE"
+    embed: "https://www.youtube.com/watch?v=t84AzqZ4orE"
+    language: "English"
+    added: 2026-12-01
+    summary: "Malfoid video on YouTube by Batoodlin."
+    tags: [video, youtube]
+  - id: "creator-mythictune"
+    title: "MythicTune"
+    first_name: ""
+    kind: [creator, video]
+    creator: "MythicTune"
+    url: "https://www.youtube.com/@MythicTune"
+    language: "English"
+    added: 2026-12-01
+    summary: "Malfoid songs on YouTube by MythicTune, including an advent-calendar Christmas song."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=zWgfkx5oy2A", label: "Malfoid Christmas Song | \"Blame the Mistletoe\" (Female Draco Malfoy × Harry Potter)"}
+    tags: [video, youtube, music]
+  - id: "creator-blackrecap"
+    title: "Blackrecap"
+    first_name: "Draconia"
+    kind: [creator, video]
+    creator: "Blackrecap (@blackrecapx)"
+    url: "https://www.youtube.com/@blackrecapx"
+    language: "English"
+    added: 2026-12-01
+    summary: "Short AI Malfoid clips on YouTube by Blackrecap."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=neGfViYXacg", label: "Draconia Malfoid and Vivian The friends have their eyes on the same target, Potter."}
+    tags: [video, youtube, ai]
+  - id: "creator-apoteker-anita"
+    title: "Apoteker Anita"
+    first_name: "Draconia"
+    kind: [creator, video]
+    creator: "Apoteker Anita (@anitadjatmiko)"
+    url: "https://www.youtube.com/@anitadjatmiko"
+    language: "English"
+    added: 2026-12-01
+    summary: "Malfoid AI short on YouTube by Apoteker Anita."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=t1pwOGSgObs", label: "They Met Again at Platform 9¾ … Neither Said a Word - Draconia Malfoid and Her backstreet boyfriend."}
+    tags: [video, youtube, ai]
+  - id: "creator-the-ai-gen-lab"
+    title: "The AI Gen Lab"
+    first_name: "Draconia"
+    kind: [creator, video]
+    creator: "The AI Gen Lab (@TheAiGenLabs)"
+    url: "https://www.youtube.com/@TheAiGenLabs"
+    language: "English"
+    added: 2026-12-01
+    summary: "Malfoid lyric videos on YouTube by The AI Gen Lab."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=z7U1hukJ5Sc", label: "Harry & Draconia — Say It Like You Mean It | 4K Lyric Video"}
+    tags: [video, youtube, ai, music]

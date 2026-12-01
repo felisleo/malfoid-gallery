@@ -8831,3 +8831,15 @@ works:
     added: 2026-11-25
     summary: "Malfoid video on YouTube by GaladMad. Not listed: language is Polish, not English. Greylisted because the language was unclear when added."
     tags: ["video", "youtube"]
+  - id: "creator-heukbaek-coin"
+    title: "흑백코인"
+    first_name: "Draconia"
+    kind: [creator, video]
+    creator: "흑백코인"
+    url: "https://www.youtube.com/@%ED%9D%91%EB%B0%B1%EC%BD%94%EC%9D%B8"
+    language: "Korean"
+    added: 2026-12-01
+    summary: "Malfoid AI short on YouTube by 흑백코인, in Korean. Greylisted because it is not in English."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=pwQWO3y3xdA", label: "드라코니아 말포이: 질투 2(Draconia Malfoy: Jealousy 2) TS말포이"}
+    tags: [video, youtube, ai]
