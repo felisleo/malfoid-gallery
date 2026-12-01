@@ -678,7 +678,7 @@ entries:
     input: "input/2026-12-01-31days-01.yaml"
     image: "images/2026-12-01-31days-01.jpg"
     planned: 2026-12-01
-    posted:
+    posted: {date: 2026-12-01, x: "https://x.com/rhedak1/status/2127583497842012273"}
   - id: "2026-12-01-31days-02"
     title: "Day 2: Holiday shopping haul"
     created: 2026-12-01
