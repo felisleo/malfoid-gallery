@@ -1,0 +1,20 @@
+# Malfoid Index blocklist.
+#
+# Accounts and sites that must not be added to the Malfoid Index. The site build and the index
+# export fail if a listed work's creator, url, handles or `also` links point at one of them, and
+# the YouTube check flags them.
+#
+# Format: one entry per line, the part before "#" is the entry, the rest is the reason.
+# Accounts: the handle in lower case, without the @.  Domains: the host, without www.
+# To propose a change, open a pull request that edits this file and gives the evidence in the
+# description. Please keep the reason short and factual.
+
+[accounts]
+katechon_studio  # X: promotes a malfoid.tv subscription charging a monthly fee for AI fan content
+jack_demonkey  # X: reposts other people's videos without credit
+nostalgiawizar  # X: reuploads other creators' videos without credit
+3danimationfamily  # YouTube: reuploads other people's work
+maelle_gold  # YouTube: reuploads other creators' videos (J.A. Vázquez's Harry Potter AU and Galakushi's series)
+
+[domains]
+malfoid.tv  # paid subscription service for AI-made fan content of Malfoid and Potter

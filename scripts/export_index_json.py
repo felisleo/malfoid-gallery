@@ -103,7 +103,7 @@ def main(argv=None):
                 continue
             bad = build_site.blocked_handle(w)
             if bad:
-                sys.exit("error: %r links to a blocked account or site %r (see BLOCKED_ACCOUNTS in scripts/build_site.py)"
+                sys.exit("error: %r links to a blocked account or site %r (see malfoid-index/blocklist.txt)"
                          % (text(w.get("title")), bad))
             works.append(record(w, grey))
 

@@ -22,6 +22,9 @@ import urllib.parse
 
 import yaml
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "scripts"))
+import blocklist  # noqa: E402
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 WORKS = os.path.join(ROOT, "malfoid-index", "works.yaml")
 GREYLIST = os.path.join(ROOT, "malfoid-index", "greylist.yaml")
@@ -36,10 +39,9 @@ SIMILAR = 0.85  # title similarity above this counts as a possible duplicate
 
 
 def blocked_accounts():
-    """The BLOCKED_ACCOUNTS set in build_site.py, read as text so the build module is not imported."""
-    text = open(BUILD, encoding="utf-8").read()
-    m = re.search(r"BLOCKED_ACCOUNTS = \{(.*?)\n\}", text, re.S)
-    return {h.lower() for h in re.findall(r'"([^"]+)"', m.group(1))} if m else set()
+    """The blocked accounts in malfoid-index/blocklist.txt (see scripts/blocklist.py)."""
+    accounts, _domains = blocklist.load()
+    return accounts
 
 
 def handle_of(text):
