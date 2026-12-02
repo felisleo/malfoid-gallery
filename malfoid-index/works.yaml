@@ -36869,14 +36869,19 @@ works:
   - id: "creator-nomoontwo"
     title: "PeterC"
     first_name: "Draconia"
-    kind: [creator, fanfic]
+    kind: [creator, fanfic, video]
     creator: "PeterC (@nomoontwo_)"
     url: "https://x.com/nomoontwo_"
-    also: ["https://www.wattpad.com/story/416789252-draconia-malfoy-and-the-boy-who-said-no"]
+    also: ["https://www.wattpad.com/story/416789252-draconia-malfoy-and-the-boy-who-said-no", "https://www.youtube.com/channel/UCf4VIx65p7T9GPZHeI0haWQ"]
     language: "English"
     added: 2026-11-26
-    summary: "Writes Malfoid fanfic on Wattpad, including Draconia Malfoy and the Boy Who Said No, and posts Malfoid content on X."
-    tags: [fanfic, wattpad, x]
+    summary: "Writes Malfoid fanfic on Wattpad, including Draconia Malfoy and the Boy Who Said No, posts Malfoid content on X, and makes Draconia anime openings and endings on YouTube."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=l9B_DX--5qc", label: "Draconia Malfoy and the Boy Who Said No | Anime Opening"}
+      - {url: "https://www.youtube.com/watch?v=Mm7TBLWSniI", label: "Draconia Malfoy and the Boy Who Said No | Anime Opening 2"}
+      - {url: "https://www.youtube.com/watch?v=yoZkuSbbSsQ", label: "Draconia | It's Always You | Season 1 Anime Ending"}
+      - {url: "https://www.youtube.com/watch?v=j5l8vNhxvQY", label: "Draconia Season 2 Ending | Eternal Spell | Harry × FemDraco"}
+    tags: [fanfic, wattpad, x, video, youtube]
   - id: "creator-mongjeu"
     title: "몽즈 (Mongjeu)"
     first_name: "Draconia"
