@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-02",
-  "count": 3996,
+  "count": 4009,
   "greylisted_count": 708,
   "works": [
     {
@@ -109471,6 +109471,1881 @@
         {
           "url": "https://www.youtube.com/watch?v=bttYdrklCDw",
           "label": "Miss Riddle VS Luna Harry & Malfoy #malfoid #anime #harrypotter #lunalovegood #voldemort #tomriddle",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-sillyoppai",
+      "title": "SillyOppai",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "SillyOppai",
+      "first_name": "",
+      "url": "https://www.youtube.com/channel/UCznL8T7y4Q3K3NzIJATByYw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-02",
+      "summary": "Malfoid videos on YouTube by SillyOppai (archive import, 50 videos).",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=YRr8QB9-G5c",
+          "label": "Where Is Harry !?  #comics #fanart #malfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=vu2aoFmAeoI",
+          "label": "There's Plenty Of Space Potter !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=PwGcKMtPh2E",
+          "label": "You Missed A Spot Potter !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=MMqPsahfqRM",
+          "label": "That Snitch Is Mine Potter !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=jgEDKPMp6ag",
+          "label": "She Became His Partner !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=G_ctHTxG8q0",
+          "label": "Silly Potah !! #fanart #malfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=EzFGLWftCo0",
+          "label": "What Is Your Problem Malfoy !?  #comics #fanart #malfoy #skit",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=cvKEWXgzJng",
+          "label": "Shut Up Malfoy !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=99XtZkFFxmQ",
+          "label": "Malfoid Teasing Potter Again !?  #comics #fanart #harrypotter #malfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=7r_0agGurM0",
+          "label": "Both Fighting For Potter !?  #comics #fanart #malfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=7IBiNN-F40E",
+          "label": "Who You Calling Mud-Blood !?   #fanart #malfoy #skit #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=3VG9jy_7_Ks",
+          "label": "This Is Entirely Pottah's Doing !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=s9lCXAxzOfk",
+          "label": "Harry Potter Teasing Malfoid !?  #comics #fanart #malfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ujfQAfV97b8",
+          "label": "Malfoy Took Off His Glasses !?  #comics #fanart #malfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=IqKkl5TTppY",
+          "label": "Malfoid House Wife !?  #comics #fanart #malfoy #skit",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=jwjiZkceDHs",
+          "label": "Malfoid and Weasley !?  #comics #fanart #malfoy #skit",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=2j-FvdyGR_w",
+          "label": "She Wanted No Competition !?  #comics #fanart #malfoy #skit",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=f6RXUPRBiP0",
+          "label": "Leviosa !?  #comics #fanart #malfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=YF-v2CdUm3k",
+          "label": "What Were You Thinking !?  #comics #fanart #malfoy #skit",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=i-_PWZKlM1E",
+          "label": "She Was Suppose To Be-Friend Him, Not Date Him !?  #manhwa #fanart #malfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=An_kwI_zmu0",
+          "label": "Pottah !?  #skit #harrypotter #malfoy #malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=cSWjxyADv3o",
+          "label": "Watch Where You Walking !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=jt-i-hmaCWg",
+          "label": "He Kissed Her !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=UZIP4s8VQ7M",
+          "label": "You Dating A Weasley !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=dSeUjaSFNdQ",
+          "label": "Its You !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=_B1KVqXMJSo",
+          "label": "Malfoid Hiding From Potter !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=VC7T3stUAsM",
+          "label": "Dementor !!  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=NVBc2OXZDRw",
+          "label": "Stop Doing That Potter !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=8cZKqRn0St8",
+          "label": "Her Father Will Hear About This !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=2fX8YUOlDk4",
+          "label": "Thats Potters Jacket !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=IRKxFRziiow",
+          "label": "Why In The Toilet Potter !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=PefmwUAqiC4",
+          "label": "Why Is There Only One Bed !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=_le8dWVNeik",
+          "label": "Why Is She Both Sizes !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Ml7L8zxSgCw",
+          "label": "Potter Why Is Your Scar Everywhere !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=TtnzDsGxWHA",
+          "label": "Betting Its Wingardium Leviosa !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=zHF5NuoUA-0",
+          "label": "Try Me Dog !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=bvS83XJ5gBo",
+          "label": "I Never Drank It !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6NZ-YOHmreY",
+          "label": "Wait She Said Yes !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=T2itsnL-_Ec",
+          "label": "Not A Chance Potter !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=_DVVx8G3Pz4",
+          "label": "Did Potter Just Call Her His Girlfriend !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Gbe6GfgzQI8",
+          "label": "She's Doing This On Purpose !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=pKPGdHQNLCs",
+          "label": "I Will Keep You Safe !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=grvbMuaa0bE",
+          "label": "Girls Don't Fart !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=7JXlv_hXlYY",
+          "label": "Wait Was She Always This Pretty !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=PF6cwrSpq_o",
+          "label": "Wait She Said Yes To This !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=92o-Ef3IAY8",
+          "label": "Her Hands Gave It Away !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=gY4xovBz8d8",
+          "label": "I Legally Acquired His Soul !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=29g8GL_oviE",
+          "label": "I'll Hold Her Off For You !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=r7jYk97vJZU",
+          "label": "He Never Drank The Potion !?  #fanart #malfoy #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=9Yj08o6V3l4",
+          "label": "Stupid Pottah !?  #fanart #malfoy #comics",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-mochamocha",
+      "title": "mochamocha",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "mochamocha",
+      "first_name": "",
+      "url": "https://www.youtube.com/channel/UCY8fcg1spLavOf4cKq9rVbQ",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-02",
+      "summary": "Malfoid videos on YouTube by mochamocha (archive import, 50 videos).",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=rGycC-x17WM",
+          "label": "Malfoid.....Happy ending.     #digitalart #fyp #dracomalfoy #malfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=dxV78MI46no",
+          "label": "Malfoid makes a Love Potion.....  #malfoy #malfoid #dracomalfoy #harrypotter #fyp #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=UZud1-8xSKU",
+          "label": "Malfoid tries Harry's glasses       #fyp #malfoy #malfoid #dracomalfoy #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=I2u_F3myV1Q",
+          "label": "Malfoid comforts you....              #digitalart #malfoy #dracomalfoy #fyp #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=HWD4xQGs5WQ",
+          "label": "Malfoid wants to join Gryffindor....   #malfoy #malfoid #dracomalfoy #harrypotter #fyp #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=op5rE23QbfM",
+          "label": "Malfoid takes care of you....Lap nap...                 #malfoy #malfoid #harrypotter #fyp #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=AGsVLpA1fVo",
+          "label": "Malfoid gets called a Good Girl  #digitalart #malfoy #malfoid #dracomalfoy #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=vlmx_DVfpjY",
+          "label": "Malfoid teasing backfires...  #harrypotter #fyp #shorts     #malfoy #malfoid #dracomalfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Q-NP1hET-UE",
+          "label": "Malfoid is really sleepy today.... #malfoy #malfoid #fyp #shorts #dracomalfoy #harrypotter #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1g2PaqjDGtM",
+          "label": "Commissions available!! First 10 gets 15% discount!!  #digitalart #malfoy #malfoid #commissionsopen",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ghnmtGaGLFw",
+          "label": "Malfoid gifts Harry for his birthday...    #malfoy #malfoid #harrypotter #fyp #shorts #dracomalfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=MZPWd4yWALM",
+          "label": "Malfoid tries a new hairstyle for Pottah...      #malfoy #malfoid #dracomalfoy #harrypotter #fyp",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=XH5RNHOdKg4",
+          "label": "Harry invites Malfoid for Yule Ball.....   #dracomalfoy #malfoy #malfoid #fyp #shorts #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=BDAp7WAvvvU",
+          "label": "Malfoid confesses to Harry in different languages.. but... #malfoy #malfoid  #dracomalfoy #fyp",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=P981PtJvizo",
+          "label": "Malfoid likes stealing Harrys belongings..    #dracomalfoy #malfoy#malfoid #harrypotter #fyp #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Bv-lZEg-Y5k",
+          "label": "Getting cold....              #dracomalfoy #malfoid #malfoy #harrypotter #fyp #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ZkYcEtbbWGQ",
+          "label": "Any help would be appreciated!!!  #malfoid #malfoy #fyp #shorts #fypシ #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Hw7RUGGvFpE",
+          "label": "Malfoid worked hard for you...     #malfoid #malfoy #harrypotter #fyp #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=39pz2vOiOnA",
+          "label": "Draw Malfoid hair in your wayy   #malfoy #malfoid #shorts #fyp #fypシ #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Z5i1G7DzYr4",
+          "label": "This would mean alot for me..   #malfoid #malfoy #harrypotter #fyp #fypシ #fypシ゚viral",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=NRuG6tYaNRE",
+          "label": "Malfoid confesses her love while sick...   #malfoid #malfoy #harrypotter #fyp #fypシ #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xXQK9uRyFIM",
+          "label": "We have already raised around 26% of my goal funds!!   #malfoid #malfoy #fyp #shorts #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=pESQOuPw3m0",
+          "label": "Thank you!! #malfoy #malfoid #harrypotter #fyp #shorts #dracomalfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=2oMJwwsl-Zw",
+          "label": "Malfoid wears Cat ears for Harry...  #malfoid #malfoy #harrypotter #fyp #fypシ #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=89ea_mlHg_Y",
+          "label": "Malfoid likes trick or treat....  #malfoid #malfoy #harrypotter #fyp #fypシ #halloween #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=CW4ZhJPm0-8",
+          "label": "Mention a creator who might want to help 🤍   #malfoid #malfoy #harrypotter #fyp #fypシ  #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Q6WeISFEeXg",
+          "label": "Please help me raise funds for my University fees.    #malfoid #malfoy #fyp #dracomalfoy #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=fjllyCxWEtg",
+          "label": "I really need help!  #malfoid #malfoy #harrypotter #fyp #fypシ #gofundme",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Dmy2Yl9fmx4",
+          "label": "Malfoid gets jealous.... #malfoid #malfoy #harrypotter #fyp #shorts #dracomalfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=HbWYpqE1xPk",
+          "label": "Help Me Continue My 3D Art Education 🎓💚   #malfoid #malfoy #harrypotter #fyp #shorts #gofundme",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ZdSJWBVT76k",
+          "label": "Even 5$ would make a huge difference!  #malfoid #malfoy #harrypotter #fyp #shorts #gofundme",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=gcznpB9AKu8",
+          "label": "Even $5 Can Help Me Continue My Education 💚  #malfoid #malfoy #dracomalfoy #fyp #shorts #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=UcdNOtEztac",
+          "label": "Even $5 Helps Me Continue My Education 💚   #malfoid #malfoy #harrypotter #fyp #shorts #dracomalfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=o99QXagJOiU",
+          "label": "Comment what we should pat Malfoids head with nextttt    #malfoid #malfoy #harrypotter #fyp #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Vre1wbIiA3c",
+          "label": "Even $5 Can Help Me Stay in University 💚  #malfoy #malfoid #fyp #shorts #harrypotter #dracomalfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=fU7KS1zWw-Q",
+          "label": "Day 2 of patting Malfoids head with the top commenttt.  #malfoy  #malfoid #fyp #shorts #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=lJplhnke4pc",
+          "label": "We’ve Reached £3,300 💚 Even £5 Helps    #malfoid #malfoy #fyp #shorts #dracomalfoy #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=tvH7VAEwc80",
+          "label": "Malfoid loses a bet.... #malfoid #malfoy #harrypotter #dracomalfoy #fyp #shorts #funny #anime",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=y602_lsaT1A",
+          "label": "Day 3 of Patting Malfoids head with the top comment. #malfoid #malfoy #dracomalfoy #harrypotter #fyp",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=FeSdYucj19I",
+          "label": "You helped raise £3,600 💚 Thank you, Mochlings! #malfoy #malfoid #harrypotter #gofundme #fyp #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=DL-tO5-1jxI",
+          "label": "You Helped Raise £3,600 for My University Fees 💚 Thank You! #malfoid #malfoy #harrypotter #fyp",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=PyH_FgVTUwc",
+          "label": "Day 4 of Patting Malfoids head with the top comment  #malfoid #cyberpunk #anime #malfoy #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Slwyu_SUA2k",
+          "label": "We reached £4,000! Thank you, Mochlings 💚  #malfoid #fyp #shorts #gofundme #harrypotter #dracomalfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=trW1CtQVAxY",
+          "label": "You Helped Me Reach £4,000 🥹💚   #malfoid #fyp #shorts #gofundme #harrypotter #help #malfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=3K5lSzFNBdo",
+          "label": "Malfoid let the dinosaur loose on Mexico..... #malfoid #mexico #pterodactyl #viral #harrypotter #fy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=OeSDwyuX_pM",
+          "label": "We Raised £4,000!! 🥹💚 Just £500 Away From Our Next Goal!  #malfoid #fundraiser #fyp #digitalart",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=sxyo4eyYTFg",
+          "label": "Day 5 of patting Malfoids head with the top comment!! #malfoid #malfoy #viral #fyp #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xugP6n6beAA",
+          "label": "You helped us reach £4,500 🥹💚 Next stop: £5,000! #malfoy #malfoid #donation #gofundme #fyp #kindness",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=wlhFeutDDx4",
+          "label": "Malfoid goes through Harrys search history.. #malfoid #malfoy #harrypotter #dracomalfoy #fyp #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=wd23U1qvYxs",
+          "label": "We’re so close to £5,000! 🥹💚  #malfoid #art #malfoy #harrypotter #dracomalfoy #shorts #fyp #gofundme",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-fuse-boxx",
+      "title": "Fuse Boxx",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "Fuse Boxx",
+      "first_name": "",
+      "url": "https://www.youtube.com/channel/UCoUgo-Hxgq_PcHAhzR1LFOQ",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-02",
+      "summary": "Malfoid videos on YouTube by Fuse Boxx (archive import, 37 videos).",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=xmQWDdnSsU0",
+          "label": "Hell Hath No Fury Like a #malfoy Scorned",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=v-RMQPfcs-0",
+          "label": "Malfoid Confronts the Shoelace Queen",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=L9VBgwqO7Ys",
+          "label": "Kindred Souls: A #malfoy story",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=-m45UtUEzFk",
+          "label": "Kindred Souls: A #malfoy story.    #malfoid #harrypotter #yearning #slytherin",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=dirN2OrfOV4",
+          "label": "Malfoid Meets World",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=aIQ_RRicX6I",
+          "label": "Fuseboxx has been compromised. #gta6 #malfoy #malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=jksWwQNXprg",
+          "label": "Check out my channel to see who is beyond the frame #malfoid #yearning #harrypotter #finalfantasy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=kdA7RFF4g9k",
+          "label": "Mrs. Potter Proves She is Queen #malfoid  #harrypotter #yearning",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xPod8KlTODQ",
+          "label": "The Fridging.  #malfoid  #harrypotter #yearning",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=CmWoKEEQ044",
+          "label": "Malfoid Confronts the Shoelace Queen #malfoid #ginny #harrypotter #yearning",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=lLwHGWz3RnM",
+          "label": "The Yule Ball with the Emerald Goddess #malfoid #yuleball #harrypotter #yearning",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=LVXQYIfOuUU",
+          "label": "The Bully That Likes The Boy Who Lived #harrypotter #malfoid #yearning",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=65J8kSKcsDI",
+          "label": "Who Says Romance is Dead? #malfoid #yearning #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=KT_wdMbSWpU",
+          "label": "Bro Learned the Game #malfoid #yearning #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=P4IaoTqkGC0",
+          "label": "Get Outlaw Nights on FMC. #malfoid  #harrypotter #yearning #comics",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=UItwseDiAIE",
+          "label": "Fuseboxx Engaged is Live every Tuesday at 5:30pm Central. #malfoid  #harrypotter #yearning",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=8rcnwgnU6ms",
+          "label": "How did Malfoid get in my house? #malfoid ##harrypotter #yearning",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=5dxnJWr9GxI",
+          "label": "And now a word from our Queen. Channel for the full picture. #malfoid ##harrypotter #yearning",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=u2WG8QPIj1k",
+          "label": "Professor McGonagall is out of Retirement click the channel #malfoid ##yearning #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=CUP0oyxA8Yg",
+          "label": "FUSEBOXX ENGAGED LIVE AT 5:30PM CENTRAL #malfoid #harrypotter #yearning #masseffect",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=pJON9FZ-Jmk",
+          "label": "Malfoid's Love Requires a Price #malfoid ##yearning #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=VsDyF9vQCqE",
+          "label": "Uh Oh...It All Makes Sense...#malfoid #yearning #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=bXaK3SzZBiA",
+          "label": "Who Says Romance is Dead? #malfoid #yuleball #harrypotter #yearning",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=7rCjtDSwCd0",
+          "label": "The Bully's Weakness (imperfect) #malfoid ##harrypotter #yearning",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=eXwVF4Z83vA",
+          "label": "The Bully's Weakness Version 2 #malfoid ##yearning #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ZBTy5P-9qtY",
+          "label": "Reconciliation # #harrypotter #malfoid #yearning",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=9PPnijOw6H8",
+          "label": "October 29, 2026 #harrypotter #malfoid #yearning",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=lI_vymipqaY",
+          "label": "After the Ball # #harrypotter #malfoid #hogwarts #harrypotter #yuleball",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ug6s7pKTEfs",
+          "label": "Return of the Pottah #malfoid #yearning #harrypotter #starwars",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=_S-XUuSkZBo",
+          "label": "The Spy #malfoid #yearning #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ZeepxRahG38",
+          "label": "SAVE AMERICA #malfoid #yearning #anakinskywalker #starwars #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=nuqPaVmjAuc",
+          "label": "Fate of Hashtags #malfoid #slytherin #yearning ##harrypotter #starwars",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=SKxk42yozhQ",
+          "label": "The Secret of Draceana Malfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=7DEPtQp1FEo",
+          "label": "The Secret of Draceana Malfoy. #harrypotter #malfoid #hogwarts #yearning #slytherin",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=4HEFVMRrjEU",
+          "label": "Consolation #malfoid #yearning ##harrypotter #slytherin",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=FDCXs-0JK9o",
+          "label": "Hell Hath No Fury Like a #malfoy Scorned.       #malfoid #yearning #harrypotter #slytherin",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=4RcNYBnTPP8",
+          "label": "Subscribe to Fuseboxx Engaged on Rumble. #malfoid ##harrypotter #yearning",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-aldendra",
+      "title": "Aldendra",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "Aldendra",
+      "first_name": "",
+      "url": "https://www.youtube.com/channel/UCPf5Ovlj7e7i3w-V3QIKrAw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-02",
+      "summary": "Malfoid videos on YouTube by Aldendra (archive import, 33 videos).",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=Yr_5Q2N2sCQ",
+          "label": "Jealousy? #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xwWjbk0KtYM",
+          "label": "Woah who was that? #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=oQ6Pov_wkX0",
+          "label": "Draco meets Draconia #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=MJegmgCmPhs",
+          "label": "Congratulation! #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=KekzSM5vsTw",
+          "label": "Do you want a cup of tea? #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=k9HDpo_i3z4",
+          "label": "Will She Wear the Cat Ears? #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=JdyVHsR8ubU",
+          "label": "Draconia Malfoy Halloween Special #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=iktIVbcl_Xs",
+          "label": "What was going on? #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=0fLjQeKge04",
+          "label": "Not right now #shorts #malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xot5WMFYX08",
+          "label": "No more Tsundere? #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=uAGZHA09Wfk",
+          "label": "A Mysterious Singer? #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=txeFhKlfixg",
+          "label": "Happy ending #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=acHhJg1iWR4",
+          "label": "Which side are you? #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=L8iNMEcAfTs",
+          "label": "A Secret Letter? #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=HG4oduzsfh4",
+          "label": "Who was that Weasley girl? #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=nIUdIrH2Pis",
+          "label": "What was her plan? #shorts #malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=S_zGBW4uz_U",
+          "label": "Is it really working? #shorts #malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=WtJ6oroD6Bc",
+          "label": "Got caught in 4K #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=0Uk_RKoggjI",
+          "label": "Akage Malfoid #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=rRebj5erA-U",
+          "label": "But it's 50/50 #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=2rqFd8ntPGk",
+          "label": "Just a couple fight #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=aQT0_vOQ-rU",
+          "label": "What a beautiful journey! ready for season 2 #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=abRZnD_-2t8",
+          "label": "Your father will hear about this, Miss Malfoy! #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=VNrOXbe-CtI",
+          "label": "The Spring After the Storm #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=iG8wAd_A5n4",
+          "label": "Playing a hard game, eh? #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=fGrVQhqtF9c",
+          "label": "Don't get the wrong idea! #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=8ZRcOZX7Tmk",
+          "label": "The Forger family in the wizarding world? #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1WvhcquLDrU",
+          "label": "A Huge Announcement from Them #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=biTomR9MszI",
+          "label": "Who is the real Malfoy? #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=cvrMMzavf_k",
+          "label": "Do you like someone from Hogwarts? #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=rSCAN5ruQSk",
+          "label": "Cho Chang wasn't an ordinary student? #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=3T7gWXlNdWg",
+          "label": "She got special skill? #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=h4o2b23l4To",
+          "label": "Who is your favorite? #shorts #malfoid #harrypotter #hogwarts",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-travie-bear-the-infernoble-knight-of-youtube",
+      "title": "Travie Bear - The Infernoble Knight of Youtube",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "Travie Bear - The Infernoble Knight of Youtube",
+      "first_name": "",
+      "url": "https://www.youtube.com/channel/UCaVzcdDNNPK5cpwmI_DajYA",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-02",
+      "summary": "Malfoid videos on YouTube by Travie Bear - The Infernoble Knight of Youtube (archive import, 33 videos).",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=ufCTh-IY1IQ",
+          "label": "malfoid comes to pottahs rescue #harrypotter #malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=c7NeicNDgho",
+          "label": "dumbledore asks harry about Malfoid #dracomalfoid #harrypotter #dumbledore",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=jvHKO7gNdb0",
+          "label": "Draco Malfoid and Potters love potion",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=WG931MQx9lk",
+          "label": "since when are you this tall, potter!!! #dracomalfoy #dracomalfoid #harrypotter #malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=RnKjYmcGXos",
+          "label": "Snape finds out that Harry Potter thinks of Malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=DE5DUbtOHEo",
+          "label": "3 minutes of Malfoid- going to the dance with Pottah",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=LVulCNQHNZ4",
+          "label": "Pottah asked if Malfoid enjoyed the dance",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=bhTHeiC89-c",
+          "label": "Harry Potter Malfoid anime intro",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=T9c_F5se5lg",
+          "label": "Pottah and Malfoid defeat voldemort",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=WLGCCxZJ5GY",
+          "label": "malfoid vs Pottah part 1 #dracomalfoid #anime",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=wvLnmfJRY-4",
+          "label": "Hermione took out #malfoid with one sentence",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=CbBWBRTtFsY",
+          "label": "Malfoid and Harry - the locked room #malfoid #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=FiNM7dvjHNM",
+          "label": "Malfoid and Harry - the rival #malfoid #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=V07FV0dvRY4",
+          "label": "Malfoid and Harry - the moving stairs incident #harrypotter #dracomalfoy #malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=BD8mz5NQGZs",
+          "label": "Malfoid and potter - wrong potion, real feelings",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=B9_lcrWLR68",
+          "label": "Harry saves Malfoid and gets a surprise gift 💜#harrypotter #dracomalfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1JusFcsu5ag",
+          "label": "harry Potter and Malfoid enjoy dessert #harrypotter #dracomalfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6S_StvwqT3w",
+          "label": "malfoid fixes her hair #harrypotter #malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6h4VclPbgcI",
+          "label": "malfoid v Harry Potter The rematch part 1",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=cPHcx1Hzao0",
+          "label": "Harry and Malfoid - The Rematch - Part 2 - The Forbidden Forest",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Qfok1xLz5AQ",
+          "label": "Malfoid and Pottah - mirror of erised. #harrypotter #malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=M426A5QijnA",
+          "label": "Malfoid and Pottah - meeting the father. #harrypotter #malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1TAAFb78hPA",
+          "label": "Do not enter Malfoids study when she’s in a bad mood #malfoid #harrypotter #anime #tsundere",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=k8jQctykY_U",
+          "label": "Harry Potter and malfoid take the Hogwarts Express to Hogwarts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=kqIdXaGDj88",
+          "label": "Malfoid & Harry - Malfoid turns into a cat uwu #harrypotter  #malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Qp3S3uaAQTY",
+          "label": "Malfoid said \"try anything on me\" and regretted it instantly",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ZP_WOVC1LxQ",
+          "label": "#malfoid #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=QSdY3YfBiGk",
+          "label": "harry asks malfoid to the balkll #harrypotter #malfoid #dracomalfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=KfOKzPT8BR8",
+          "label": "Malfoid was not expecting a surprise visitor",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=DiAFFNH0wcs",
+          "label": "pottah has lost malfoids book #harrypotter #malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=0_CZq0iy760",
+          "label": "when you watch the wrong Harry Potter but it's low-key lit #malfoid #harrypotter #hermionegranger",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=atTQY52pC84",
+          "label": "Christmas with the malfoids #harrypotter #dracomalfoy #malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=OuRDOt3Y9x4",
+          "label": "Malfoid tries to make Pottah catch her falling #dracomalfoy #malfoid #harrypotter",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-storminslytherin",
+      "title": "StorminSlytherin",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "StorminSlytherin",
+      "first_name": "",
+      "url": "https://www.youtube.com/channel/UCj_H0OC0QJ3sDKpX1DxKALg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-02",
+      "summary": "Malfoid videos on YouTube by StorminSlytherin (archive import, 24 videos).",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=fVppkO_uaL8",
+          "label": "Bravest Hearts #originalsong #malfoid #hogwarts #aimusic #music #harrypotter #anime",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6L3r42rkrG0",
+          "label": "Weasleys' Wizarding Wheezes | A Malfoid Song",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=zsO5STkTojU",
+          "label": "The Mirror Again #originalsong #malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=zCHFJm4wSeI",
+          "label": "Malfoid not Jealous, not at all 😉 #malfoid #originalsong #malfoidart",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6hcaHIlNOU0",
+          "label": "Your Worst Decision | A Malfoid Song",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=gOEOVrfhNZk",
+          "label": "Enemy Within #originalsong #malfoid #malfoidart #aimusic",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=e8Z_QxwN4lE",
+          "label": "No Points, No Winner #originalsong #malfoid #aimusic",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1aHxO_Ckk3E",
+          "label": "Enemy Within | Malfoid 6th Year Lyric Video",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Xdn6nSXt5SA",
+          "label": "The Wrong Side of Love (Malfoid song)",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=SBQ4tjDbp-c",
+          "label": "Kiss of Darkness | Anime Opening style song for Malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=QFecRdzbZCQ",
+          "label": "No Points, No winner (Original Malfoid Song)",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=N-otK9tKFUo",
+          "label": "Voices Through the Silence | Original Malfoid song",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=dYP2WmpTuG0",
+          "label": "Wasn't My Fault | Lucius Malfoy (Original Song)",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=JXeuNjkFlF8",
+          "label": "Granger Danger #originalsong #malfoid #aimusic",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=KdfcbPCTNt0",
+          "label": "Not Jealous (Just Observant) A Malfoid song",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=K9HRtSYSa-c",
+          "label": "We Will Never Bow #originalsong #malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=uys5E7-qdiY",
+          "label": "I Want a Hippogriff for Christmas #originalsong #malfoy #harrypotter #aimusic #dracomalfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=FlIOKv5toug",
+          "label": "The Mirror Again (Malfoid song)",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=E-idLrjahPA",
+          "label": "Counterfeit Cannon #originalsong #hboharrypotter  #aimusic #malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=8jf_Dmrn7pI",
+          "label": "Granger Danger (Malfoid Song)",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=86McTH19yuQ",
+          "label": "Captain's Rant (I'm the Best) | Punk Rock Malfoid song",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=78WAsNKmRC0",
+          "label": "闇の口づけ (Kiss of Darkness) #originalsong #aimusic #malfoid #jrock",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=24O1uULmNVI",
+          "label": "Obliviate (I'm Cannon Now) A Malfoid Song",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=eNoT7i4rcsg",
+          "label": "Scandal of the Century | Malfoid Song",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-pixel-renegade",
+      "title": "Pixel Renegade",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "Pixel Renegade",
+      "first_name": "",
+      "url": "https://www.youtube.com/channel/UCeB4vsRHBSMe04DSrXgJsNQ",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-02",
+      "summary": "Malfoid videos on YouTube by Pixel Renegade (archive import, 20 videos).",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=l-kK_OW6Kaw",
+          "label": "Malfoy Buys an NVIDIA GPU… Female Malfoy Is NOT Impressed 💀😂",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ka_ZlbDsrZ0",
+          "label": "Female Malfoy Tries TikTok… 💀💅",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=_OhPGBN1z00",
+          "label": "The One Where Malfoy Becomes a Meme",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=W2i1xUo34nU",
+          "label": "Malfoy Joins a Dating App… 💀😂 | Female Malfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=An4LbxW7U-M",
+          "label": "Malfoy Takes a Selfie… 💀📸 | Female Malfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=CCrQLCMzYz8",
+          "label": "Female Malfoy vs Dictator Mbappé 🪄👑💀",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Ko8OWrM0G3k",
+          "label": "Female Malfoy at the Supermarket 🐍🛒💀",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=WKYgjCuXht4",
+          "label": "Female Malfoy Sees $7 Gas Prices! ⛽🐍💀",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=taUUvbDsPuw",
+          "label": "Female Malfoy Takes an Uber 🐍🚗💀",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=3ivgfkbIiAU",
+          "label": "Female Malfoy Buys GTA 6… and ROASTS the Cashier! 😂🐍🎮",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=XQk-rKGHw0E",
+          "label": "Female Malfoy Goes for a JOB INTERVIEW… BIG MISTAKE! 😂🐍💀",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=HVUurMwArdw",
+          "label": "Female Malfoy ROASTS Elon Musk’s Cybertruck… 😂🐍🚙",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=j6_GsC81LL8",
+          "label": "Female Malfoy Makes Ronaldo DANCE… CR7 Is HUMILIATED! 😂🐍💃",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yph9TWxpYtk",
+          "label": "Female Malfoy Buys an RTX 5090… THE PRICE MAKES HER SNAP! 😂🐍💸",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1rayYW_RxE8",
+          "label": "Female Malfoy & Susan Dell Have a DANCE BATTLE! 😂💃🐍",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=MemKoyv4YTA",
+          "label": "Female Malfoy ROASTS Susan Dell’s Cybertruck! 💀⚡🚘",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=RYEJvt424aU",
+          "label": "FEMALE MALFOY vs GORDON RAMSAY! 🪄👩‍🍳 IT'S A MAGICAL KITCHEN NIGHTMARE! 😂🔥 #Shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6PIufeFSIm0",
+          "label": "Did Malfoid Just Save Snape?! | The Giant Snake Duel",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=maVWr2KeQwU",
+          "label": "Malfoy vs Voldemort - Who Would Actually Win?",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Dasf5bPSSd0",
+          "label": "Gordon Ramsay Loses It Over Malfoy's Cooking! 💀🔥",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-olha-yavor-music",
+      "title": "Olha Yavor | MUSIC",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "Olha Yavor | MUSIC",
+      "first_name": "",
+      "url": "https://www.youtube.com/channel/UCqaX2wKqHNc1GBYIm6wO-6A",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-02",
+      "summary": "Malfoid videos on YouTube by Olha Yavor | MUSIC (archive import, 13 videos).",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=pWiBovqfLmU",
+          "label": "Malfoid Draco (Duet Version) | Potter, Don't Look at Me | Olha yavor, YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=akbUSxI4xjQ",
+          "label": "Malfoid Draco & Potter —  First Look, First Fight | Olha Yavor, YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Ty0H7v2vJ1k",
+          "label": "Malfoid Draco & Potter —  THROUGH THE FIRE | Olha Yavor, YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=SRhqox85_1o",
+          "label": "Malfoid Draco & Potter —  Don’t Go There Tonight | Olha Yavor, YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=PXT8LXnH6B4",
+          "label": "Malfoid Draco & Potter —  Still Enemies, Right? | Olha Yavor, YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=OHU53aP6TAw",
+          "label": "Malfoid Draco & Potter — RED & GREEN | Olha Yavor",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=KSvCGF-xNiE",
+          "label": "Malfoid Draco & Potter —  AFTER EVERYTHING | Olha Yavor, YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Asav_P1k0oc",
+          "label": "Malfoid Draco & Potter —  WHY DO I LOOK FOR YOU? | Olha Yavor, YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Af1iadE_Gpo",
+          "label": "Malfoid Draco & Potter —  I KNEW IT WAS YOU | Olha Yavor, YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6bjLmfWEOCg",
+          "label": "Malfoid Draco & Potter —  NOT ENEMIES ANYMORE | Olha Yavor, YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6WDwUtavhCg",
+          "label": "Malfoid Draco & Potter —  Silver White | Olha Yavor, YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=4q9iiETeL4s",
+          "label": "Malfoid Draco & Potter —  ENEMY TURNED INTO YOU | Olha Yavor, YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=-ZL0WHpeB9w",
+          "label": "Malfoid Draco & Potter —  My Name is a Malfoid Draco | Olha Yavor, YAV & YOV",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-yav-yov",
+      "title": "YAV & YOV",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "YAV & YOV",
+      "first_name": "",
+      "url": "https://www.youtube.com/channel/UCdEyw7CEDDrZPZODQxiz50A",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-02",
+      "summary": "Malfoid videos on YouTube by YAV & YOV (archive import, 11 videos).",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=v1NvyZ_PyIE",
+          "label": "INSIDE MY MIND — Malfoid | Dark Dance-Pop Song | YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=q80weAxrx4g",
+          "label": "Malfoid Draco's Secret: Saved You in the Shadows | Harry Potter × Female Draco | YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=fzLXaFNJ_lI",
+          "label": "Malfoid Draco — He Looked Back | YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=dV9X57nANKQ",
+          "label": "Malfoid & Potter — We Counted Stars — YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Wcd6Ki7LVHY",
+          "label": "MALFOID DRACONIA — THE JEALOUS WALTZ | Gothic Ballroom Instrumental — YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Rvripfz8Plo",
+          "label": "Malfoid Draconia & Harry Potter — THE ROOM STARTS TO CRACK | YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=L_FFYmfeV8I",
+          "label": "Malfoid Draco & Harry Potter — NOW YOU NOTICE ME | YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Jjay-QR1lqM",
+          "label": "Malfoid Draco & Potter — LOOK AT ME | YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=IkrZaxEOMdQ",
+          "label": "Potter & Malfoid — Magic in the Room | YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=DSJlstwxJaA",
+          "label": "Malfoid Draco & Potter — LOOK AT ME | Alternate Edit | YAV & YOV",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=9gnEoGFwxh4",
+          "label": "Malfoid Confesses Her Secret Love to Harry | Part 4 - I've Always Loved You | YAV & YOV",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-rowella-cordero",
+      "title": "Rowella Cordero",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "Rowella Cordero",
+      "first_name": "",
+      "url": "https://www.youtube.com/channel/UCCuwcXsMMzI77h6hMl2lK3g",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-02",
+      "summary": "Malfoid videos on YouTube by Rowella Cordero (archive import, 11 videos).",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=t-rm5d6sq9o",
+          "label": "Draconia Malfoy and Harry Potter #animationstory #harrypotter #jamespotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mZxlcOmEIP8",
+          "label": "Draconia Malfoy and the Wedding Adventure",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=e3cHg5QnQVc",
+          "label": "Malfoy is a girl?| A collision in a Hogwarts corridor",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ZfuWhz6HZk8",
+          "label": "Draconia Malfoy and the interrupted wedding",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=FvcaUgju8pY",
+          "label": "Malfoy is a girl?| Draconia Malfoy and Uncompromising Love",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Ftd79_PO5_4",
+          "label": "The Evolution of Draconia Malfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=DckMyaOl8kA",
+          "label": "Draconia Malfoy's baby",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=DSpQRr2xqeo",
+          "label": "Draconia Malfoy and аn unexpected incident",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=8y9u5T2AIZw",
+          "label": "Draconia Malfoy and her biggest secret",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=80-VTtFhiHI",
+          "label": "Draconia Malfoy and the long-awaited child",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=0hcykq2Kzx8",
+          "label": "Compilation [Draconia Malfoy x Harry Potter] LIFE",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-potterium",
+      "title": "Potterium",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "Potterium",
+      "first_name": "",
+      "url": "https://www.youtube.com/channel/UCU0s_OlwYCJNA5ZzDM1aoUg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-02",
+      "summary": "Malfoid videos on YouTube by Potterium (archive import, 10 videos).",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=laVQ1K3XBqU",
+          "label": "What If Wednesday Addams and Malfoid Fought Over Harry?",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=kjce6SChxDA",
+          "label": "What If Malfoid Was Harry's Yule Ball Date?",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=gQV3kmZg6mM",
+          "label": "What If Harry Was Sorted Into Slytherin With Malfoid?",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=fIJrlFmPXCc",
+          "label": "What If Malfoid Fell In Love With Ron?",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=cGtaiITiYZc",
+          "label": "What If Harry Chose Malfoid Over Ginny?",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=bowytXGl_No",
+          "label": "What If Malfoid Chose Harry Over Voldemort?",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=POC85sEbExI",
+          "label": "What If Malfoid Was Sorted Into Gryffindor With Harry?",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=JjDEFKotKhI",
+          "label": "What If Harry Secretly Married Malfoid?",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=IFDIlJQYmJs",
+          "label": "What If Harry and Malfoid Were Betrothed at Birth?",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=GFj3WqyJAUg",
+          "label": "What If Harry Was Raised With Malfoid?",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-lama-pajama",
+      "title": "Lama Pajama",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "Lama Pajama",
+      "first_name": "",
+      "url": "https://www.youtube.com/channel/UCcGvETvtggalg0BxA_Gj8-w",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-02",
+      "summary": "Malfoid videos on YouTube by Lama Pajama (archive import, 9 videos).",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=xLZd2yB6wro",
+          "label": "Tsundere Malfoid Is Merciless to Potter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Y7VdWsBT0hc",
+          "label": "Scared Tsundere Malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=jkaan-ce5fc",
+          "label": "Harry Asked Fem Draco to the Ball | Harry Potter x Malfoid",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=2jSM4A63f5U",
+          "label": "Malfoid Chose His Yule Ball Date",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Ga0ZGEKpkB0",
+          "label": "Potter Is Malfoid’s Backup Plan",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=URtT2OELDAI",
+          "label": "From School Rivals to Soulmates | Potter X Malfoid Comic Dub",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=dpgj_sRLhbo",
+          "label": "Malfoid Dragged Potter to Voldemort | Comic Dub",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=nrz6xYHRaZo",
+          "label": "Nutcracker Crunch | Malfoid Comic Dub",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=RKVPcYvqlXU",
+          "label": "Malfoid Hates Harry's Girlfriend",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-v-arise",
+      "title": "V Arise",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "V Arise",
+      "first_name": "",
+      "url": "https://www.youtube.com/channel/UCqbxUaill7RKVYFS366w3-A",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-02",
+      "summary": "Malfoid videos on YouTube by V Arise (archive import, 9 videos).",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=SWY8Cs-GznA",
+          "label": "Caught in the act: Malfoy's crush on Harry? 😳🐍 #malfoid #harrypotter #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yVaDMKaSbYs",
+          "label": "Don't get the wrong idea Potter  #malfoid #harrypotter #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=WCBG7m4kdDE",
+          "label": "Draco Malfoy Has a Heart Condition  #malfoid #harrypotter #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ZVhLppu7_UI",
+          "label": "Don't Tell Anyone Potter 🤭 Harry Catches Malfoy #malfoid  #harrypotter #shorts",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=gqgKHBkFK6w",
+          "label": "I Still think You are Cute Malfoy?! 😳#malfoid #dracomalfoy  #anime",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=IXfsXyD6TzA",
+          "label": "Harry asked Malfoy on a Date #malfoy #shorts #harrypotter",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xs87NrSwod4",
+          "label": "Harry Caught Malfoy Wearing HIS Scarf?!  #malfoid #dracomalfoy #anime",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6DkKqT8ONXM",
+          "label": "The Moment Malfoy Got Caught | Harry Potter Animation",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=5ZS99HLJDE0",
+          "label": "Malfoy Got Jealous 😤💌 Harry x Malfoy",
           "also": []
         }
       ],
