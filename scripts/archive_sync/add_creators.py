@@ -29,9 +29,9 @@ import apply  # noqa: E402
 import yaml  # noqa: E402
 
 # Archive creator ids that are not added this time.
-HOLD = {"cr:926": "Moonquill Theater: its videos are inside our playlist embeds; check the overlap first"}
+HOLD = {}
 # Archive creators whose channel is already an index entry: add to that entry instead.
-EXISTING = {"cr:230": "creator-blackrecap", "cr:716": "creator-kkuljaem-lab"}
+EXISTING = {"cr:230": "creator-blackrecap", "cr:716": "creator-kkuljaem-lab", "cr:926": "creator-moonquill-theater"}
 MIN_WORKS = 20
 TODAY = datetime.date.today().isoformat()
 
