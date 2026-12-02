@@ -48,7 +48,12 @@ def channel_of(video_url, fallback):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--names", help="JSON list of creator names to add (default: the built-in APPROVED list)")
     args = ap.parse_args(argv)
+    global APPROVED
+    if args.names:
+        with open(args.names, encoding="utf-8") as f:
+            APPROVED = json.load(f)
 
     with open(SOURCE, encoding="utf-8") as f:
         rows = json.load(f)
