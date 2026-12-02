@@ -2,8 +2,8 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-01",
-  "count": 4088,
-  "greylisted_count": 805,
+  "count": 3973,
+  "greylisted_count": 708,
   "works": [
     {
       "id": "webcomic-malfoid-girl-who-yearned",
@@ -9008,98 +9008,6 @@
           "also": []
         }
       ],
-      "greylisted": false
-    },
-    {
-      "id": "creator-weeknight",
-      "title": "Weeknight",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "@Weeknight",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Weeknight",
-      "also": [
-        "https://www.youtube.com/playlist?list=PLDwcrQgy1CE8",
-        "https://malfoid.duckdns.org/video/Weeknight/"
-      ],
-      "language": "English",
-      "added": "2026-11-10",
-      "summary": "YouTube commentary on the Malfoid trend and its side plots, including a playlist of seven videos titled Malfoid and Side Plot Content. Covers how the trend spread and rewrites of the Harry Potter books for Malfoid.",
-      "tags": [
-        "video",
-        "commentary",
-        "youtube"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [
-        {
-          "url": "https://www.youtube.com/watch?v=oxIP3u9FleA",
-          "label": "How the \"Malfoid\" Harry Potter Trend Revived a Vanished Artist",
-          "also": [
-            "https://malfoid.duckdns.org/video/Weeknight/2026-11-13%20How%20the%20%EF%BC%82Malfoid%EF%BC%82%20Harry%20Potter%20Trend%20Revived%20a%20Vanished%20Artist.mp4"
-          ]
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=yAHGR_Ccnuc",
-          "label": "He Actually Rewrote Goblet of Fire for “Malfoid” (Feat. GuardBro)",
-          "also": [
-            "https://malfoid.duckdns.org/video/Weeknight/2026-11-11%20He%20Actually%20Rewrote%20Goblet%20of%20Fire%20for%20%E2%80%9CMalfoid%E2%80%9D%20%28Feat.%20GuardBro%29.mp4"
-          ]
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=CWzwDP_8B5M",
-          "label": "What the \"Malfoid\" Harry Potter Trend Did to Hermione Is Unhinged",
-          "also": [
-            "https://malfoid.duckdns.org/video/Weeknight/2026-11-04%20What%20the%20%EF%BC%82Malfoid%EF%BC%82%20Harry%20Potter%20Trend%20Did%20to%20Hermione%20Is%20Unhinged.mp4"
-          ]
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=YmP4ejzvTLI",
-          "label": "The \"Malfoid\" Side Plots Have Officially Gone Too Far",
-          "also": [
-            "https://malfoid.duckdns.org/video/Weeknight/2026-10-28%20The%20%EF%BC%82Malfoid%EF%BC%82%20Side%20Plots%20Have%20Officially%20Gone%20Too%20Far.mp4"
-          ]
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=9B0tofNIjUo",
-          "label": "He's STILL Rewriting All 7 Harry Potter Books for \"Malfoid\" (Feat. GuardBro)",
-          "also": [
-            "https://malfoid.duckdns.org/commentary/Malfoid%20Commentary%20Singles/2026-10-23%20He%27s%20STILL%20Rewriting%20All%207%20Harry%20Potter%20Books%20for%20%EF%BC%82Malfoid%EF%BC%82%20%28Feat.%20GuardBro%29.mp4"
-          ]
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=lVvQ2CX9BpQ",
-          "label": "The \"Malfoid\" Side Plots Somehow Got Worse",
-          "also": [
-            "https://malfoid.duckdns.org/video/Weeknight/2026-10-21%20The%20%EF%BC%82Malfoid%EF%BC%82%20Side%20Plots%20Somehow%20Got%20Worse.mp4"
-          ]
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=-D0HrAxhL1g",
-          "label": "The Unhinged Side Plots of the \"Malfoid\" Cinematic Universe",
-          "also": [
-            "https://malfoid.duckdns.org/video/Weeknight/2026-10-14%20The%20Unhinged%20Side%20Plots%20of%20the%20%EF%BC%82Malfoid%EF%BC%82%20Cinematic%20Universe.mp4"
-          ]
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=kAOp8s-Z-2U",
-          "label": "Rewriting All 7 Harry Potter Books for \"Malfoid\" (feat. GuardBro)",
-          "also": [
-            "https://malfoid.duckdns.org/video/Weeknight/2026-10-08%20Rewriting%20All%207%20Harry%20Potter%20Books%20for%20%EF%BC%82Malfoid%EF%BC%82%20%28feat.%20GuardBro%29.mp4"
-          ]
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=hkZ_RIP0XOs",
-          "label": "How \"Malfoid\" Took Over the Internet (and Fixed Harry Potter)",
-          "also": [
-            "https://malfoid.duckdns.org/video/Weeknight/2026-10-08%20How%20%EF%BC%82Malfoid%EF%BC%82%20Took%20Over%20the%20Internet%20%28and%20Fixed%20Harry%20Potter%29.mp4"
-          ]
-        }
-      ],
-      "items": [],
       "greylisted": false
     },
     {
@@ -23306,32 +23214,6 @@
       "greylisted": false
     },
     {
-      "id": "creator-ma-amalgamyte",
-      "title": "Amalgamyte",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Amalgamyte (@Amalgamyte)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Amalgamyte",
-      "also": [
-        "https://malfoid.duckdns.org/video/Amalgamyte/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Amalgamyte, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": false
-    },
-    {
       "id": "creator-ma-anivioletflame",
       "title": "Ani, Empire",
       "kinds": [
@@ -23892,32 +23774,6 @@
       "greylisted": false
     },
     {
-      "id": "creator-ma-bryonyclaire",
-      "title": "Bryony Claire",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Bryony Claire (@BryonyClaire)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@BryonyClaire",
-      "also": [
-        "https://malfoid.duckdns.org/video/Bryony%20Claire/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Bryony Claire, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": false
-    },
-    {
       "id": "creator-ma-ucmjys5i8jurfe96gksksiyg",
       "title": "Buni Media Hub - Topic",
       "kinds": [
@@ -23933,58 +23789,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Buni Media Hub - Topic, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": false
-    },
-    {
-      "id": "creator-ma-cganimefan1267",
-      "title": "CG Anime Fan",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "CG Anime Fan (@cganimefan1267)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@cganimefan1267",
-      "also": [
-        "https://malfoid.duckdns.org/video/CG%20Anime%20Fan%20(cganimefan1267)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by CG Anime Fan, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": false
-    },
-    {
-      "id": "creator-ma-ch4ichan",
-      "title": "CH4I Ch.",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "CH4I Ch. (@ch4ichan)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@ch4ichan",
-      "also": [
-        "https://malfoid.duckdns.org/video/CH4I%20Ch.%20(ch4ichan)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by CH4I Ch., archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -24261,32 +24065,6 @@
           "also": []
         }
       ],
-      "items": [],
-      "greylisted": false
-    },
-    {
-      "id": "creator-ma-chibireviews",
-      "title": "Chibi Reviews",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Chibi Reviews (@ChibiReviews)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@ChibiReviews",
-      "also": [
-        "https://malfoid.duckdns.org/video/Chibi%20Reviews/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Chibi Reviews, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
       "items": [],
       "greylisted": false
     },
@@ -24894,32 +24672,6 @@
       "greylisted": false
     },
     {
-      "id": "creator-ma-the-da",
-      "title": "Derek Anderson - The D.A.",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Derek Anderson - The D.A. (@The_DA)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@The_DA",
-      "also": [
-        "https://malfoid.duckdns.org/video/Derek%20Anderson%20-%20The%20D.A%20(The_DA)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Derek Anderson - The D.A., archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": false
-    },
-    {
       "id": "creator-ma-divanyya",
       "title": "Diva Nyaa",
       "kinds": [
@@ -25352,32 +25104,6 @@
       "greylisted": false
     },
     {
-      "id": "creator-ma-gachaweaver",
-      "title": "GACHA WEAVER",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "GACHA WEAVER  (@gachaweaver)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@gachaweaver",
-      "also": [
-        "https://malfoid.duckdns.org/video/GACHA%20WEAVER/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by GACHA WEAVER , archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": false
-    },
-    {
       "id": "creator-ma-happa77716",
       "title": "Happa",
       "kinds": [
@@ -25646,32 +25372,6 @@
       "greylisted": false
     },
     {
-      "id": "creator-ma-invicta-vtube",
-      "title": "Invicta VTube",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Invicta VTube (@Invicta_Vtube)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Invicta_Vtube",
-      "also": [
-        "https://malfoid.duckdns.org/video/Invicta%20VTube%20(Invicta_Vtube)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Invicta VTube, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": false
-    },
-    {
       "id": "creator-ma-irfan999shaikh",
       "title": "Irfan Shaikh",
       "kinds": [
@@ -25916,32 +25616,6 @@
       "greylisted": false
     },
     {
-      "id": "creator-ma-kuzcopia",
-      "title": "Kuzcopia",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Kuzcopia (@Kuzcopia)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Kuzcopia",
-      "also": [
-        "https://malfoid.duckdns.org/video/Kuzcopia/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Kuzcopia, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": false
-    },
-    {
       "id": "creator-ma-kyrian-w",
       "title": "Kyrian",
       "kinds": [
@@ -26133,32 +25807,6 @@
           "also": []
         }
       ],
-      "items": [],
-      "greylisted": false
-    },
-    {
-      "id": "creator-ma-loremasterleonus1306",
-      "title": "Loremaster Leonus",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Loremaster Leonus (@loremasterleonus1306)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@loremasterleonus1306",
-      "also": [
-        "https://malfoid.duckdns.org/video/Loremaster%20Leonus%20(loremasterleonus1306)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Loremaster Leonus, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
       "items": [],
       "greylisted": false
     },
@@ -26958,32 +26606,6 @@
           "also": []
         }
       ],
-      "items": [],
-      "greylisted": false
-    },
-    {
-      "id": "creator-ma-mrhaori",
-      "title": "Mr. Haori",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Mr. Haori (@MrHaori)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@MrHaori",
-      "also": [
-        "https://malfoid.duckdns.org/video/Mr.%20Haori/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Mr. Haori, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
       "items": [],
       "greylisted": false
     },
@@ -27949,32 +27571,6 @@
       "greylisted": false
     },
     {
-      "id": "creator-ma-rabo9d",
-      "title": "Rabo9D",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Rabo9D (@rabo9d)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@rabo9d",
-      "also": [
-        "https://malfoid.duckdns.org/video/Rabo9D/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Rabo9D, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": false
-    },
-    {
       "id": "creator-ma-radiofreeskysea",
       "title": "Radio Free Skysea",
       "kinds": [
@@ -28096,32 +27692,6 @@
       "greylisted": false
     },
     {
-      "id": "creator-ma-ravenknightyt",
-      "title": "Raven Knight",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Raven Knight (@RavenKnightYT)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@RavenKnightYT",
-      "also": [
-        "https://malfoid.duckdns.org/video/Raven%20Knight%20(RavenKnightYT)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Raven Knight, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": false
-    },
-    {
       "id": "creator-ma-rebeat13channel",
       "title": "ReBeat13 Ch. レビート",
       "kinds": [
@@ -28150,32 +27720,6 @@
           "also": []
         }
       ],
-      "items": [],
-      "greylisted": false
-    },
-    {
-      "id": "creator-ma-reallifefakewizard",
-      "title": "Real Life Fake Wizard",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Real Life Fake Wizard (@RealLifeFakeWizard)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@RealLifeFakeWizard",
-      "also": [
-        "https://malfoid.duckdns.org/video/Real%20Life%20Fake%20Wizard/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Real Life Fake Wizard, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
       "items": [],
       "greylisted": false
     },
@@ -28996,32 +28540,6 @@
       "greylisted": false
     },
     {
-      "id": "creator-ma-shonexel",
-      "title": "Shonexel",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Shonexel (@Shonexel)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Shonexel",
-      "also": [
-        "https://malfoid.duckdns.org/video/Shonexel/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Shonexel, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": false
-    },
-    {
       "id": "creator-ma-sioracc",
       "title": "SioraCC",
       "kinds": [
@@ -29152,32 +28670,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by SonikBuster, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": false
-    },
-    {
-      "id": "creator-ma-storydelverwdanfoley",
-      "title": "Story Delver w/ Dan Foley",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Story Delver w/ Dan Foley (@StoryDelverwDanFoley)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@StoryDelverwDanFoley",
-      "also": [
-        "https://malfoid.duckdns.org/video/Story%20Delver%20w-%20Dan%20Foley/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Story Delver w/ Dan Foley, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -29473,32 +28965,6 @@
           "also": []
         }
       ],
-      "items": [],
-      "greylisted": false
-    },
-    {
-      "id": "creator-ma-nancenotes",
-      "title": "Tim Nance (NanceNotes and Narwhals)",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Tim Nance (NanceNotes and Narwhals) (@Nancenotes)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Nancenotes",
-      "also": [
-        "https://malfoid.duckdns.org/video/Tim%20Nance%20(NanceNotes%20and%20Narwhals)%20(Nancenotes)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Tim Nance (NanceNotes and Narwhals), archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
       "items": [],
       "greylisted": false
     },
@@ -104193,30 +103659,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-5y-media",
-      "title": "5Y-Media",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "5Y-Media  (@5Y-Media)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@5Y-Media",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 5Y-Media , archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-8-notes",
       "title": "8 N o t e s",
       "kinds": [
@@ -104477,30 +103919,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-antionephoenix",
-      "title": "ANTIONE PHOENIX (My RP Experience)",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "ANTIONE PHOENIX (My RP Experience) (@antionephoenix)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@antionephoenix",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by ANTIONE PHOENIX (My RP Experience), archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-archaeosophy",
       "title": "ARCHÆOSOPHY",
       "kinds": [
@@ -104516,30 +103934,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by ARCHÆOSOPHY, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-asmrmood",
-      "title": "ASMR MOOD",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "ASMR MOOD (@ASMRMOOD)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@ASMRMOOD",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by ASMR MOOD, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -104592,30 +103986,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Abagail Ari, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-abrahanjoy",
-      "title": "Abrahan Joy",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Abrahan Joy (@abrahanjoy)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@abrahanjoy",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Abrahan Joy, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -104772,30 +104142,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by AiTaku, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-aiki-vtuber-clips",
-      "title": "Aiki VTuber Clips",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Aiki VTuber Clips (@Aiki_VTuber_Clips)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Aiki_VTuber_Clips",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Aiki VTuber Clips, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -105498,32 +104844,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Aqui é o Juninho, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-arczero-0",
-      "title": "Arc Zero",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Arc Zero (@ArcZero_0)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@ArcZero_0",
-      "also": [
-        "https://malfoid.duckdns.org/video/Arc%20Zero%20(ArcZero_0)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Arc Zero, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -106316,30 +105636,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-clownway",
-      "title": "CLOWNWAY",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "CLOWNWAY (@CLOWNWAY)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@CLOWNWAY",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by CLOWNWAY, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-thecomicnook",
       "title": "COMIC NOOK",
       "kinds": [
@@ -106459,56 +105755,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by CanningTown, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-canonunderoath",
-      "title": "Canon Under Oath",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Canon Under Oath (@CanonUnderOath)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@CanonUnderOath",
-      "also": [
-        "https://malfoid.duckdns.org/video/Canon%20Under%20Oath/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Canon Under Oath, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-capainvisible",
-      "title": "Capa Invisible",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Capa Invisible (@CapaInvisible)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@CapaInvisible",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Capa Invisible, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -107118,30 +106364,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-dvspress",
-      "title": "David Stewart",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "David Stewart (@DVSPress)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@DVSPress",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by David Stewart, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-deadwhisperof",
       "title": "Voice of the Yearn",
       "kinds": [
@@ -107540,30 +106762,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-doctor-disaster",
-      "title": "Doctor Disaster",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Doctor Disaster (@Doctor_Disaster)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Doctor_Disaster",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Doctor Disaster, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-dokitoon",
       "title": "DokiToon",
       "kinds": [
@@ -107605,30 +106803,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Doron’s World, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-drphoxotic",
-      "title": "Dr Phoxotic",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Dr Phoxotic (@DrPhoxotic)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@DrPhoxotic",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Dr Phoxotic, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -109081,30 +108255,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-gryphonknightvt",
-      "title": "Gryphonknight",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Gryphonknight (@GryphonknightVT)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@GryphonknightVT",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Gryphonknight, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-harconanim",
       "title": "HarconAnim",
       "kinds": [
@@ -109599,30 +108749,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-jaimorales-tv",
-      "title": "Jai",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Jai (@jaimorales_tv)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@jaimorales_tv",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Jai, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-jamin-aitv",
       "title": "Jamin-AITV",
       "kinds": [
@@ -109675,30 +108801,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-jfun-e1t",
-      "title": "JaysFun",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "JaysFun  (@Jfun-e1t)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Jfun-e1t",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by JaysFun , archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-jerryaifilms",
       "title": "Jerry AI Film Studio",
       "kinds": [
@@ -109714,54 +108816,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Jerry AI Film Studio, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-jondelarroz",
-      "title": "Jon Del Arroz",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Jon Del Arroz (@jondelarroz)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@jondelarroz",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Jon Del Arroz, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-jordansktorres",
-      "title": "Jordan SK Torres",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Jordan SK Torres (@jordansktorres)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@jordansktorres",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Jordan SK Torres, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -110319,30 +109373,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-lancerhard",
-      "title": "LanceR Hard",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "LanceR Hard (@LanceRHard)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@LanceRHard",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by LanceR Hard, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-lazykomic",
       "title": "Lazy Komics",
       "kinds": [
@@ -110410,32 +109440,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by League of legends casual gameplay w/boombeachhqs, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-leahjones-y9k",
-      "title": "Leah Joness",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Leah Joness (@LeahJones-y9k)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@LeahJones-y9k",
-      "also": [
-        "https://malfoid.duckdns.org/video/Leah%20Joness%20(LeahJones-y9k)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Leah Joness, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -110525,30 +109529,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-limc",
-      "title": "Lessons in Meme Culture",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Lessons in Meme Culture (@LIMC)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@LIMC",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Lessons in Meme Culture, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-brokenkepler",
       "title": "Levi Sgorlon",
       "kinds": [
@@ -110590,106 +109570,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Lil Sleepy, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-lilysimpson",
-      "title": "Lily Simpson",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Lily Simpson (@LilySimpson)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@LilySimpson",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Lily Simpson, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-linafox15",
-      "title": "Lina🍵",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Lina🍵 (@LinaFox15)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@LinaFox15",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Lina🍵, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-ilynx",
-      "title": "Lince",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Lince (@iLynx..)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@iLynx..",
-      "also": [
-        "https://malfoid.duckdns.org/video/Lince%20(iLynx..)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Lince, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-literaturedevil",
-      "title": "Literature Devil",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Literature Devil (@LiteratureDevil)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@LiteratureDevil",
-      "also": [
-        "https://malfoid.duckdns.org/video/Literature%20Devil/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Literature Devil, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -110768,56 +109648,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Lolimancer, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-lostpause",
-      "title": "Lost Pause",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Lost Pause (@LostPause)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@LostPause",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Lost Pause, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-loveofstorytelling",
-      "title": "Love of Storytelling",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Love of Storytelling (@loveofstorytelling)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@loveofstorytelling",
-      "also": [
-        "https://malfoid.duckdns.org/video/Love%20of%20Storytelling/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Love of Storytelling, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -111428,30 +110258,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-marcee001",
-      "title": "MarCee",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "MarCee (@marcee001)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@marcee001",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by MarCee, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-marcpotter1089",
       "title": "Marc Potter",
       "kinds": [
@@ -111467,106 +110273,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Marc Potter, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-margoldr",
-      "title": "Margold",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Margold  (@margoldR)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@margoldR",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Margold , archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-mariyumereacts",
-      "title": "MariYumeReacts",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "MariYumeReacts (@MariYumeReacts)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@MariYumeReacts",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by MariYumeReacts, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-marianygd",
-      "title": "Mariany GD",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Mariany GD (@MARIANYGD)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@MARIANYGD",
-      "also": [
-        "https://malfoid.duckdns.org/video/Mariany%20GD/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Mariany GD, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-marieexuperyasmr",
-      "title": "Marie Exupery ASMR",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Marie Exupery ASMR (@MarieExuperyASMR)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@MarieExuperyASMR",
-      "also": [
-        "https://malfoid.duckdns.org/video/Marie%20Exupery%20ASMR/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Marie Exupery ASMR, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -111827,57 +110533,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Memes Talker, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-memo-vision",
-      "title": "Memovision",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Memovision (@memo-vision)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@memo-vision",
-      "also": [
-        "https://malfoid.duckdns.org/video/Memovision/",
-        "https://malfoid.duckdns.org/video/Memovision%20(memo-vision)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Memovision, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-memovisionhd",
-      "title": "Memovision HD",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Memovision HD (@memovisionhd)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@memovisionhd",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Memovision HD, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -112268,54 +110923,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Momazos Huevito, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-mortal-prism",
-      "title": "Mortal Prism",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Mortal Prism (@Mortal-Prism)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Mortal-Prism",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Mortal Prism, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-movieflame",
-      "title": "MovieFlame",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "MovieFlame (@MovieFlame)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@MovieFlame",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by MovieFlame, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -113498,30 +112105,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-pochix2",
-      "title": "Pochi Pochi (แห่หัว)",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Pochi Pochi (แห่หัว) (@pochix2)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@pochix2",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Pochi Pochi (แห่หัว), archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-potatocrusaderv17",
       "title": "PotatoCrusaderv17",
       "kinds": [
@@ -113537,30 +112120,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by PotatoCrusaderv17, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-sniffsofpowdur",
-      "title": "Powdur Clips",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Powdur Clips (@SniffsofPowdur)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@SniffsofPowdur",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Powdur Clips, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -113665,30 +112224,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Quirkle Heart, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-quitefrankly",
-      "title": "Quite Frankly",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Quite Frankly (@QuiteFrankly)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@QuiteFrankly",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Quite Frankly, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -114012,30 +112547,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-ranvaris",
-      "title": "Ranvaris",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Ranvaris (@Ranvaris)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Ranvaris",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Ranvaris, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-rawailegends",
       "title": "Raw AI Legends",
       "kinds": [
@@ -114233,30 +112744,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Renzo Kuma, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-revsaysdesu",
-      "title": "Rev says desu",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Rev says desu (@Revsaysdesu)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Revsaysdesu",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Rev says desu, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -114491,30 +112978,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Roger Dreux, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-rotialive",
-      "title": "Rotia Live",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Rotia Live (@RotiaLive)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@RotiaLive",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Rotia Live, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -114829,30 +113292,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Sarno_Irl?, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-scrambledkegs",
-      "title": "ScrambledKegs",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "ScrambledKegs (@ScrambledKegs)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@ScrambledKegs",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by ScrambledKegs, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -115332,30 +113771,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-softvikkiasmr",
-      "title": "Soft Vikki ASMR",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Soft Vikki ASMR (@softvikkiasmr)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@softvikkiasmr",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Soft Vikki ASMR, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-softprincessasmr",
       "title": "SoftPrincessASMR",
       "kinds": [
@@ -115720,32 +114135,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-sydneynicoleaddams",
-      "title": "Sydney Nicole Addams",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Sydney Nicole Addams (@sydneynicoleaddams)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@sydneynicoleaddams",
-      "also": [
-        "https://malfoid.duckdns.org/video/Sydney%20Nicole%20Addams/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Sydney Nicole Addams, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-system-ly6de",
       "title": "System32",
       "kinds": [
@@ -116006,78 +114395,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-theangrybadger3",
-      "title": "The Angry Badger",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "The Angry Badger (@TheAngryBadger3)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@TheAngryBadger3",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by The Angry Badger, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-thearchcast",
-      "title": "The ArchCast",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "The ArchCast (@TheArchCast)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@TheArchCast",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by The ArchCast, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-thebutterbunch",
-      "title": "The Butter Bunch",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "The Butter Bunch (@TheButterBunch)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@TheButterBunch",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by The Butter Bunch, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-themagnusshowreturns",
       "title": "The Magnus Show",
       "kinds": [
@@ -116260,32 +114577,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-treymykel",
-      "title": "Trey Mykel",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Trey Mykel (@treymykel)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@treymykel",
-      "also": [
-        "https://malfoid.duckdns.org/video/Trey%20Mykel/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Trey Mykel, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-alicedark-s2v",
       "title": "alicedark-s2v",
       "kinds": [
@@ -116431,54 +114722,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by V1ct0r rock, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-the-valf",
-      "title": "VALF",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "VALF (@THE_VALF_)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@THE_VALF_",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by VALF, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-valliantrenegade",
-      "title": "VALLIANT RENEGADE",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "VALLIANT RENEGADE (@ValliantRenegade)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@ValliantRenegade",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by VALLIANT RENEGADE, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -116724,32 +114967,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-itsveyris",
-      "title": "Veyris",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Veyris (@ItsVeyris)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@ItsVeyris",
-      "also": [
-        "https://malfoid.duckdns.org/video/Veyris%20(ItsVeyris)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Veyris, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-victsverseespanol",
       "title": "Victs Verse Español",
       "kinds": [
@@ -116947,54 +115164,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Void Wise, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-vtuber-newspo",
-      "title": "Vtuber News",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Vtuber News (@vtuber-newspo)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@vtuber-newspo",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Vtuber News, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-wdw-pro",
-      "title": "WDW Pro",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "WDW Pro (@WDW_Pro)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@WDW_Pro",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by WDW Pro, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -118125,56 +116294,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-itsanatinus",
-      "title": "anatinus",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "anatinus (@itsanatinus)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@itsanatinus",
-      "also": [
-        "https://malfoid.duckdns.org/video/anatinus%20(itsanatinus)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by anatinus, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-animax-0100",
-      "title": "animaX",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "animaX (@AnimaX_0100)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@AnimaX_0100",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by animaX, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-acsanimestudio",
       "title": "anime studio",
       "kinds": [
@@ -118243,30 +116362,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by anokoVA, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-astochkamp3",
-      "title": "astochka",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "astochka (@astochkamp3)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@astochkamp3",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by astochka, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -119506,30 +117601,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-nicksabukii07",
-      "title": "nicksabukii",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "nicksabukii (@nicksabukii07)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@nicksabukii07",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by nicksabukii, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-nikke-dxj",
       "title": "nikke-dxj",
       "kinds": [
@@ -120128,56 +118199,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-darenshy",
-      "title": "Бешеный Дед",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Бешеный Дед (@Darenshy)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Darenshy",
-      "also": [
-        "https://malfoid.duckdns.org/video/%D0%91%D0%B5%D1%88%D0%B5%D0%BD%D1%8B%D0%B9%20%D0%94%D0%B5%D0%B4%20(Darenshy)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Бешеный Дед, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-boris-31",
-      "title": "Борис Назаренко",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Борис Назаренко (@Boris_31)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Boris_31",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Борис Назаренко, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-nika-markelowa-voice",
       "title": "Вероника Маркелова Озвучка",
       "kinds": [
@@ -120193,30 +118214,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Вероника Маркелова Озвучка, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-dond0ne",
-      "title": "Вещатель Дон-Дон",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Вещатель Дон-Дон (@dond0ne)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@dond0ne",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Вещатель Дон-Дон, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -120254,54 +118251,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-planya-circus",
-      "title": "ПланяЦирк нарезки",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "ПланяЦирк нарезки (@Planya.Circus)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Planya.Circus",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by ПланяЦирк нарезки, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-d1-81-d0-b0-d1-80-d0-ba-d0-be-d0-b2-d1-81-d0-ba-d0-b8-d0-b9",
-      "title": "Сарковский",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Сарковский (@%D1%81%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@%D1%81%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Сарковский, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-sintivasilek",
       "title": "Синти-Василёк",
       "kinds": [
@@ -120328,56 +118277,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-write-words-and-thoughts",
-      "title": "Слова и Мысли",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Слова и Мысли (@write_words_and_thoughts)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@write_words_and_thoughts",
-      "also": [
-        "https://malfoid.duckdns.org/video/%D0%A1%D0%BB%D0%BE%D0%B2%D0%B0%20%D0%B8%20%D0%9C%D1%8B%D1%81%D0%BB%D0%B8%20(write_words_and_thoughts)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Слова и Мысли, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-snezha-39",
-      "title": "Снежа",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Снежа (@snezha_39)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@snezha_39",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Снежа, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-timur-fantasy",
       "title": "Тимур",
       "kinds": [
@@ -120393,32 +118292,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Тимур, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-isekai-hikicha",
-      "title": "Хикич",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Хикич (@Isekai_Hikicha)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Isekai_Hikicha",
-      "also": [
-        "https://malfoid.duckdns.org/video/%D0%A5%D0%B8%D0%BA%D0%B8%D1%87%20(Isekai_Hikicha)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Хикич, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -120508,54 +118381,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-d0-bf-d0-b8-d1-8f-d0-b2-d1-8b-d1-87",
-      "title": "пиявыч",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "пиявыч (@%D0%BF%D0%B8%D1%8F%D0%B2%D1%8B%D1%87)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@%D0%BF%D0%B8%D1%8F%D0%B2%D1%8B%D1%87",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by пиявыч, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-lokiszm",
-      "title": "—𝘦𝘯𝘥𝘪",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "—𝘦𝘯𝘥𝘪 (@Lokiszm)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Lokiszm",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by —𝘦𝘯𝘥𝘪, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-strawberry-mica",
       "title": "•Strawberry Mica•",
       "kinds": [
@@ -120597,56 +118422,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by ☆𝙑𝙉-𝙃𝙋《𝙏𝘾》, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-nicholaslighttv-officialjapan",
-      "title": "【公式】Nicholas Light TV Official JP",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "【公式】Nicholas Light TV Official JP (@NicholasLightTV_OfficialJapan)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@NicholasLightTV_OfficialJapan",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 【公式】Nicholas Light TV Official JP, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-sumiaojiji",
-      "title": "すみれ&あおいの時事ニュース【すみあお時事】",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "すみれ&あおいの時事ニュース【すみあお時事】 (@sumiaojiji)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@sumiaojiji",
-      "also": [
-        "https://malfoid.duckdns.org/video/%E3%81%99%E3%81%BF%E3%82%8C%26%E3%81%82%E3%81%8A%E3%81%84%E3%81%AE%E6%99%82%E4%BA%8B%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%80%90%E3%81%99%E3%81%BF%E3%81%82%E3%81%8A%E6%99%82%E4%BA%8B%E3%80%91%20(sumiaojiji)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by すみれ&あおいの時事ニュース【すみあお時事】, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -120751,30 +118526,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by アジア（アジア）, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-anime-japankaisetu",
-      "title": "アニメのJAPAN【海外の反応解説】",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "アニメのJAPAN【海外の反応解説】 (@Anime_japankaisetu)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Anime_japankaisetu",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by アニメのJAPAN【海外の反応解説】, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -121150,30 +118901,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-yule-b9c",
-      "title": "娱乐芝士酱",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "娱乐芝士酱 (@yule-b9c)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@yule-b9c",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 娱乐芝士酱, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-e5-a6-83-e5-a6-83-e7-9a-84-e5-b0-8f-e7-86-8a",
       "title": "小熊🍡",
       "kinds": [
@@ -121189,30 +118916,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by 小熊🍡, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-fuining-hkv",
-      "title": "恢靈 & 妃妮【HK Vtuber】",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "恢靈 & 妃妮【HK Vtuber】 (@FuiNing_HKV)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@FuiNing_HKV",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 恢靈 & 妃妮【HK Vtuber】, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -121421,54 +119124,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by 漫剧王, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-e3-81-96-e3-81-be-e3-81-81-e9-80-9f-e5-a0-b1",
-      "title": "炎上速報",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "炎上速報 (@%E3%81%96%E3%81%BE%E3%81%81%E9%80%9F%E5%A0%B1)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@%E3%81%96%E3%81%BE%E3%81%81%E9%80%9F%E5%A0%B1",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 炎上速報, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-nekoshimayuki",
-      "title": "猫島ゆき",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "猫島ゆき (@NekoshimaYuki)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@NekoshimaYuki",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 猫島ゆき, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -121741,30 +119396,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-e9-98-bf-e6-9f-90amo",
-      "title": "阿某AMO",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "阿某AMO (@%E9%98%BF%E6%9F%90AMO)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@%E9%98%BF%E6%9F%90AMO",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 阿某AMO, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-jingwang-xmj",
       "title": "靖王",
       "kinds": [
@@ -121833,54 +119464,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by 감자전 스튜디오 GAMJJ Studio, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-ea-b9-80-ec-9a-a9-ec-b0-ac",
-      "title": "김용찬",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "김용찬 (@%EA%B9%80%EC%9A%A9%EC%B0%AC)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@%EA%B9%80%EC%9A%A9%EC%B0%AC",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 김용찬, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-ea-b9-80-ec-a4-80-ed-91-9c",
-      "title": "김준표",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "김준표 (@%EA%B9%80%EC%A4%80%ED%91%9C)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@%EA%B9%80%EC%A4%80%ED%91%9C",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 김준표, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -122075,30 +119658,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-eb-8b-ac-ec-bd-a4-ec-a3-b5-ec-ac-90",
-      "title": "달콤죵쬐",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "달콤죵쬐 (@%EB%8B%AC%EC%BD%A4%EC%A3%B5%EC%AC%90)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@%EB%8B%AC%EC%BD%A4%EC%A3%B5%EC%AC%90",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 달콤죵쬐, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-eb-8d-94-ec-9a-b4-ec-82-ac-ea-b3-bc",
       "title": "더운사과",
       "kinds": [
@@ -122151,30 +119710,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-eb-8d-a9-ea-b8-b0-eb-8d-9550",
-      "title": "덩기덕",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "덩기덕 (@%EB%8D%A9%EA%B8%B0%EB%8D%9550)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@%EB%8D%A9%EA%B8%B0%EB%8D%9550",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 덩기덕, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-eb-92-a4-ec-a7-91-ed-9e-8c-ea-b1-b0-ec-9a-b8",
       "title": "뒤집힌거울",
       "kinds": [
@@ -122216,30 +119751,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by 드리미니 AI 스튜디오, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-reva-studio",
-      "title": "레바스튜디오",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "레바스튜디오 (@REVA-STUDIO)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@REVA-STUDIO",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 레바스튜디오, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -122344,30 +119855,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by 리버린, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-myboocosplay",
-      "title": "마이부 코스프레 MyBoo Cosplay",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "마이부 코스프레 MyBoo Cosplay (@MyBooCosplay)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@MyBooCosplay",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 마이부 코스프레 MyBoo Cosplay, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -122665,30 +120152,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-parkgee",
-      "title": "박지의 CCTV",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "박지의 CCTV (@Parkgee)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Parkgee",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 박지의 CCTV, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-qhrrhdmlcndjr",
       "title": "복고의 추억",
       "kinds": [
@@ -122782,56 +120245,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by 새마음, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-ec-86-8c-eb-8b-88-ec-87-bc",
-      "title": "소니쇼게임방송",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "소니쇼게임방송 (@%EC%86%8C%EB%8B%88%EC%87%BC)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@%EC%86%8C%EB%8B%88%EC%87%BC",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 소니쇼게임방송, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-sddaeri",
-      "title": "스테리",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "스테리 (@Sddaeri)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Sddaeri",
-      "also": [
-        "https://malfoid.duckdns.org/video/%EC%8A%A4%ED%85%8C%EB%A6%AC%20(Sddaeri)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 스테리, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -122947,32 +120360,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-anniehan-lab",
-      "title": "애니한 콘텐츠랩",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "애니한 콘텐츠랩 (@anniehan_lab)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@anniehan_lab",
-      "also": [
-        "https://malfoid.duckdns.org/video/%EC%95%A0%EB%8B%88%ED%95%9C%20%EC%BD%98%ED%85%90%EC%B8%A0%EB%9E%A9%20(anniehan_lab)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 애니한 콘텐츠랩, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-yantteutteu",
       "title": "얀트트",
       "kinds": [
@@ -122999,30 +120386,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-yangpangofficial",
-      "title": "양팡 YangPang",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "양팡 YangPang (@YANGPANGofficial)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@YANGPANGofficial",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 양팡 YangPang, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-ec-97-ac-ec-9a-b4-yeoun",
       "title": "여운",
       "kinds": [
@@ -123038,32 +120401,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by 여운, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-ec-9b-80-ed-8c-8c-eb-a3-b8-ed-8c-8c",
-      "title": "움파룸파",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "움파룸파 (@%EC%9B%80%ED%8C%8C%EB%A3%B8%ED%8C%8C)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@%EC%9B%80%ED%8C%8C%EB%A3%B8%ED%8C%8C",
-      "also": [
-        "https://malfoid.duckdns.org/video/%EC%9B%80%ED%8C%8C%EB%A3%B8%ED%8C%8C/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 움파룸파, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -123116,110 +120453,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by 원이셋넷, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-ec-9c-a0-eb-8b-88-eb-b0-9c-eb-8b-a6-ea-b0-9c",
-      "title": "유니 발닦개",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "유니 발닦개 (@%EC%9C%A0%EB%8B%88%EB%B0%9C%EB%8B%A6%EA%B0%9C)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@%EC%9C%A0%EB%8B%88%EB%B0%9C%EB%8B%A6%EA%B0%9C",
-      "also": [
-        "https://malfoid.duckdns.org/video/%EC%9C%A0%EB%8B%88%20%EB%B0%9C%EB%8B%A6%EA%B0%9C/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 유니 발닦개, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-ukon60",
-      "title": "유콘",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "유콘 (@ukon60)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@ukon60",
-      "also": [
-        "https://topovn.github.io/malfoid-artwork-archive/?artist=ukon60#gallery"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 유콘, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-ec-9c-a0-ed-9b-84-ec-9d-98-ea-b0-90-ec-9e-90-ec-a0-84",
-      "title": "유후의 감자전",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "유후의 감자전 (@%EC%9C%A0%ED%9B%84%EC%9D%98%EA%B0%90%EC%9E%90%EC%A0%84)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@%EC%9C%A0%ED%9B%84%EC%9D%98%EA%B0%90%EC%9E%90%EC%A0%84",
-      "also": [
-        "https://malfoid.duckdns.org/video/%EC%9C%A0%ED%9B%84%EC%9D%98%20%EA%B0%90%EC%9E%90%EC%A0%84/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 유후의 감자전, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-ec-9c-a0-ed-9b-84-ec-9d-98-ed-94-bc-ec-95-84-eb-85-b8-eb-9e-98",
-      "title": "유후의 피아노래",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "유후의 피아노래 (@%EC%9C%A0%ED%9B%84%EC%9D%98%ED%94%BC%EC%95%84%EB%85%B8%EB%9E%98)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@%EC%9C%A0%ED%9B%84%EC%9D%98%ED%94%BC%EC%95%84%EB%85%B8%EB%9E%98",
-      "also": [
-        "https://malfoid.duckdns.org/video/%EC%9C%A0%ED%9B%84%EC%9D%98%20%ED%94%BC%EC%95%84%EB%85%B8%EB%9E%98/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 유후의 피아노래, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -123465,30 +120698,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-ec-a7-84-ec-9e-ac-ec-9a-a9-eb-b3-80-ed-98-b8-ec-82-ac",
-      "title": "진재용 변호사",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "진재용 변호사 (@%EC%A7%84%EC%9E%AC%EC%9A%A9%EB%B3%80%ED%98%B8%EC%82%AC)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@%EC%A7%84%EC%9E%AC%EC%9A%A9%EB%B3%80%ED%98%B8%EC%82%AC",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 진재용 변호사, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-jinjinja1998",
       "title": "진진자JINJINJA",
       "kinds": [
@@ -123608,30 +120817,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by 콘소프 CONSOP, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-ec-bf-a0-eb-b9-88",
-      "title": "쿠빈 KUBIN",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "쿠빈 KUBIN (@%EC%BF%A0%EB%B9%88)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@%EC%BF%A0%EB%B9%88",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 쿠빈 KUBIN, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -123825,80 +121010,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-ed-95-98-eb-95-83-ec-a5-90",
-      "title": "하땃쥐 Hatachi",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "하땃쥐 Hatachi (@%ED%95%98%EB%95%83%EC%A5%90)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@%ED%95%98%EB%95%83%EC%A5%90",
-      "also": [
-        "https://malfoid.duckdns.org/video/%ED%95%98%EB%95%83%EC%A5%90%20Hatachi%20(%ED%95%98%EB%95%83%EC%A5%90)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 하땃쥐 Hatachi, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-ed-96-84-ec-bf-a0-eb-b9-84-ec-9d-98-ec-b3-87-eb-b0-94-ed-80-b4",
-      "title": "햄쿠비의 쳇바퀴",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "햄쿠비의 쳇바퀴 (@%ED%96%84%EC%BF%A0%EB%B9%84%EC%9D%98%EC%B3%87%EB%B0%94%ED%80%B4)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@%ED%96%84%EC%BF%A0%EB%B9%84%EC%9D%98%EC%B3%87%EB%B0%94%ED%80%B4",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 햄쿠비의 쳇바퀴, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-ed-96-89-eb-b3-b5-ea-b8-b8-i8k",
-      "title": "행복길",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "행복길 (@%ED%96%89%EB%B3%B5%EA%B8%B8-i8k)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@%ED%96%89%EB%B3%B5%EA%B8%B8-i8k",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by 행복길, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-ed-98-90-ea-b4-80-eb-a7-88-eb-b2-95-ec-82-ac",
       "title": "혐관 마법사",
       "kinds": [
@@ -124070,30 +121181,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by HPotterMusic7, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-thepottercollector",
-      "title": "The Potter Collector",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "The Potter Collector (@ThePotterCollector)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@ThePotterCollector",
-      "also": [],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by The Potter Collector, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
