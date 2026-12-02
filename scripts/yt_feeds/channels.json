@@ -102,6 +102,11 @@
       "name": "AO3 Reader"
     },
     {
+      "handle": "@anitadjatmiko",
+      "channel_id": "UCQA1LvPCIPw8QXtMJDBz-2g",
+      "name": "Apoteker Anita"
+    },
+    {
       "handle": "@AtraidezDataCentre",
       "channel_id": "UC6cJ1NQ_CiLBNGtqdTL3ddA",
       "name": "Atraidez Data Center"
@@ -145,6 +150,11 @@
       "handle": "@big_bobby_kun",
       "channel_id": "UCLn9ODXSf3NEAjYIwyzoB1Q",
       "name": "Big Bobby"
+    },
+    {
+      "handle": "@blackrecapx",
+      "channel_id": "UCaB7ZqWlS9Yo-L9_sby-BJg",
+      "name": "Blackrecap"
     },
     {
       "handle": "@Bloody_nime",
@@ -652,6 +662,11 @@
       "name": "Mastodon Studios"
     },
     {
+      "handle": "@matespace",
+      "channel_id": "UC7mTDcglnbie6DonV-W0Vtw",
+      "name": "MateSpace"
+    },
+    {
       "handle": "@Matiel_AI",
       "channel_id": "UCkzKAvJ9wa0FCVQa_gkrPbw",
       "name": "Matiel_AI"
@@ -745,6 +760,11 @@
       "handle": "@MythicShiftMusic",
       "channel_id": "UCHAshK20rF8QUqQJzawOnLw",
       "name": "MythicShift"
+    },
+    {
+      "handle": "@MythicTune",
+      "channel_id": "UCUxbZd2eD3hKFTDZFtWBogw",
+      "name": "MythicTune"
     },
     {
       "handle": "@Nextrealmstudio",
@@ -1010,6 +1030,11 @@
       "handle": "@thatonebelgian",
       "channel_id": "UCbC-oqKGeXUHo_Sf_LNwtcw",
       "name": "That one belgian [redacted]"
+    },
+    {
+      "handle": "@TheAiGenLabs",
+      "channel_id": "UClE5SNmpKZF43vkQ6FWiFrg",
+      "name": "The AI Gen Lab"
     },
     {
       "handle": "@theannoyingbutterfly552",
