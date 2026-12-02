@@ -503,7 +503,7 @@ entries:
     input: "input/2026-11-06-advent-02.yaml"
     image: "images/2026-11-06-advent-02.jpg"
     planned: 2026-12-02
-    posted:
+    posted: {date: 2026-12-02, x: "https://x.com/rhedak1/status/2127893050655707207"}
   - id: "2026-11-06-advent-03"
     title: "Advent day 3: cocoa by fireplace"
     created: 2026-11-06
@@ -685,7 +685,7 @@ entries:
     input: "input/2026-12-01-31days-02.yaml"
     image: "images/2026-12-01-31days-02.jpg"
     planned: 2026-12-02
-    posted:
+    posted: {date: 2026-12-02, x: "https://x.com/rhedak1/status/2127985698355782076"}
   - id: "2026-12-01-31days-03"
     title: "Day 3: Gift-wrapping disaster"
     created: 2026-12-01
