@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-01",
-  "count": 3973,
+  "latest_added": "2026-12-02",
+  "count": 3974,
   "greylisted_count": 708,
   "works": [
     {
@@ -103577,6 +103577,54 @@
         }
       ],
       "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-yuuki4malfoid",
+      "title": "Yuuki",
+      "kinds": [
+        "creator",
+        "art",
+        "video"
+      ],
+      "creator": "@Yuuki4Malfoid",
+      "first_name": "Draconia",
+      "url": "https://x.com/Yuuki4Malfoid",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-02",
+      "summary": "AI-made Malfoid pictures and a first video on X by @Yuuki4Malfoid, including a Hogwarts dance and a Christmas scene.",
+      "tags": [
+        "video",
+        "art",
+        "x"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [
+        {
+          "title": "Would you accept a dance with her? (AI picture)",
+          "url": "https://x.com/Yuuki4Malfoid/status/2128023963809071422",
+          "added": "",
+          "summary": "",
+          "also": []
+        },
+        {
+          "title": "First video I have created so far (made with the free version of an AI tool)",
+          "url": "https://x.com/Yuuki4Malfoid/status/2127984733275717825",
+          "added": "",
+          "summary": "",
+          "also": []
+        },
+        {
+          "title": "Merry Christmas, Keep yearning! (AI picture)",
+          "url": "https://x.com/Yuuki4Malfoid/status/2127827728498110574",
+          "added": "",
+          "summary": "",
+          "also": []
+        }
+      ],
       "greylisted": false
     },
     {

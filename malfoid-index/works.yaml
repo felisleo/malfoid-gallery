@@ -37078,3 +37078,20 @@ works:
     videos:
       - {url: "https://x.com/JoshRother/status/2127399997264310409", label: "A year after the Yule Ball, after things were going so well (story video), 2026-11-30"}
     tags: [video, x]
+  - id: "creator-yuuki4malfoid"
+    title: "Yuuki"
+    first_name: "Draconia"
+    kind: [creator, art, video]
+    creator: "@Yuuki4Malfoid"
+    url: "https://x.com/Yuuki4Malfoid"
+    language: "English"
+    added: 2026-12-02
+    summary: "AI-made Malfoid pictures and a first video on X by @Yuuki4Malfoid, including a Hogwarts dance and a Christmas scene."
+    items:
+      - title: "Would you accept a dance with her? (AI picture)"
+        url: "https://x.com/Yuuki4Malfoid/status/2128023963809071422"
+      - title: "First video I have created so far (made with the free version of an AI tool)"
+        url: "https://x.com/Yuuki4Malfoid/status/2127984733275717825"
+      - title: "Merry Christmas, Keep yearning! (AI picture)"
+        url: "https://x.com/Yuuki4Malfoid/status/2127827728498110574"
+    tags: [video, art, x]
