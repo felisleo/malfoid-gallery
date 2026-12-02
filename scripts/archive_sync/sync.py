@@ -74,6 +74,21 @@ def load(name):
         return json.load(f)
 
 
+COVERED = os.path.join(os.path.dirname(os.path.abspath(__file__)), "covered_by_playlist.json")
+
+
+def covered_keys():
+    """Videos that an index playlist embed already covers, so they are not raised as missing.
+
+    covered_by_playlist.json is a JSON list of video URLs (or keys) that a playlist in the index
+    contains. Keep one URL per video; add to it when a playlist is checked.
+    """
+    if not os.path.exists(COVERED):
+        return set()
+    with open(COVERED, encoding="utf-8") as f:
+        return {key_of(u) or u for u in json.load(f)}
+
+
 def key_of(url):
     """A comparable key for a link: YouTube video id, X status id, or the normalised URL."""
     url = (url or "").strip()
@@ -232,6 +247,44 @@ def main(argv=None):
     lines += ["- %s: %s (%s)" % (w.get("title"), ", ".join(bl), w.get("source")) for w, bl in blocked_rows]
     lines += ["", "## Index links the archive does not have (information only)", ""]
     lines += ["- %s (%s)" % (wid, "greylisted" if grey else "listed") for wid, k, grey in sorted(missing, key=lambda x: str(x[0]))[:300]]
+    # Step 2: English, not mature, not listed, creator not in the index, not blocked, Malfoid in the title.
+    new_creator_rows = []
+    for w in works:
+        if w.get("language") != "English" or w.get("mature"):
+            continue
+        k = key_of(w.get("source"))
+        if k and k in idx:
+            continue
+        if (creators_by_id.get(w.get("creator")) or {}).get("index_ids"):
+            continue
+        if blocked(w.get("creator"), w, creators_by_id):
+            continue
+        if re.search(r"malfoid|malfoy", w.get("title") or "", re.I):
+            new_creator_rows.append(w)
+    by_creator = {}
+    for w in new_creator_rows:
+        by_creator.setdefault(w.get("creator"), []).append(w)
+    ranked = sorted(by_creator.items(), key=lambda kv: -len(kv[1]))
+    nlines = [
+        "# Archive: English, unlisted, creators not yet in the index (%s)" % today,
+        "",
+        "%d works from %d creators. Each creator still needs a decision and a check of its own work and SFW."
+        % (len(new_creator_rows), len(by_creator)),
+        "",
+        "| works | verified works | creator | platform(s) | archive creator id |",
+        "|---|---|---|---|---|",
+    ]
+    for cid, ws in ranked:
+        c = creators_by_id.get(cid) or {}
+        ver = sum(1 for x in ws if x.get("verified"))
+        plats = ", ".join(sorted({x.get("platform") or "" for x in ws}))
+        nlines.append("| %d | %d | %s | %s | %s |" % (len(ws), ver, (c.get("name") or "?").replace("|", "/"), plats, cid))
+    nout = os.path.join(DATA, "archive-new-creators-%s.md" % today)
+    with open(nout + ".tmp", "w", encoding="utf-8") as f:
+        f.write("\n".join(nlines) + "\n")
+    os.replace(nout + ".tmp", nout)
+    print("wrote %s: %d works from %d creators" % (os.path.relpath(nout, ROOT), len(new_creator_rows), len(by_creator)))
+
     # Machine-readable list for apply.py: known-creator candidates on YouTube, one index entry each.
     apply_rows = []
     for w in known_about:
