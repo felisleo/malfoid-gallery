@@ -510,7 +510,7 @@ entries:
     input: "input/2026-11-06-advent-03.yaml"
     image: "images/2026-11-06-advent-03.jpg"
     planned: 2026-12-03
-    posted:
+    posted: {date: 2026-12-03, x: "https://x.com/rhedak1/status/2128258489323798551"}
   - id: "2026-11-06-advent-04"
     title: "Advent day 4: decorating tree"
     created: 2026-11-06
@@ -692,7 +692,7 @@ entries:
     input: "input/2026-12-01-31days-03.yaml"
     image: "images/2026-12-01-31days-03.jpg"
     planned: 2026-12-03
-    posted:
+    posted: {date: 2026-12-03, x: "https://x.com/rhedak1/status/2128317849332842933"}
   - id: "2026-12-01-31days-04"
     title: "Day 4: First snowfall"
     created: 2026-12-01
