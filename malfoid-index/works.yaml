@@ -2123,6 +2123,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=3_rqI-R7BRQ", label: "Malfoid - Hippogriff"}
       - {url: "https://www.youtube.com/watch?v=SpcDfOwscpc", label: "Malfoid - Ronsy"}
       - {url: "https://www.youtube.com/watch?v=cDpENTgNf5w", label: "Malfoid - Pansy's Patronus"}
+      - {url: "https://www.youtube.com/watch?v=Y2fTYAsy_jM", label: "Malfoid - Yule ball"}
     tags: [video, ai-generated, x, youtube]
   - id: "creator-crimsonaigc"
     title: "Crimsonaigc"
@@ -4082,6 +4083,8 @@ works:
       - {url: "https://www.youtube.com/watch?v=V_dPwlub8Q0", label: "Quality control. | Malfoy Won't Be Honest Side Story #malfoy #malfoid"}
       - {url: "https://www.youtube.com/watch?v=RdL8e5FNGHo", label: "\"It was green from where I was standing.\" Malfoy | The Quibbler Extra #malfoy #malfoid"}
       - {url: "https://www.youtube.com/watch?v=TS-XfuEgNHg", label: "\"This tea is a crime.\" Malfoy | The Quibbler Extra #malfoy #malfoid"}
+      - {url: "https://www.youtube.com/watch?v=RaDp7ZHUevo", label: "When Malfoy is a Girl: Snape's Potions Class, Pepperup in 5 Steps (English Dub) | Mind the Step 01"}
+      - {url: "https://www.youtube.com/watch?v=F-VEHyWrLtM", label: "Malfoy Won't Be Honest: The Eagle Owl on Loan (English Dub) | Luna's Creature Files"}
     items:
       - title: "TS Malfoy: neat right to the knot (AI art)"
         url: "https://x.com/zerozakiyamo/status/2125892829444784418"
@@ -4928,6 +4931,7 @@ works:
       - {url: "https://rumble.com/embed/v7gmv82/?pub=13iafn", label: "Draconia Malfoy: Snakes and Lions | Episode 3 | AI Harry Potter Fan Series Teaser Trailer", also: ["ignored: https://www.youtube.com/watch?v=IhHXFxG99rc", "https://malfoid.duckdns.org/video/A-Illusion%20Creative%20%28AIllusionC%29/2026-11-18%20Draconia%20Malfoy%EF%BC%9A%20Snakes%20and%20Lions%20%EF%BD%9C%20Episode%203%20%EF%BD%9C%20AI%20Harry%20Potter%20Fan%20Series%20Teaser%20Trailer.mp4"]}
       - {url: "https://www.youtube.com/watch?v=3c2Kgjdzo-w", label: "Draconia Malfoy: Snakes and Lions | Episode 3 | AI Harry Potter Fan Series"}
       - {url: "https://www.youtube.com/watch?v=JPWgrjgxuXI", label: "Draconia Malfoy: The Journey To Hogwarts | Episode 2 | AI Harry Potter Fan Series"}
+      - {url: "https://www.youtube.com/watch?v=0RLyqSZoVGE", label: "🐍 DRACONIA: Multiversal Takedown | #Episode 1 Trailer 🌌⚡"}
   - id: "creator-ai-clips-uni"
     title: "ai_clips_uni"
     first_name: ""
@@ -5050,6 +5054,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=6Bu36dqtS3s", label: "What If Malfoid dance with Harry that ball night | \"One Last Dance\" Second Half"}
       - {url: "https://www.youtube.com/watch?v=khiOAYOgBZk", label: "What If Malfoid & Harry in GTA 6: Harry Fix Malfoid's Pipework Mission -The Hardest Mission in GTA 6"}
       - {url: "https://www.youtube.com/watch?v=GXgIw7xV_ds", label: "What If Malfoid Danced With Harry That Ball Night? | \"One Last Dance\" Full Version"}
+      - {url: "https://www.youtube.com/watch?v=8-IpF-L1jQc", label: "First Year: He Rejected Her Hand, Then Changed Her Fate | Draconia Malfoid (Full Movie)"}
   - id: "creator-enchanted-what-ifs"
     title: "Enchanted What Ifs"
     first_name: ""
@@ -5189,6 +5194,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=-uI2mxr8GeU", label: "Malfoid Be Like"}
       - {url: "https://www.youtube.com/watch?v=OiyBJxFy7Jw", label: "Malfoid Vs Warner bros"}
       - {url: "https://www.youtube.com/watch?v=yFu5HRYPHpo", label: "Malfoid Says NO to Cookies"}
+      - {url: "https://www.youtube.com/watch?v=3_M-HlW9BU8", label: "Malfoid Communty Right NOW"}
   - id: "creator-gugolfaistudio"
     title: "GugolfAIStudio"
     first_name: ""
@@ -5593,6 +5599,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=XSWsRijhkZM", label: "Draconia Malfoy and Harry - Part 9: \"Who are you, Malfoy\""}
       - {url: "https://www.youtube.com/watch?v=dhr5U1OM1lQ", label: "Draconia Malfoy and Harry Potter Part-07: \"At the World Cup\""}
       - {url: "https://www.youtube.com/watch?v=m3gkRD1qXE4", label: "Draconia Malfoy and Harry - Part 10 : \"Green Streak\""}
+      - {url: "https://www.youtube.com/watch?v=iCEkl1pFvsY", label: "Draconia Malfoy and Harry - Part 11: \"I am Fine, Potter\""}
   - id: "creator-malfoid-series"
     title: "Malfoid"
     first_name: ""
@@ -6617,6 +6624,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=PXN4o2f9bbU", label: "POV: You're the Spoiled Slytherin Princess 👑💚 | Lady Malfoy #Shorts"}
       - {url: "https://www.youtube.com/watch?v=q9dAGV2h-AU", label: "Harry Potter Asks Female Draco Malfoy to Dance 💚⚡ | Hogwarts Romance | EP 1"}
       - {url: "https://www.youtube.com/watch?v=vNvo_r16ubg", label: "Dobby Is Free… and the Malfoys Can't Even Cook 😂🔥 | Harry Potter #Shorts"}
+      - {url: "https://www.youtube.com/watch?v=2Kvr_0AX-jo", label: "Lady Malfoy Meets Harry Potter… and Leaves a Kiss Mark?! 😳💋 | Female Draco Malfoy"}
     tags: [video, archive]
   - id: "creator-ma-ao3reader-z2r"
     title: "AO3 Reader"
@@ -6999,6 +7007,8 @@ works:
       - {url: "https://www.youtube.com/watch?v=cFv-zjOFLfo", label: "PUMPKIN PUMPKIN! 🎃 | Malfoid’s Halloween Song (Fan-Made)"}
       - {url: "https://www.youtube.com/watch?v=Z9s8bWS1e4k", label: "WEDDINGGG!! LUMOS LUMOS Anime Epilogue | ADAYASMR | ANIME REACTION! #lumos #dracoid #malfoid #shorts"}
       - {url: "https://www.youtube.com/watch?v=RxLdFstYkqs", label: "Malfoid FALCON PUNCHES HARRY POTTER! LOL - #lumos #harrypotter #dracomalfoy #shorts"}
+      - {url: "https://www.youtube.com/watch?v=qOq3X_u-F4M", label: "Lumos Lumos Epilogue 3 (ft. I'm Always Watching Over You) | ADAYASMR | ANIME REACTION!"}
+      - {url: "https://www.youtube.com/watch?v=MxFhl3GA2sA", label: "THIS WAS MINDBLOWING!!!! Lumos Lumos \"The Boy Who Stopped Running\" | ADAYASMR | ANIME REACTION!"}
     tags: [video, archive]
   - id: "creator-ma-itscliffhanger"
     title: "Cliffhanger"
@@ -7113,6 +7123,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=CRZSOGbwotE", label: "When Fem Draco Malfoy Has a HUGE Crush on Harry Potter!"}
       - {url: "https://www.youtube.com/watch?v=pghiMjQtLZU", label: "When Malfoy Accidentally Drops Potter's Name..."}
       - {url: "https://www.youtube.com/watch?v=PL-Da21Po5g", label: "Malfoid Tried Cooking Lunch For Harry..."}
+      - {url: "https://www.youtube.com/watch?v=Dg9aLBAglg0", label: "Someone Left a Secret Doll for Harry Potter!"}
     tags: [video, archive]
   - id: "creator-ma-cybrnut42"
     title: "Cybrnut"
@@ -8458,6 +8469,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=A4iPppjgZ8s", label: "What if Draco Malfoy was born a girl... and YOU picked the ending?"}
       - {url: "https://www.youtube.com/watch?v=HKMn08w9t5U", label: "What if Lucius Malfoy raised Harry Potter... and YOU picked the ending?"}
       - {url: "https://www.youtube.com/watch?v=vDN-9bGaKOY", label: "What if Draco Malfoy was born a girl... and YOU picked the ending? | Chapter 3 FINAL"}
+      - {url: "https://www.youtube.com/watch?v=Owoo6wWvolM", label: "Draco’s Twin Sister Joins Hogwarts... What Happens Next?"}
     tags: [video, archive]
   - id: "creator-ma-theannoyingbutterfly552"
     title: "The annoying Butterfly"
@@ -36483,6 +36495,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=GDjw_vHMfRM", label: "Draconia Malfoid | He Left A White Feather On Her Pillow | Love Story"}
       - {url: "https://www.youtube.com/watch?v=C2i9wetKpMc", label: "Draconia Malfoid | He Taught Her To Fly — On A Broom She Feared | Love Story"}
       - {url: "https://www.youtube.com/watch?v=bJOiQDi29IA", label: "Draconia Malfoid | The Dream She Had Every Night — And He Was In It | Love Story"}
+      - {url: "https://www.youtube.com/watch?v=DhAGVV77StY", label: "Draconia Malfoid | The Music Box That Played Only For Her Enemy |  Love Story"}
     tags: [video, youtube, ai, animation]
   - id: "creator-samerikimani"
     title: "sameri kimani"
@@ -36837,6 +36850,9 @@ works:
       - {url: "https://www.youtube.com/watch?v=7Lc4dlzloEI", label: "He Wasn't Praising the Spell | The Villainess Malfoy Ch. 36 | Malfoid Audiobook/Visual Novel"}
       - {url: "https://www.youtube.com/watch?v=2bJxJohTmgA", label: "Malfoy Makes Harry Earn It | The Villainess Malfoy Ch. 39 | Malfoid Audiobook/Visual Novel"}
       - {url: "https://www.youtube.com/watch?v=n3hX_8oroXQ", label: "She Hates Dogs. Allegedly. | The Villainess Malfoy Ch. 10 | Malfoid Audiobook/Visual Novel"}
+      - {url: "https://www.youtube.com/watch?v=X-7bktXVjA0", label: "Harry Stands Trial at the Ministry | The Villainess Malfoy Ch. 55 | Malfoid Audiobook/Visual Novel"}
+      - {url: "https://www.youtube.com/watch?v=dCoAi-4CpcE", label: "How Far Would a Malfoy Go to Stop the Dark Lord? | The Villainess Malfoy VOL3. Ch39 - Ch53"}
+      - {url: "https://www.youtube.com/watch?v=P4G2tDy0ii0", label: "The Dark Lord Summons Malfoy | The Villainess Malfoy Ch. 54 | Malfoid Audiobook/Visual Novel"}
     tags: [video, youtube, audiobook, visual-novel]
   - id: "creator-asithlawd"
     title: "A SITH LAWD?"
@@ -37127,6 +37143,7 @@ works:
     summary: "Malfoid AI short on YouTube by Apoteker Anita."
     videos:
       - {url: "https://www.youtube.com/watch?v=t1pwOGSgObs", label: "They Met Again at Platform 9¾ … Neither Said a Word - Draconia Malfoid and Her backstreet boyfriend."}
+      - {url: "https://www.youtube.com/watch?v=kOr_PPHaC4U", label: "Ep. 4 - Miss Malfoy, Hagrid, and mr. Potter - Draconia Malfoid & the secret boyfriend, Harry Potter"}
     tags: [video, youtube, ai]
   - id: "creator-the-ai-gen-lab"
     title: "The AI Gen Lab"
@@ -37207,6 +37224,9 @@ works:
       - {url: "https://www.youtube.com/shorts/J8DqfToouq4", label: "Pt 1. Love Across Time (feat. Draconia) | Malfoy x Potter | #draconiamalfoy #civilization"}
       - {url: "https://www.youtube.com/shorts/GGZCT12vB-g", label: "Draconia Malfoy x Potter | A Walk to Remember | #bach"}
       - {url: "https://www.youtube.com/shorts/6i_Qc0vbL4I", label: "Draconia Malfoy x Potter | Have Yourself a Merry Little Christmas | Vertical | #draconiamalfoy"}
+      - {url: "https://www.youtube.com/watch?v=9CXzC75JneU", label: "I Dream of Lia (Official Music Video) | Dracalia 'Lia' Malfoy series | #romantic #malfoid"}
+      - {url: "https://www.youtube.com/watch?v=4rf1ElgPw1M", label: "Pt. 11.5 | A Call with Father (feat. Draconia & Harry) | Dracalia Malfoy series | #malfoid #paris"}
+      - {url: "https://www.youtube.com/watch?v=DVp58ZO9ckw", label: "BLOOPERS for A Walk in Paris and Pt. 11.5 | Dracalia Malfoy series | #malfoid #bloopers #funny"}
     tags: [video, youtube]
   - id: "creator-antilitist"
     title: "Antilitist"

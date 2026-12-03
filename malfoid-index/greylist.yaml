@@ -577,6 +577,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/Ashuplicity/"]
     added: 2026-11-20
     summary: "Malfoid videos by Ashuplicity, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=S95x5aF4KMc", label: "Hermione and Malfoy Girl are Forced to Work Together!"}
     tags: [video, archive]
   # unclear (text)
   - id: "creator-ma-astronaut-designs"
@@ -2432,6 +2434,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/Lechuza%20Equivocada/"]
     added: 2026-11-20
     summary: "Malfoid videos by Lechuza Equivocada, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=YzOIEfISThU", label: "What if Harry Potter had been richer than the Malfoys?"}
     tags: [video, archive]
   # other (text)
   - id: "creator-ma-leochou"
@@ -3301,6 +3305,12 @@ works:
     also: ["https://malfoid.duckdns.org/video/Nova%20AI%20Storyverse/"]
     added: 2026-11-20
     summary: "Malfoid videos by Nova AI Storyverse, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=T4BXvR1PD-0", label: "Music Video | Draconia Malfoy x Harry Potter POV"}
+      - {url: "https://www.youtube.com/watch?v=3zSik3UMRxw", label: "Ms. Malfoy and Mr.Potter | What they are doing 😍"}
+      - {url: "https://www.youtube.com/watch?v=SKfwmkwyt3g", label: "Other Ending of Harry Potter and Draconia Malfoy"}
+      - {url: "https://www.youtube.com/watch?v=PV5xqieSucY", label: "What if Harry & Draco fell in love? #harrypotter #draconia"}
+      - {url: "https://www.youtube.com/watch?v=wfmvoZE1ATc", label: "Draconia Malfoy — I’ll Always Protect You, Potter | Harry x Draconia"}
     tags: [video, archive]
   # unclear (text)
   - id: "creator-ma-noxcomic01"
@@ -4195,6 +4205,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/Skyron%20(Skyr0n)/"]
     added: 2026-11-20
     summary: "Malfoid videos by Skyron_AI, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=TjUWndyj6K8", label: "Malfoid and the Deathly Hallows — The Graveyard"}
     tags: [video, archive]
   # unclear (text)
   - id: "creator-ma-smartalexau"
@@ -4416,6 +4428,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/System32%20(System-ly6de)/"]
     added: 2026-11-20
     summary: "Malfoid videos by System32, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=1UPUPPDWZ6Q", label: "Malfoid AU Part 3 - Epilogue Episode 2"}
     tags: [video, archive]
   # other (text)
   - id: "creator-ma-technokratia551"
@@ -4537,6 +4551,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/The%20Malfoid%20Room/"]
     added: 2026-11-20
     summary: "Malfoid videos by The Malfoid Room, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=i_ijk5J6jgE", label: "LOFI STUDY 🕯️ Quiet Desk Study with Malfoid - 《Music Video》"}
     tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-brandoma1k"
@@ -5143,6 +5159,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/Yumi%20Sakigami/"]
     added: 2026-11-20
     summary: "Malfoid videos by Yumi Sakigami, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=GnYOGJmHLZ4", label: "Malfoid Won't Admit It Opening - Duet Duel"}
     tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-zchannel-tv"
@@ -5176,6 +5194,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/ZODIACELLEZ/"]
     added: 2026-11-20
     summary: "Malfoid videos by ZODIACELLEZ, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=Bz5jG1JmQII", label: "Draconia Malfoid : The Werewolf's Curse（The Girl Who Lived ）（Episode 2）"}
     tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-zel2027"
@@ -5231,6 +5251,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/ZeusAIstudio%20(0x_Zeus0)/"]
     added: 2026-11-20
     summary: "Malfoid videos by ZeusAIstudio, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=vHZWwJ_IFgs", label: "Draconia Malfoid: Arcana Tale💚 | Ep 4 \"The Bridge Between\" | AI Anime"}
     tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-zizzi019"
@@ -5330,6 +5352,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/anime%20studio/", "https://malfoid.duckdns.org/video/anime%20studio%20(acsanimestudio)/"]
     added: 2026-11-20
     summary: "Malfoid videos by anime studio, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=6Gdsg4Aoayg", label: "Malfoid & Harry ❤️ I WON’T GIVE UP ON YOU"}
     tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-animestudio0188"
@@ -5860,6 +5884,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/meimayzz_%20(meimayzz)/"]
     added: 2026-11-20
     summary: "Malfoid videos by meimayzz_, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=tTvHOW1pY7A", label: "Miss Malfoid's cat ears pop out every time she's flustered… so Potter kept FLUSTERING her 😼💚"}
     tags: [video, archive]
   # unknown (no sample)
   # unknown (no sample)
