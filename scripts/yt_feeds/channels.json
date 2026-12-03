@@ -2,9 +2,19 @@
   "_note": "YouTube channels linked from malfoid-index/works.yaml. Rebuilt by build_channels.py.",
   "channels": [
     {
+      "handle": "channel/UCaVxcwbZrRc7Px3LUmXiQfg",
+      "channel_id": "UCaVxcwbZrRc7Px3LUmXiQfg",
+      "name": "123Ravenq"
+    },
+    {
       "handle": "@2SIDECINE",
       "channel_id": "UCwa4-CiGkEzxfHDniP-EALQ",
       "name": "2면극장"
+    },
+    {
+      "handle": "channel/UC4xxP6ie8bAZ4-QH4Z8EaZA",
+      "channel_id": "UC4xxP6ie8bAZ4-QH4Z8EaZA",
+      "name": "3 Gen King"
     },
     {
       "handle": "@616Studioph",
@@ -15,6 +25,16 @@
       "handle": "@A-IllusionCreative",
       "channel_id": "UCOPi5u9qwr--1ORKgmGkJFg",
       "name": "A-Illusion Creative"
+    },
+    {
+      "handle": "channel/UCaXrAfH9il4BTiwr7wxooMA",
+      "channel_id": "UCaXrAfH9il4BTiwr7wxooMA",
+      "name": "Abakam Music 🎶"
+    },
+    {
+      "handle": "channel/UCBxMLYWnCy_gz_4U-1v9VRQ",
+      "channel_id": "UCBxMLYWnCy_gz_4U-1v9VRQ",
+      "name": "Absolute Cinema"
     },
     {
       "handle": "@Aerylla_VA",
@@ -57,6 +77,11 @@
       "name": "AICutieverse"
     },
     {
+      "handle": "channel/UCa-J8epnYxWwpQQK3lSYtAA",
+      "channel_id": "UCa-J8epnYxWwpQQK3lSYtAA",
+      "name": "Aiden Guo"
+    },
+    {
       "handle": "@AiriViridis",
       "channel_id": "UC3AYtmMNdJczCvQNoPy-gjw",
       "name": "Airi Viridis Ch. 【V-Dere】"
@@ -67,14 +92,34 @@
       "name": "Aisuru"
     },
     {
+      "handle": "channel/UCENgm_VduV3UxaSfSEGtGgQ",
+      "channel_id": "UCENgm_VduV3UxaSfSEGtGgQ",
+      "name": "Aiyun"
+    },
+    {
+      "handle": "channel/UCPf5Ovlj7e7i3w-V3QIKrAw",
+      "channel_id": "UCPf5Ovlj7e7i3w-V3QIKrAw",
+      "name": "Aldendra"
+    },
+    {
+      "handle": "channel/UCJlc1R4yEYD8iZNolUriVHg",
+      "channel_id": "UCJlc1R4yEYD8iZNolUriVHg",
+      "name": "Alix Mornay - Every Story Leaves an Echo"
+    },
+    {
+      "handle": "channel/UCcZhZmzW_HVguz_ut0oyYKg",
+      "channel_id": "UCcZhZmzW_HVguz_ut0oyYKg",
+      "name": "Aluka"
+    },
+    {
       "handle": "@AlxAIProductions",
       "channel_id": "UCoWlLBDa0_x7qlJ4ehGf1Hw",
       "name": "ALX AI Productions"
     },
     {
-      "handle": "@Amalgamyte",
-      "channel_id": "UCDTo1mE3Ut29PW3HOg3FmTQ",
-      "name": "Amalgamyte"
+      "handle": "channel/UCMahUmFNJrqwj1cnOz6riFw",
+      "channel_id": "UCMahUmFNJrqwj1cnOz6riFw",
+      "name": "Americanime"
     },
     {
       "handle": "@anivioletflame",
@@ -82,9 +127,24 @@
       "name": "Ani, Empire"
     },
     {
+      "handle": "channel/UCsLtmYd9UOUQ9oDS7FR-5Dw",
+      "channel_id": "UCsLtmYd9UOUQ9oDS7FR-5Dw",
+      "name": "anifi"
+    },
+    {
       "handle": "@anigirl.archive",
       "channel_id": "UCCuChq0mU8t-Yq3K88671QQ",
       "name": "Anigirls Archive"
+    },
+    {
+      "handle": "channel/UChlKnJ__UVIj_nr5t3vyewQ",
+      "channel_id": "UChlKnJ__UVIj_nr5t3vyewQ",
+      "name": "Anime Collide"
+    },
+    {
+      "handle": "channel/UC5b4dGefRxickmkopATQF2g",
+      "channel_id": "UC5b4dGefRxickmkopATQF2g",
+      "name": "AnimeRegion"
     },
     {
       "handle": "@Animyte",
@@ -107,9 +167,29 @@
       "name": "Apoteker Anita"
     },
     {
+      "handle": "channel/UCxWyu9TNnIiDMfx86i1CUsQ",
+      "channel_id": "UCxWyu9TNnIiDMfx86i1CUsQ",
+      "name": "ArcaneDTZ"
+    },
+    {
+      "handle": "channel/UCSudk-hFy7pKFbucyrgF-SQ",
+      "channel_id": "UCSudk-hFy7pKFbucyrgF-SQ",
+      "name": "Arnev"
+    },
+    {
+      "handle": "channel/UCSpPepSFFMWNu4sP6eIDKTg",
+      "channel_id": "UCSpPepSFFMWNu4sP6eIDKTg",
+      "name": "Arquivos do Distrito 12"
+    },
+    {
       "handle": "@AtraidezDataCentre",
       "channel_id": "UC6cJ1NQ_CiLBNGtqdTL3ddA",
       "name": "Atraidez Data Center"
+    },
+    {
+      "handle": "channel/UC-tulIZ7SgBb5pMiNX6xStw",
+      "channel_id": "UC-tulIZ7SgBb5pMiNX6xStw",
+      "name": "Audio Chef"
     },
     {
       "handle": "@AUDIOBOOK-Y6",
@@ -127,6 +207,26 @@
       "name": "Badassskeleton"
     },
     {
+      "handle": "channel/UCDp2vzgBXj1uPn0DWfDKVBA",
+      "channel_id": "UCDp2vzgBXj1uPn0DWfDKVBA",
+      "name": "Banana-Man"
+    },
+    {
+      "handle": "channel/UCT-3S-iZdSZZMD-tH2hYxEA",
+      "channel_id": "UCT-3S-iZdSZZMD-tH2hYxEA",
+      "name": "Based Camp Music"
+    },
+    {
+      "handle": "channel/UChEPsaS7dyUI6c0Hy_UcPVA",
+      "channel_id": "UChEPsaS7dyUI6c0Hy_UcPVA",
+      "name": "Batoodlin"
+    },
+    {
+      "handle": "channel/UC5LWZtxmjiWiUd4x2ttYOMw",
+      "channel_id": "UC5LWZtxmjiWiUd4x2ttYOMw",
+      "name": "BayMax (●—●)"
+    },
+    {
       "handle": "@BeauSinger",
       "channel_id": "UCxEYaPX_rv7N6MzFcBs50Cw",
       "name": "Beau Singer (Beau Singer Artist)"
@@ -135,6 +235,11 @@
       "handle": "@BeauVT",
       "channel_id": "UCHMDL5eodkwpVmjJZ89QeWw",
       "name": "BeauVT"
+    },
+    {
+      "handle": "@belcourtsisters",
+      "channel_id": "UCRdW56fT-Bgfc9y_B93KRrQ",
+      "name": "Belcourt Sisters"
     },
     {
       "handle": "@Bennertainment",
@@ -157,9 +262,19 @@
       "name": "Blackrecap"
     },
     {
+      "handle": "channel/UC8WgRZ3ZRVbNvGGsSttQIFw",
+      "channel_id": "UC8WgRZ3ZRVbNvGGsSttQIFw",
+      "name": "Bleh_Anime"
+    },
+    {
       "handle": "@Bloody_nime",
       "channel_id": "UCcxqEv-hFqpDcqsKWreTzkg",
       "name": "Bloody_nime"
+    },
+    {
+      "handle": "channel/UCiBf2tBwJANkQ0JGYyM_2PQ",
+      "channel_id": "UCiBf2tBwJANkQ0JGYyM_2PQ",
+      "name": "BonDis"
     },
     {
       "handle": "@BraindropCentral",
@@ -177,9 +292,14 @@
       "name": "Brooklyn | Draconia Fanmade POVs"
     },
     {
-      "handle": "@BryonyClaire",
-      "channel_id": "UCUA99fY1YylIrjeL9IH9SaA",
-      "name": "Bryony Claire"
+      "handle": "channel/UCaBgjewoZ02q5fdMSYA2icQ",
+      "channel_id": "UCaBgjewoZ02q5fdMSYA2icQ",
+      "name": "Buni Media Hub"
+    },
+    {
+      "handle": "channel/UCfJnNWckFILdiEnbwdvQ32w",
+      "channel_id": "UCfJnNWckFILdiEnbwdvQ32w",
+      "name": "BZFreedom"
     },
     {
       "handle": "@CaeloDubs",
@@ -197,6 +317,16 @@
       "name": "Café Belles Chansons"
     },
     {
+      "handle": "channel/UCbXYepqYN6S_rZgmLZL5FYQ",
+      "channel_id": "UCbXYepqYN6S_rZgmLZL5FYQ",
+      "name": "Canon Rerun"
+    },
+    {
+      "handle": "channel/UCOenyz935HwvB_Kolt_g-yg",
+      "channel_id": "UCOenyz935HwvB_Kolt_g-yg",
+      "name": "Capinovva "
+    },
+    {
       "handle": "@Cardiem89",
       "channel_id": "UCoktmkN88jNO9mMEgNRdP5Q",
       "name": "CaRpEdIeM"
@@ -212,24 +342,29 @@
       "name": "CatG5835"
     },
     {
-      "handle": "@cganimefan1267",
-      "channel_id": "UCvJ-3Ppfur1eEvW3f5xPYRA",
-      "name": "CG Anime Fan"
+      "handle": "channel/UCiqM-7Fu4C-V2Bb2ikY6_eg",
+      "channel_id": "UCiqM-7Fu4C-V2Bb2ikY6_eg",
+      "name": "Centravio Studios"
     },
     {
-      "handle": "@ch4ichan",
-      "channel_id": "UCm1I6tuL4WKo2is7ExzYCDg",
-      "name": "CH4I Ch."
+      "handle": "channel/UC4SM5lIM2Da2FHFa3jfuybw",
+      "channel_id": "UC4SM5lIM2Da2FHFa3jfuybw",
+      "name": "Chaosmaster Hawk"
     },
     {
-      "handle": "@ChibiReviews",
-      "channel_id": "UCfGmaA-nXPryTfimsnkLieQ",
-      "name": "Chibi Reviews"
+      "handle": "channel/UCe7Jr9EX6l3JseJFoysMQyA",
+      "channel_id": "UCe7Jr9EX6l3JseJFoysMQyA",
+      "name": "charlsebob"
     },
     {
       "handle": "@Chrono_Crusader_Stream",
       "channel_id": "UCdfnQalsagV3hlBym_aiWrw",
       "name": "ChronoCrusader"
+    },
+    {
+      "handle": "channel/UCIubsncb0WmCYuKvW5KBqvA",
+      "channel_id": "UCIubsncb0WmCYuKvW5KBqvA",
+      "name": "cinematic "
     },
     {
       "handle": "@ItsCliffhanger",
@@ -252,9 +387,29 @@
       "name": "Comics in Motion"
     },
     {
+      "handle": "channel/UCYPa_gFdxNgQaEfqTxDNVqw",
+      "channel_id": "UCYPa_gFdxNgQaEfqTxDNVqw",
+      "name": "CommissarSteel"
+    },
+    {
+      "handle": "channel/UCBIpORO4p_Ez0KrnhToEhFw",
+      "channel_id": "UCBIpORO4p_Ez0KrnhToEhFw",
+      "name": "Content Hedgehog"
+    },
+    {
+      "handle": "channel/UCD2n4r19UcplkuagAKLU-YQ",
+      "channel_id": "UCD2n4r19UcplkuagAKLU-YQ",
+      "name": "CozyMollis"
+    },
+    {
       "handle": "@Crimsonaigc",
       "channel_id": "UCT3C70fmOJiXa0AdsbRbLog",
       "name": "Crimsonaigc"
+    },
+    {
+      "handle": "channel/UCgjamtMoukTgfBL4u5Bo3pQ",
+      "channel_id": "UCgjamtMoukTgfBL4u5Bo3pQ",
+      "name": "Cyber Minstrel"
     },
     {
       "handle": "@Cybrnut42",
@@ -262,9 +417,19 @@
       "name": "Cybrnut"
     },
     {
+      "handle": "channel/UCy95L8qm_5AEw3xtzX_NslQ",
+      "channel_id": "UCy95L8qm_5AEw3xtzX_NslQ",
+      "name": "Dadchip"
+    },
+    {
       "handle": "@Dakani_amv",
       "channel_id": "UCVA4QjMof6hU6U59bTiXfNg",
       "name": "Dakani"
+    },
+    {
+      "handle": "channel/UCmxDY9ZDzOGVF2T8dxcFUpA",
+      "channel_id": "UCmxDY9ZDzOGVF2T8dxcFUpA",
+      "name": "Dancing Malfoid"
     },
     {
       "handle": "@dangleyfilms5958",
@@ -287,14 +452,29 @@
       "name": "DeerDoze"
     },
     {
-      "handle": "@The_DA",
-      "channel_id": "UCuyl6SPNjDprPZiAsz1k34w",
-      "name": "Derek Anderson - The D.A."
+      "handle": "channel/UCoTC82BOtrJF8kOA_2tjJdQ",
+      "channel_id": "UCoTC82BOtrJF8kOA_2tjJdQ",
+      "name": "DepthswalkerAI-vids"
+    },
+    {
+      "handle": "channel/UCnAeBx0K89VDD8-CzL8Ysxw",
+      "channel_id": "UCnAeBx0K89VDD8-CzL8Ysxw",
+      "name": "DezguisedVA"
     },
     {
       "handle": "@DivaNyya",
       "channel_id": "UCDzUs3yGjMqk-H0a8c8PliA",
       "name": "Diva Nyaa"
+    },
+    {
+      "handle": "channel/UCSIKFTtXDSuW2ON22Ftd5Yw",
+      "channel_id": "UCSIKFTtXDSuW2ON22Ftd5Yw",
+      "name": "DJ AIBot"
+    },
+    {
+      "handle": "channel/UCi1-XFHtg6TeM0hzVXhUeEg",
+      "channel_id": "UCi1-XFHtg6TeM0hzVXhUeEg",
+      "name": "DM Lover"
     },
     {
       "handle": "@Doggord",
@@ -310,6 +490,11 @@
       "handle": "@Draconia_Malfoy1",
       "channel_id": "UCUum0BdX8UaEVbb8iP6Yd5w",
       "name": "Draconia"
+    },
+    {
+      "handle": "channel/UCVGFzepyNOVruCcH0qSn8Tg",
+      "channel_id": "UCVGFzepyNOVruCcH0qSn8Tg",
+      "name": "Draconia Diaries"
     },
     {
       "handle": "@DraconiaMalfoid",
@@ -332,6 +517,21 @@
       "name": "Draconia Malfoy"
     },
     {
+      "handle": "@draconiapool",
+      "channel_id": "UCoLjpadTKEdPVYXvXpGAmQQ",
+      "name": "Draconiapool"
+    },
+    {
+      "handle": "channel/UCBAFzoQMR91Ww0mEy6B9rBw",
+      "channel_id": "UCBAFzoQMR91Ww0mEy6B9rBw",
+      "name": "Drunk Metal Factory"
+    },
+    {
+      "handle": "channel/UClpMs8fR4KDQN5ydjPaPvyQ",
+      "channel_id": "UClpMs8fR4KDQN5ydjPaPvyQ",
+      "name": "E-Va"
+    },
+    {
       "handle": "@EarnestTalksEverything",
       "channel_id": "UCfStrPuK8luvrvQv3XlQ4Nw",
       "name": "Earnest Talks"
@@ -347,9 +547,19 @@
       "name": "Elsewhere Club"
     },
     {
+      "handle": "channel/UC_JGxEg5x0qsymSHu7o-DDA",
+      "channel_id": "UC_JGxEg5x0qsymSHu7o-DDA",
+      "name": "ELTUN"
+    },
+    {
       "handle": "@emmastudio99",
       "channel_id": "UCPXcc8uBr5w0bW1vBkXJmrg",
       "name": "emma_studio99"
+    },
+    {
+      "handle": "channel/UCQmr13P3V7nhV8f59cmHPlA",
+      "channel_id": "UCQmr13P3V7nhV8f59cmHPlA",
+      "name": "Empty Crown for Crows"
     },
     {
       "handle": "@EnchantedWhatIfs",
@@ -362,6 +572,41 @@
       "name": "EntertainComics"
     },
     {
+      "handle": "channel/UC9DVu00KW2oCidUh555Sr6Q",
+      "channel_id": "UC9DVu00KW2oCidUh555Sr6Q",
+      "name": "Epochalypse1978II"
+    },
+    {
+      "handle": "channel/UCuN0g_eLz_w34WMBpeFXPNg",
+      "channel_id": "UCuN0g_eLz_w34WMBpeFXPNg",
+      "name": "Eunoe Atoms"
+    },
+    {
+      "handle": "channel/UCivK8G4v_73O9hW6yFawJxQ",
+      "channel_id": "UCivK8G4v_73O9hW6yFawJxQ",
+      "name": "EV4NSY"
+    },
+    {
+      "handle": "channel/UCDL2U42-gAD2FLEV5PoC9Pg",
+      "channel_id": "UCDL2U42-gAD2FLEV5PoC9Pg",
+      "name": "Evermoure"
+    },
+    {
+      "handle": "channel/UC8tzuwCfr-oXjUZji4dfKmA",
+      "channel_id": "UC8tzuwCfr-oXjUZji4dfKmA",
+      "name": "exe line"
+    },
+    {
+      "handle": "@Ezra-Dubs",
+      "channel_id": "UCaSI8IL6Wx7kUTYDz5PQgkw",
+      "name": "EzraDubs"
+    },
+    {
+      "handle": "channel/UCuh9PF9NthMon7nxtLIweGg",
+      "channel_id": "UCuh9PF9NthMon7nxtLIweGg",
+      "name": "F Note"
+    },
+    {
       "handle": "@FanficAudiobook2.0",
       "channel_id": "UCpHSagNwhvAeCWTJHRfOuDA",
       "name": "Fanfic Audiobook"
@@ -370,6 +615,21 @@
       "handle": "@Fantasoner",
       "channel_id": "UCW5E41hoHySJfijC6dkfhGg",
       "name": "Fantasoner"
+    },
+    {
+      "handle": "channel/UC48hIIGlyIcayymZh9KETuQ",
+      "channel_id": "UC48hIIGlyIcayymZh9KETuQ",
+      "name": "feel my soul ^-^"
+    },
+    {
+      "handle": "channel/UCNY6wgQxC59Kcr-MxcL5H4w",
+      "channel_id": "UCNY6wgQxC59Kcr-MxcL5H4w",
+      "name": "FenixZI"
+    },
+    {
+      "handle": "channel/UCon8VT_mQ4UFlbZQCLJ3GhA",
+      "channel_id": "UCon8VT_mQ4UFlbZQCLJ3GhA",
+      "name": "fhunn"
     },
     {
       "handle": "@fiction8619",
@@ -392,14 +652,14 @@
       "name": "Foyege"
     },
     {
+      "handle": "channel/UCoUgo-Hxgq_PcHAhzR1LFOQ",
+      "channel_id": "UCoUgo-Hxgq_PcHAhzR1LFOQ",
+      "name": "Fuse Boxx"
+    },
+    {
       "handle": "@FuwaStudio_Music",
       "channel_id": "UCdmSkEA5Fxdbe-2pEZVGFgw",
       "name": "FuwaMusic"
-    },
-    {
-      "handle": "@gachaweaver",
-      "channel_id": "UCoiEqqLEl-uHZm4C4YHgk7A",
-      "name": "GACHA WEAVER "
     },
     {
       "handle": "@galakushi",
@@ -422,6 +682,16 @@
       "name": "gugolfaistudio"
     },
     {
+      "handle": "channel/UCUPpw-69SGb24_nOY_RS6jg",
+      "channel_id": "UCUPpw-69SGb24_nOY_RS6jg",
+      "name": "Hagrid Potter"
+    },
+    {
+      "handle": "channel/UCol17dx2-g_EgqMpnlx7Bww",
+      "channel_id": "UCol17dx2-g_EgqMpnlx7Bww",
+      "name": "halcyon Ch. ハルシオン"
+    },
+    {
       "handle": "@halcyonaiq",
       "channel_id": "UCpbhz9eDPe1L1oEQxbXZyQw",
       "name": "Halcyon Tide"
@@ -430,6 +700,11 @@
       "handle": "@Happa77716",
       "channel_id": "UC2iDufOxE7dGV91ZtqpGIWA",
       "name": "Happa"
+    },
+    {
+      "handle": "channel/UCywcR__aC04qBgrFPknt1ow",
+      "channel_id": "UCywcR__aC04qBgrFPknt1ow",
+      "name": "Harry J Potter"
     },
     {
       "handle": "@HPAcademy1",
@@ -452,14 +727,34 @@
       "name": "HDM5121"
     },
     {
+      "handle": "channel/UCdvnFue774Vi3e_MAa3_l_A",
+      "channel_id": "UCdvnFue774Vi3e_MAa3_l_A",
+      "name": "Hetani The Succubus"
+    },
+    {
+      "handle": "channel/UCCjAwXJCPkTrW57p9eujoeQ",
+      "channel_id": "UCCjAwXJCPkTrW57p9eujoeQ",
+      "name": "Hidromoss"
+    },
+    {
       "handle": "@HighStakeStory",
       "channel_id": "UCoA5qxyvVj1w0dZU0xBOdmw",
       "name": "HighStakeStory"
     },
     {
+      "handle": "channel/UC5H-oLd6EW61mNughOjArxg",
+      "channel_id": "UC5H-oLd6EW61mNughOjArxg",
+      "name": "Himura509AI"
+    },
+    {
       "handle": "@HIROSE-CVs",
       "channel_id": "UCETDgJIW6P0h4PaG0cHTenQ",
       "name": "HIROSE Studio"
+    },
+    {
+      "handle": "channel/UCpV8LWZY6F-_1k4aBVVoRbg",
+      "channel_id": "UCpV8LWZY6F-_1k4aBVVoRbg",
+      "name": "hobby wolf"
     },
     {
       "handle": "@hogwashexpress",
@@ -477,9 +772,39 @@
       "name": "Hufflepuffiln"
     },
     {
+      "handle": "channel/UCF0ElzqYGZ4x-R2QLxqSEog",
+      "channel_id": "UCF0ElzqYGZ4x-R2QLxqSEog",
+      "name": "Hyper Morph"
+    },
+    {
       "handle": "@IceNoir47",
       "channel_id": "UC5NmYhBqtR7e9Dlf2y5b5ew",
       "name": "IceNoir"
+    },
+    {
+      "handle": "channel/UCG1p8do98TbE9HJ4i5lhdFg",
+      "channel_id": "UCG1p8do98TbE9HJ4i5lhdFg",
+      "name": "Ideas into Output"
+    },
+    {
+      "handle": "channel/UCNpmcVN5-jheZ5-78_VBJCQ",
+      "channel_id": "UCNpmcVN5-jheZ5-78_VBJCQ",
+      "name": "ifeigen"
+    },
+    {
+      "handle": "channel/UCTjXM4eb8D_Pwgq4OOHBDUw",
+      "channel_id": "UCTjXM4eb8D_Pwgq4OOHBDUw",
+      "name": "Imperator Drakonov"
+    },
+    {
+      "handle": "channel/UC-17TJoPenV49-6pTFFrtdQ",
+      "channel_id": "UC-17TJoPenV49-6pTFFrtdQ",
+      "name": "Indestubile Records"
+    },
+    {
+      "handle": "channel/UC-p-WT6f0qcZzeoh_CFa5YQ",
+      "channel_id": "UC-p-WT6f0qcZzeoh_CFa5YQ",
+      "name": "Infinity Virus"
     },
     {
       "handle": "@inkiness-q7o",
@@ -490,11 +815,6 @@
       "handle": "@inspo_live",
       "channel_id": "UCRZ7ycerRf7hhka-veUOu_w",
       "name": "Inspo"
-    },
-    {
-      "handle": "@Invicta_Vtube",
-      "channel_id": "UCauQeJFW05Q30p3JuFSx_Ng",
-      "name": "Invicta Dominus"
     },
     {
       "handle": "@irfan999shaikh",
@@ -512,9 +832,39 @@
       "name": "J.A. Vázquez"
     },
     {
+      "handle": "channel/UCX7W3lDM8uJiplzTc4gbEQQ",
+      "channel_id": "UCX7W3lDM8uJiplzTc4gbEQQ",
+      "name": "JagTheHero"
+    },
+    {
+      "handle": "channel/UCIbOym9Ikv9qpXjiF3P5Vcg",
+      "channel_id": "UCIbOym9Ikv9qpXjiF3P5Vcg",
+      "name": "Jaich"
+    },
+    {
+      "handle": "channel/UCVCDcKhjKUiRAYvhpILHvZw",
+      "channel_id": "UCVCDcKhjKUiRAYvhpILHvZw",
+      "name": "Jarvisroni"
+    },
+    {
       "handle": "@JeRDLe-the-TuRTLe",
       "channel_id": "UCXOt9UaM6COWguTGT24VOSg",
       "name": "JeRDLe"
+    },
+    {
+      "handle": "channel/UCC4Rw79zBtjA_guBX7DKS7A",
+      "channel_id": "UCC4Rw79zBtjA_guBX7DKS7A",
+      "name": "JibrilAMVS"
+    },
+    {
+      "handle": "channel/UCZJQQmcyWgv5VibB2by9EMg",
+      "channel_id": "UCZJQQmcyWgv5VibB2by9EMg",
+      "name": "JJH_98"
+    },
+    {
+      "handle": "channel/UCkOAlfZyqy4-n8vB2syWk2g",
+      "channel_id": "UCkOAlfZyqy4-n8vB2syWk2g",
+      "name": "Josh Snider"
     },
     {
       "handle": "@juntahmolokai",
@@ -522,9 +872,19 @@
       "name": "Juntah Molokai"
     },
     {
+      "handle": "channel/UCCWi2hVlxOBBJx823emuB2g",
+      "channel_id": "UCCWi2hVlxOBBJx823emuB2g",
+      "name": "Kaltosa"
+    },
+    {
       "handle": "@zerozakiyamo",
       "channel_id": "UCtU6ZbG5lTiAuI5Wg_BLXNA",
       "name": "Karma Moe | 自業自萌"
+    },
+    {
+      "handle": "channel/UCZnp78eVJD6h99x_uVrWpbw",
+      "channel_id": "UCZnp78eVJD6h99x_uVrWpbw",
+      "name": "Katara Kamen – Anime Music Videos"
     },
     {
       "handle": "@keepdoingthebit",
@@ -537,6 +897,11 @@
       "name": "Ketlyn Blake"
     },
     {
+      "handle": "channel/UC5X7VbLI5cSOX1-VNfmKUqg",
+      "channel_id": "UC5X7VbLI5cSOX1-VNfmKUqg",
+      "name": "Kirika"
+    },
+    {
       "handle": "@kkuljaem_lab",
       "channel_id": "UCwsg5MqgpPVXjR2Di-Ko_zA",
       "name": "Kkuljaem Lab"
@@ -547,9 +912,19 @@
       "name": "KL Creative Lab"
     },
     {
-      "handle": "@Kuzcopia",
-      "channel_id": "UCu2NhQM4byaUBhqHh46s0gw",
-      "name": "Kuzcopia"
+      "handle": "channel/UCubCObW93mbrIFoxwNamFFw",
+      "channel_id": "UCubCObW93mbrIFoxwNamFFw",
+      "name": "KNIGHTS WATCH"
+    },
+    {
+      "handle": "channel/UCzik_7wss1qZjN0cuFhoqPQ",
+      "channel_id": "UCzik_7wss1qZjN0cuFhoqPQ",
+      "name": "Kris Vecta"
+    },
+    {
+      "handle": "channel/UCl9N5lxfZhZtmJDJtAonILg",
+      "channel_id": "UCl9N5lxfZhZtmJDJtAonILg",
+      "name": "kxar"
     },
     {
       "handle": "@dragonball-z",
@@ -560,6 +935,11 @@
       "handle": "@Kyrian_W",
       "channel_id": "UCB96XnpuMdt60QTFGxzeYUg",
       "name": "Kyrian"
+    },
+    {
+      "handle": "channel/UCcGvETvtggalg0BxA_Gj8-w",
+      "channel_id": "UCcGvETvtggalg0BxA_Gj8-w",
+      "name": "Lama Pajama"
     },
     {
       "handle": "@LeoVOMage",
@@ -582,14 +962,39 @@
       "name": "LordCyan666"
     },
     {
-      "handle": "@loremasterleonus1306",
-      "channel_id": "UCRrmCWBAUb8OPDIdnl-5r4Q",
-      "name": "Loremaster Leonus"
-    },
-    {
       "handle": "@LoreMatika",
       "channel_id": "UCPuXA47Wx5nz7WKSgFg4oOA",
       "name": "LOREMATIKA"
+    },
+    {
+      "handle": "channel/UCVYQFxg0gAlM8xnUPv5H2iw",
+      "channel_id": "UCVYQFxg0gAlM8xnUPv5H2iw",
+      "name": "Loudness"
+    },
+    {
+      "handle": "channel/UCZ0Ku9ICB431kCC5m74V8KQ",
+      "channel_id": "UCZ0Ku9ICB431kCC5m74V8KQ",
+      "name": "Lova Waruwu"
+    },
+    {
+      "handle": "channel/UCSGlXiSAR7ULEhoU-Q8aYLg",
+      "channel_id": "UCSGlXiSAR7ULEhoU-Q8aYLg",
+      "name": "LOVE SESSIONS"
+    },
+    {
+      "handle": "channel/UCQ2wY2N1h0FFu-ycSQ0biEA",
+      "channel_id": "UCQ2wY2N1h0FFu-ycSQ0biEA",
+      "name": "Lovy_duby"
+    },
+    {
+      "handle": "channel/UCnidXjhlUGcMT0TfUtP44NQ",
+      "channel_id": "UCnidXjhlUGcMT0TfUtP44NQ",
+      "name": "Low Beacon"
+    },
+    {
+      "handle": "channel/UCHez0votqMO16HBtYwX-iQw",
+      "channel_id": "UCHez0votqMO16HBtYwX-iQw",
+      "name": "Lumi"
     },
     {
       "handle": "@Luminor-84",
@@ -617,6 +1022,11 @@
       "name": "MadMax"
     },
     {
+      "handle": "channel/UCDY8rSaFSA3LWnDJ6gu4qtw",
+      "channel_id": "UCDY8rSaFSA3LWnDJ6gu4qtw",
+      "name": "Mado Edits"
+    },
+    {
       "handle": "@MAGDrawing",
       "channel_id": "UCaG9TatQGVSntwisq3VIgvA",
       "name": "MAG Drawing"
@@ -637,6 +1047,16 @@
       "name": "Malfoid Archive"
     },
     {
+      "handle": "channel/UCRdFdwwyn1UvlKX1-s20iIg",
+      "channel_id": "UCRdFdwwyn1UvlKX1-s20iIg",
+      "name": "Malfoid Diaries"
+    },
+    {
+      "handle": "channel/UCBx3e8MBW8qILc3pWyflcvA",
+      "channel_id": "UCBx3e8MBW8qILc3pWyflcvA",
+      "name": "Malfoid Love"
+    },
+    {
       "handle": "@MalfoidSoftware",
       "channel_id": "UCq1p_vq5FgSNZW07BJ59m7A",
       "name": "Malfoid Software"
@@ -655,6 +1075,11 @@
       "handle": "@Malfoyism-i3w",
       "channel_id": "UC5sj5JVAwogp-Xthe_gzv4w",
       "name": "Malfoyism"
+    },
+    {
+      "handle": "channel/UCYTPTDWj6Gt11s1e5dp94lQ",
+      "channel_id": "UCYTPTDWj6Gt11s1e5dp94lQ",
+      "name": "Malfoysobsession "
     },
     {
       "handle": "@MastodonStudios",
@@ -687,9 +1112,34 @@
       "name": "May Teera"
     },
     {
+      "handle": "channel/UCk6Ns6nnqpFho5X2OOIpx_Q",
+      "channel_id": "UCk6Ns6nnqpFho5X2OOIpx_Q",
+      "name": "MellowFrame"
+    },
+    {
       "handle": "@MercyBVA",
       "channel_id": "UCQZFXpARCedZP0qrF5fSfNw",
       "name": "Merciful ASMR"
+    },
+    {
+      "handle": "channel/UCUby0gd2VSQRuoJxTvMdBLA",
+      "channel_id": "UCUby0gd2VSQRuoJxTvMdBLA",
+      "name": "Mianbao"
+    },
+    {
+      "handle": "channel/UC0PI2kSbGWfj2oEumqROwMQ",
+      "channel_id": "UC0PI2kSbGWfj2oEumqROwMQ",
+      "name": "Midknight Studios"
+    },
+    {
+      "handle": "channel/UCnrN1_5yjX4IhVt6j7Fg4rQ",
+      "channel_id": "UCnrN1_5yjX4IhVt6j7Fg4rQ",
+      "name": "Midnight AI"
+    },
+    {
+      "handle": "channel/UClelAEPAej8P1OIFnqyxRGg",
+      "channel_id": "UClelAEPAej8P1OIFnqyxRGg",
+      "name": "Midnight with Draconia Malfoy"
     },
     {
       "handle": "@MiloTheOrangeKitty",
@@ -702,9 +1152,29 @@
       "name": "MINDA DUBS"
     },
     {
+      "handle": "channel/UCx-O5a_VwoLXxIPUXgQPjmQ",
+      "channel_id": "UCx-O5a_VwoLXxIPUXgQPjmQ",
+      "name": "MinstrelCool"
+    },
+    {
+      "handle": "channel/UCY8fcg1spLavOf4cKq9rVbQ",
+      "channel_id": "UCY8fcg1spLavOf4cKq9rVbQ",
+      "name": "mochamocha"
+    },
+    {
+      "handle": "channel/UCe9kzXMso9Pfgc0xaYTkkFw",
+      "channel_id": "UCe9kzXMso9Pfgc0xaYTkkFw",
+      "name": "MONSTERLORIA"
+    },
+    {
       "handle": "@MoochiForge",
       "channel_id": "UCy3XZJE7ZswM9xgzHZc_cIQ",
       "name": "MoochiForge"
+    },
+    {
+      "handle": "channel/UCyn8Fb2E-nwykkHK8SVrDJA",
+      "channel_id": "UCyn8Fb2E-nwykkHK8SVrDJA",
+      "name": "Moonlit Echoes"
     },
     {
       "handle": "@MoonquillTheater",
@@ -727,14 +1197,14 @@
       "name": "Mr AiMusic"
     },
     {
-      "handle": "@MrHaori",
-      "channel_id": "UCkHQbQy0QW1mfzAt0p1LItQ",
-      "name": "Mr. Haori"
-    },
-    {
       "handle": "@MrUse-v2q",
       "channel_id": "UCTqwaWBl_TwHsr7KiTRI02g",
       "name": "Mr. Use"
+    },
+    {
+      "handle": "channel/UC23wsucYNY2wXV_ODvfOy4w",
+      "channel_id": "UC23wsucYNY2wXV_ODvfOy4w",
+      "name": "Mrs. Smith &amp; Sons"
     },
     {
       "handle": "@BollywoodIn4K3507",
@@ -767,6 +1237,11 @@
       "name": "MythicTune"
     },
     {
+      "handle": "channel/UCSBC6i9EuAPfW6ny7xUwBhQ",
+      "channel_id": "UCSBC6i9EuAPfW6ny7xUwBhQ",
+      "name": "Neon _"
+    },
+    {
       "handle": "@Nextrealmstudio",
       "channel_id": "UCJAgxwVJo20zVSuCKD-UsuQ",
       "name": "Next Realm Studios"
@@ -782,9 +1257,24 @@
       "name": "Noctelia"
     },
     {
+      "handle": "channel/UCf4VIx65p7T9GPZHeI0haWQ",
+      "channel_id": "UCf4VIx65p7T9GPZHeI0haWQ",
+      "name": "Nomoontwo"
+    },
+    {
       "handle": "@NovaFrame-z2t",
       "channel_id": "UCSZi21poRxu8TvyoLO_0o_w",
       "name": "NovaFrame"
+    },
+    {
+      "handle": "@Nyalexis_LeStrange",
+      "channel_id": "UCW3fiezFrFUB2hFEQdjXgqw",
+      "name": "Nyalexis"
+    },
+    {
+      "handle": "channel/UC4OOnq8lAOWXA3VjZMpAUHw",
+      "channel_id": "UC4OOnq8lAOWXA3VjZMpAUHw",
+      "name": "OathLight Studios"
     },
     {
       "handle": "@occultusnotitia",
@@ -792,9 +1282,19 @@
       "name": "OcNo - OccultusNotitia"
     },
     {
+      "handle": "channel/UCqaX2wKqHNc1GBYIm6wO-6A",
+      "channel_id": "UCqaX2wKqHNc1GBYIm6wO-6A",
+      "name": "Olha Yavor | MUSIC "
+    },
+    {
       "handle": "@OnceUponABurnout",
       "channel_id": "UCvqjW8bwZJaufvrEUjyawHA",
       "name": "Once Upon A Burnout"
+    },
+    {
+      "handle": "channel/UCVXOEDtQoxWW17dZEslW_Yw",
+      "channel_id": "UCVXOEDtQoxWW17dZEslW_Yw",
+      "name": "OPMelody"
     },
     {
       "handle": "@orangehoodieguy",
@@ -827,6 +1327,11 @@
       "name": "Panel Parade"
     },
     {
+      "handle": "channel/UComz97XoEzmndk3PA8Ql-bg",
+      "channel_id": "UComz97XoEzmndk3PA8Ql-bg",
+      "name": "Parascythe Aurochs"
+    },
+    {
       "handle": "@parzival7526",
       "channel_id": "UCb8WLSJvaK3_Fr8mq7aHSCQ",
       "name": "Parzival"
@@ -837,14 +1342,39 @@
       "name": "Peter Li - From Zero To Real Estate Hero"
     },
     {
+      "handle": "channel/UCW1zVsFDuC0rt_WfqqXg88w",
+      "channel_id": "UCW1zVsFDuC0rt_WfqqXg88w",
+      "name": "Ph3nixxSTRise"
+    },
+    {
       "handle": "@Philmycrackin-5",
       "channel_id": "UC5-tdWzymlL0uPwhglHxQZw",
       "name": "Philmycrakin-5"
     },
     {
+      "handle": "channel/UCYhz1MEcNkvkIn9zyQHfEeQ",
+      "channel_id": "UCYhz1MEcNkvkIn9zyQHfEeQ",
+      "name": "PHOEBEyoo"
+    },
+    {
       "handle": "@PilgrimsPass",
       "channel_id": "UCCpXIExIj5kDA3cTa3CkCjg",
       "name": "Pilgrims Pass"
+    },
+    {
+      "handle": "channel/UCeB4vsRHBSMe04DSrXgJsNQ",
+      "channel_id": "UCeB4vsRHBSMe04DSrXgJsNQ",
+      "name": "Pixel Renegade"
+    },
+    {
+      "handle": "channel/UCWSDiY7_jbj2wH4DqqqG8tg",
+      "channel_id": "UCWSDiY7_jbj2wH4DqqqG8tg",
+      "name": "Play Astronomical"
+    },
+    {
+      "handle": "channel/UCajJ4WPI9CkUTorD_e_Y7Jg",
+      "channel_id": "UCajJ4WPI9CkUTorD_e_Y7Jg",
+      "name": "Play Astronomical - Topic"
     },
     {
       "handle": "@PlotFlipStudios-t9e",
@@ -855,6 +1385,11 @@
       "handle": "@AizenIshida-g9k",
       "channel_id": "UCSMN35YJ0rIV4IpNYPiUQQA",
       "name": "PopsiRock"
+    },
+    {
+      "handle": "channel/UCU0s_OlwYCJNA5ZzDM1aoUg",
+      "channel_id": "UCU0s_OlwYCJNA5ZzDM1aoUg",
+      "name": "Potterium"
     },
     {
       "handle": "@projectmalfoid",
@@ -887,14 +1422,19 @@
       "name": "R.U. Archives | Slacker-in-Chief"
     },
     {
-      "handle": "@rabo9d",
-      "channel_id": "UCBtbA8aSKORcOr_Bd5STeEg",
-      "name": "Rabo9D"
-    },
-    {
       "handle": "@RadioFreeSkysea",
       "channel_id": "UC7E7n1HtsaGkW8sHY-LSIhQ",
       "name": "Radio Free Skysea"
+    },
+    {
+      "handle": "channel/UC9AcbTJvsrWUFX9gyncqnSA",
+      "channel_id": "UC9AcbTJvsrWUFX9gyncqnSA",
+      "name": "RAIKIRI らいきり • STUDIO"
+    },
+    {
+      "handle": "channel/UCFBT7aGUewVJl16KKYAAccA",
+      "channel_id": "UCFBT7aGUewVJl16KKYAAccA",
+      "name": "RaNaNa"
     },
     {
       "handle": "@RanaItia",
@@ -907,14 +1447,9 @@
       "name": "Raphael Animation"
     },
     {
-      "handle": "@RavenKnightYT",
-      "channel_id": "UCFryUp1I-G29Lxi5cd3y45g",
-      "name": "Raven Knight"
-    },
-    {
-      "handle": "@RealLifeFakeWizard",
-      "channel_id": "UCLCOaNcR6kSbI1OXu83uipg",
-      "name": "Real Life Fake Wizard"
+      "handle": "channel/UC56ynkSJrFx_OYpy8FORcGQ",
+      "channel_id": "UC56ynkSJrFx_OYpy8FORcGQ",
+      "name": "RaynderCore"
     },
     {
       "handle": "@SophieGACHA_GL",
@@ -932,9 +1467,19 @@
       "name": "Reelserye"
     },
     {
+      "handle": "channel/UCDYmXj7LWPLZz-L2S4IdJ_Q",
+      "channel_id": "UCDYmXj7LWPLZz-L2S4IdJ_Q",
+      "name": "Resonance Of Valhalla"
+    },
+    {
       "handle": "@rezeisalive",
       "channel_id": "UCKtPvKJvr9dYtgdGJnIIUAw",
       "name": "Reze is Alive"
+    },
+    {
+      "handle": "channel/UCWTB7TegFUdCOMdAjMXP65w",
+      "channel_id": "UCWTB7TegFUdCOMdAjMXP65w",
+      "name": "Richard Darlington"
     },
     {
       "handle": "@RivalCrushToon",
@@ -947,6 +1492,16 @@
       "name": "Robot Fever Dreams"
     },
     {
+      "handle": "channel/UCCuwcXsMMzI77h6hMl2lK3g",
+      "channel_id": "UCCuwcXsMMzI77h6hMl2lK3g",
+      "name": "Rowella Cordero"
+    },
+    {
+      "handle": "channel/UCMhRt1tSfVtY8BTOP0G0SHg",
+      "channel_id": "UCMhRt1tSfVtY8BTOP0G0SHg",
+      "name": "SaitoSuper"
+    },
+    {
       "handle": "@Hanaza.12",
       "channel_id": "UCSctFlKBTS84gtIU2l-zcIA",
       "name": "Sakib.00"
@@ -955,6 +1510,16 @@
       "handle": "@SaltyStudioAnime",
       "channel_id": "UCBjzZano01wW-yq7WpvuQqw",
       "name": "Salty Studios"
+    },
+    {
+      "handle": "channel/UCFLOojFlVjLW0l5oz05ZCCg",
+      "channel_id": "UCFLOojFlVjLW0l5oz05ZCCg",
+      "name": "Sang  "
+    },
+    {
+      "handle": "channel/UCpX3beiLKhyxW6JlPLvqbYg",
+      "channel_id": "UCpX3beiLKhyxW6JlPLvqbYg",
+      "name": "SceneMorrow"
     },
     {
       "handle": "@schmede_AI",
@@ -967,6 +1532,11 @@
       "name": "Scott Dubs"
     },
     {
+      "handle": "channel/UCegwLaAcmEPKnbLnOmKykWw",
+      "channel_id": "UCegwLaAcmEPKnbLnOmKykWw",
+      "name": "Season💚"
+    },
+    {
       "handle": "@SecondTE",
       "channel_id": "UC9nDCLTKvdsP2VOOzhIhTig",
       "name": "Secondtake"
@@ -977,14 +1547,44 @@
       "name": "Seph Meadowes"
     },
     {
-      "handle": "@Shonexel",
-      "channel_id": "UCsk4LFxEMcahHJCTfjehytA",
-      "name": "Shonexel"
+      "handle": "channel/UCZ_GzGTgYSTo5mwE6aXQOxw",
+      "channel_id": "UCZ_GzGTgYSTo5mwE6aXQOxw",
+      "name": "Shadow Phonk77"
+    },
+    {
+      "handle": "channel/UCznL8T7y4Q3K3NzIJATByYw",
+      "channel_id": "UCznL8T7y4Q3K3NzIJATByYw",
+      "name": "SillyOppai"
+    },
+    {
+      "handle": "channel/UClEfNlh6uQ-R3lgj4K44zEQ",
+      "channel_id": "UClEfNlh6uQ-R3lgj4K44zEQ",
+      "name": "SimplyJohn"
+    },
+    {
+      "handle": "channel/UCZcUJnGMd3TeC3-toX1HjIQ",
+      "channel_id": "UCZcUJnGMd3TeC3-toX1HjIQ",
+      "name": "Sin wong (Sin)"
     },
     {
       "handle": "@SioraCC",
       "channel_id": "UCF08h0LSnioFNEnbbsE7u2Q",
       "name": "SioraCC"
+    },
+    {
+      "handle": "channel/UCkE3MIu0tc9JqJ7gCn3ABrw",
+      "channel_id": "UCkE3MIu0tc9JqJ7gCn3ABrw",
+      "name": "Sir Real Knight"
+    },
+    {
+      "handle": "channel/UC7ice-bqQsb4rUDrMO79JXA",
+      "channel_id": "UC7ice-bqQsb4rUDrMO79JXA",
+      "name": "Skayhab"
+    },
+    {
+      "handle": "@SkeletorTclaws",
+      "channel_id": "UCxQRwRzvSZVyHNq6QDqzsSQ",
+      "name": "Skeletor"
     },
     {
       "handle": "@sarahlachman1349",
@@ -1002,6 +1602,21 @@
       "name": "SlytherinFate"
     },
     {
+      "handle": "channel/UCPGuirum3rzMO3KKMFOwnrQ",
+      "channel_id": "UCPGuirum3rzMO3KKMFOwnrQ",
+      "name": "Snowdolph"
+    },
+    {
+      "handle": "channel/UC4OWrQijStBbUdm4NMHPy4w",
+      "channel_id": "UC4OWrQijStBbUdm4NMHPy4w",
+      "name": "Soft Serve Static"
+    },
+    {
+      "handle": "channel/UC-Oawn27OgxJbJSCQmM7lfQ",
+      "channel_id": "UC-Oawn27OgxJbJSCQmM7lfQ",
+      "name": "Somtaris"
+    },
+    {
       "handle": "@SonikBuster",
       "channel_id": "UC64AZ1FKghCZNB3Sd1TC5gw",
       "name": "SonikBuster"
@@ -1012,14 +1627,49 @@
       "name": "Spellora"
     },
     {
+      "handle": "channel/UCIRdeCT2yAxjsNfmoewkQfA",
+      "channel_id": "UCIRdeCT2yAxjsNfmoewkQfA",
+      "name": "SpinningCat2000"
+    },
+    {
+      "handle": "channel/UCzGw2UqncjCJZhkO3RSDfzw",
+      "channel_id": "UCzGw2UqncjCJZhkO3RSDfzw",
+      "name": "Spooky Pastry"
+    },
+    {
+      "handle": "channel/UCREywZbDPnkPMwdA8oEDEcg",
+      "channel_id": "UCREywZbDPnkPMwdA8oEDEcg",
+      "name": "STAYMOON》"
+    },
+    {
       "handle": "@Stories_forthe_Road",
       "channel_id": "UCdDnMIwdRoOk8ecRxArhIrA",
       "name": "Stories for the Road"
     },
     {
-      "handle": "@StoryDelverwDanFoley",
-      "channel_id": "UC34KRh_0Rk3-Pol77OI6YuA",
-      "name": "Story Delver w/ Dan Foley"
+      "handle": "channel/UCj_H0OC0QJ3sDKpX1DxKALg",
+      "channel_id": "UCj_H0OC0QJ3sDKpX1DxKALg",
+      "name": "StorminSlytherin "
+    },
+    {
+      "handle": "channel/UCEhn3aMe1Rgrhy65P-4iPWw",
+      "channel_id": "UCEhn3aMe1Rgrhy65P-4iPWw",
+      "name": "Strawbery★Riot"
+    },
+    {
+      "handle": "channel/UC9CkhQkpStL10GXX6J0iK0A",
+      "channel_id": "UC9CkhQkpStL10GXX6J0iK0A",
+      "name": "StreamFreeMusic"
+    },
+    {
+      "handle": "channel/UCdhxUXokGl6AKctvpud9XlQ",
+      "channel_id": "UCdhxUXokGl6AKctvpud9XlQ",
+      "name": "Studymate"
+    },
+    {
+      "handle": "channel/UCUP0_1zai3AeuH_z4cCEQOA",
+      "channel_id": "UCUP0_1zai3AeuH_z4cCEQOA",
+      "name": "SynthWaves Creations"
     },
     {
       "handle": "@tamaraluciaclips",
@@ -1042,9 +1692,19 @@
       "name": "The annoying Butterfly"
     },
     {
+      "handle": "channel/UCCf7yeL7eaE7exfpIvGi3ZQ",
+      "channel_id": "UCCf7yeL7eaE7exfpIvGi3ZQ",
+      "name": "The Dragon Roar"
+    },
+    {
       "handle": "@TheExiledDraco",
       "channel_id": "UCq0-sT7QQ63t7LtdJ35yr-w",
       "name": "The Exiled Draco"
+    },
+    {
+      "handle": "channel/UCb8ya_yvShoEEs4Hf18k7VA",
+      "channel_id": "UCb8ya_yvShoEEs4Hf18k7VA",
+      "name": "the lame duck"
     },
     {
       "handle": "thelorelounge",
@@ -1062,9 +1722,24 @@
       "name": "The Other Door"
     },
     {
+      "handle": "channel/UCfF25oB3cu7bHOZ0gD4oDTg",
+      "channel_id": "UCfF25oB3cu7bHOZ0gD4oDTg",
+      "name": "The Tiniest Founder"
+    },
+    {
+      "handle": "channel/UCmtmtbSgsuSRWKL-DI5rMjw",
+      "channel_id": "UCmtmtbSgsuSRWKL-DI5rMjw",
+      "name": "The Villain Origins"
+    },
+    {
       "handle": "@TheWrongOwl",
       "channel_id": "UC8npk0nwFI2GOsT43wk-hvg",
       "name": "The Wrong Owl"
+    },
+    {
+      "handle": "channel/UCmRw6bCYGqZTfWN0Nr3Yx-Q",
+      "channel_id": "UCmRw6bCYGqZTfWN0Nr3Yx-Q",
+      "name": "TheMindofRa"
     },
     {
       "handle": "@throngTV",
@@ -1072,9 +1747,9 @@
       "name": "ThRong"
     },
     {
-      "handle": "@Nancenotes",
-      "channel_id": "UCqaOPuuORBEM0yBeKwIO8sA",
-      "name": "Tim Nance (NanceNotes and Narwhals)"
+      "handle": "channel/UCLcP1hHj1HHS_DywDVOpPog",
+      "channel_id": "UCLcP1hHj1HHS_DywDVOpPog",
+      "name": "Tim Bowman"
     },
     {
       "handle": "@Tnudubs",
@@ -1097,6 +1772,16 @@
       "name": "TOP A.U."
     },
     {
+      "handle": "channel/UCUrm1L1rYcardo6-N6pt3xw",
+      "channel_id": "UCUrm1L1rYcardo6-N6pt3xw",
+      "name": "Trafulgoth"
+    },
+    {
+      "handle": "channel/UCaVzcdDNNPK5cpwmI_DajYA",
+      "channel_id": "UCaVzcdDNNPK5cpwmI_DajYA",
+      "name": "Travie Bear - The Infernoble Knight of Youtube"
+    },
+    {
       "handle": "@Trustdesert5124",
       "channel_id": "UC3mOHxPvd1e6Ifxarn-4b5g",
       "name": "Trustdesert"
@@ -1107,14 +1792,79 @@
       "name": "UnstableGen"
     },
     {
-      "handle": "@Weeknight",
-      "channel_id": "UCqsmC63A_LW2vtfqKV38HNA",
-      "name": "Weeknight"
+      "handle": "channel/UCqbxUaill7RKVYFS366w3-A",
+      "channel_id": "UCqbxUaill7RKVYFS366w3-A",
+      "name": "V Arise "
+    },
+    {
+      "handle": "channel/UC6EIRXTAr9ppx9vyqkOOFFg",
+      "channel_id": "UC6EIRXTAr9ppx9vyqkOOFFg",
+      "name": "V E R R O"
+    },
+    {
+      "handle": "channel/UCZqDBOq8cPXu9mVFbpXnR_A",
+      "channel_id": "UCZqDBOq8cPXu9mVFbpXnR_A",
+      "name": "Vearded-Biking"
+    },
+    {
+      "handle": "channel/UCwwmq3ED18WmF3-g4rar1ZQ",
+      "channel_id": "UCwwmq3ED18WmF3-g4rar1ZQ",
+      "name": "VI. STiLL"
+    },
+    {
+      "handle": "channel/UCzA4UVPRr9FZ9sS8p56KE0Q",
+      "channel_id": "UCzA4UVPRr9FZ9sS8p56KE0Q",
+      "name": "VictsVerse"
+    },
+    {
+      "handle": "channel/UCjhokwZ51Xu9oUu7XceOLlw",
+      "channel_id": "UCjhokwZ51Xu9oUu7XceOLlw",
+      "name": "Visions of Past and Future"
+    },
+    {
+      "handle": "channel/UC-PQskBHMApmeVh_o199LNQ",
+      "channel_id": "UC-PQskBHMApmeVh_o199LNQ",
+      "name": "Waki"
+    },
+    {
+      "handle": "channel/UC-ln8kbfGsXaUhPI5dENwdw",
+      "channel_id": "UC-ln8kbfGsXaUhPI5dENwdw",
+      "name": "WalkAround"
+    },
+    {
+      "handle": "channel/UCiaDme-QKdDsKH1xEsJQeWQ",
+      "channel_id": "UCiaDme-QKdDsKH1xEsJQeWQ",
+      "name": "WeGoTunes Studio"
+    },
+    {
+      "handle": "channel/UCLFRb9fP8nrrGAWtE4ZtKkQ",
+      "channel_id": "UCLFRb9fP8nrrGAWtE4ZtKkQ",
+      "name": "Whatever, I Post"
+    },
+    {
+      "handle": "channel/UCpIAEw7BHxKoXczhL--km7w",
+      "channel_id": "UCpIAEw7BHxKoXczhL--km7w",
+      "name": "WickedAI"
+    },
+    {
+      "handle": "channel/UCl_nucoTRIX5Bb2ahhQdazQ",
+      "channel_id": "UCl_nucoTRIX5Bb2ahhQdazQ",
+      "name": "William John Ouellette"
+    },
+    {
+      "handle": "channel/UCNuDEFFsd6bIO_eppzQHoqg",
+      "channel_id": "UCNuDEFFsd6bIO_eppzQHoqg",
+      "name": "WiseSerpentGentleDove"
     },
     {
       "handle": "@WispAIGC",
       "channel_id": "UCfKohLB9QIO2xyqIWifIeeQ",
       "name": "WispAIGC"
+    },
+    {
+      "handle": "channel/UC7rFqszvfznlDcr5HPYuSDg",
+      "channel_id": "UC7rFqszvfznlDcr5HPYuSDg",
+      "name": "WORLD OF MAGIC123"
     },
     {
       "handle": "@Wrong_Cast_Official",
@@ -1127,9 +1877,44 @@
       "name": "XCaliber"
     },
     {
+      "handle": "channel/UCneroKkyVZSy4gpMasPjuNA",
+      "channel_id": "UCneroKkyVZSy4gpMasPjuNA",
+      "name": "Xross Prime"
+    },
+    {
+      "handle": "channel/UCdEyw7CEDDrZPZODQxiz50A",
+      "channel_id": "UCdEyw7CEDDrZPZODQxiz50A",
+      "name": "YAV &amp; YOV"
+    },
+    {
+      "handle": "channel/UCLWKMaVxCTTN6NNPxQ1AYIg",
+      "channel_id": "UCLWKMaVxCTTN6NNPxQ1AYIg",
+      "name": "YearningYanna"
+    },
+    {
       "handle": "@YolitArt",
       "channel_id": "UCUmnoRbHtMEGCGJs7pqnvUA",
       "name": "YoliArt"
+    },
+    {
+      "handle": "channel/UCsrwzjuUU1xIygcOqCfn6nA",
+      "channel_id": "UCsrwzjuUU1xIygcOqCfn6nA",
+      "name": "Yowoa"
+    },
+    {
+      "handle": "channel/UCoyLPn98qydjVAPE3iKyILw",
+      "channel_id": "UCoyLPn98qydjVAPE3iKyILw",
+      "name": "yraltv"
+    },
+    {
+      "handle": "channel/UCsBEHcW0xhK16EElsFBW0cw",
+      "channel_id": "UCsBEHcW0xhK16EElsFBW0cw",
+      "name": "Yura"
+    },
+    {
+      "handle": "channel/UCoF0azEXTVv9NK8tU1FWWng",
+      "channel_id": "UCoF0azEXTVv9NK8tU1FWWng",
+      "name": "Yvonne⭐ "
     },
     {
       "handle": "@zandran2",
@@ -1147,6 +1932,21 @@
       "name": "Zey"
     },
     {
+      "handle": "channel/UCwq4YBTw_HqLnuYbgJPW59Q",
+      "channel_id": "UCwq4YBTw_HqLnuYbgJPW59Q",
+      "name": "ZEYRIX "
+    },
+    {
+      "handle": "channel/UCdNttgRax38jiktG53SXv9w",
+      "channel_id": "UCdNttgRax38jiktG53SXv9w",
+      "name": "Zombie Outbreak "
+    },
+    {
+      "handle": "channel/UCpBo1fKXr2a_hivHaJ_Ztlw",
+      "channel_id": "UCpBo1fKXr2a_hivHaJ_Ztlw",
+      "name": "Zouken"
+    },
+    {
       "handle": "@Kara-r8f",
       "channel_id": "UCKYxw15hLi00liTodFh7kpQ",
       "name": "カラ_Kara"
@@ -1155,6 +1955,11 @@
       "handle": "@뒹굴뒹굴A",
       "channel_id": "UCKvFrdhVLQ3xfNL9BWBUsJg",
       "name": "뒹굴뒹굴"
+    },
+    {
+      "handle": "channel/UCjGh5cGB_smElmce_1kBBSA",
+      "channel_id": "UCjGh5cGB_smElmce_1kBBSA",
+      "name": "레이첼"
     },
     {
       "handle": "channel/UCrr-KMpqglXn55s6dRLCRFA",
