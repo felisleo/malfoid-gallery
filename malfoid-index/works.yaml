@@ -40740,3 +40740,21 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=nPnyTx0ikX8", label: "LOVE SESSIONS – Drown Me in the Echo | Draconia Malfoid | (Official Music Video)"}
     tags: [video, youtube]
+  - id: "creator-shadoweyemusic"
+    title: "ShadowEyeMusic"
+    first_name: ""
+    kind: [creator, music, video]
+    creator: "@ShadowEyeMusic"
+    url: "https://www.youtube.com/channel/UC-SfY04qCP0bR17ZL1gkBnQ"
+    language: "English"
+    added: 2026-12-03
+    summary: "Malfoid songs with animated stories, on YouTube by ShadowEyeMusic."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=8t0IZEi86VI", label: "Look At Me Potter · Dark Cinematic Pop (Trailer)"}
+      - {url: "https://www.youtube.com/watch?v=HaY0rKB1r9o", label: "Look At Me | Dark Pop Villainess Anthem"}
+      - {url: "https://www.youtube.com/watch?v=cRo2CBsCbPE", label: "My Father's Daughter (Dark Cinematic Pop)"}
+      - {url: "https://www.youtube.com/watch?v=eUs-QSRuvHw", label: "Heir of the Serpent | Dark Fantasy Cinematic Pop"}
+      - {url: "https://www.youtube.com/watch?v=x6bDwrtGOQQ", label: "I Don't Care | Dark Cinematic Pop (Rival's Secret POV)"}
+      - {url: "https://www.youtube.com/watch?v=ZTILICV5S5U", label: "Silver in the Dark | Cinematic pop song"}
+      - {url: "https://www.youtube.com/watch?v=zymF7X0lVTU", label: "Always You, Potter | Malfoid Song (Harry Potter AU)"}
+    tags: [music, video, youtube]

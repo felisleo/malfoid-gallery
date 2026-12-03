@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-02",
-  "count": 4155,
+  "latest_added": "2026-12-03",
+  "count": 4156,
   "greylisted_count": 708,
   "works": [
     {
@@ -116416,6 +116416,68 @@
         {
           "url": "https://www.youtube.com/watch?v=nPnyTx0ikX8",
           "label": "LOVE SESSIONS – Drown Me in the Echo | Draconia Malfoid | (Official Music Video)",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-shadoweyemusic",
+      "title": "ShadowEyeMusic",
+      "kinds": [
+        "creator",
+        "music",
+        "video"
+      ],
+      "creator": "@ShadowEyeMusic",
+      "first_name": "",
+      "url": "https://www.youtube.com/channel/UC-SfY04qCP0bR17ZL1gkBnQ",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-03",
+      "summary": "Malfoid songs with animated stories, on YouTube by ShadowEyeMusic.",
+      "tags": [
+        "music",
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=8t0IZEi86VI",
+          "label": "Look At Me Potter · Dark Cinematic Pop (Trailer)",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=HaY0rKB1r9o",
+          "label": "Look At Me | Dark Pop Villainess Anthem",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=cRo2CBsCbPE",
+          "label": "My Father's Daughter (Dark Cinematic Pop)",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=eUs-QSRuvHw",
+          "label": "Heir of the Serpent | Dark Fantasy Cinematic Pop",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=x6bDwrtGOQQ",
+          "label": "I Don't Care | Dark Cinematic Pop (Rival's Secret POV)",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ZTILICV5S5U",
+          "label": "Silver in the Dark | Cinematic pop song",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=zymF7X0lVTU",
+          "label": "Always You, Potter | Malfoid Song (Harry Potter AU)",
           "also": []
         }
       ],
