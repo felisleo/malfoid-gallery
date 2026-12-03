@@ -1522,7 +1522,7 @@ works:
       - {url: "videos/advent-23.mp4", label: "Advent 23 (gallery video)"}
       - {url: "videos/advent-24.mp4", label: "Advent 24 (gallery video)"}
       - {url: "https://www.youtube.com/watch?v=vinTMMBcG_I", label: "Saori - [Gender-bent Draco Malfoy] It's official, Harry and I are together!", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-11-17%20Saori%20-%20%5BGender-bent%20Draco%20Malfoy%5D%20It%27s%20official%2C%20Harry%20and%20I%20are%20together%21.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=Zk1wC0b1J8A", label: "J.A. Vázquez - Malfoid AU PT2 Bilibili (Reupload)", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-11-19%20J.A.%20V%C3%A1zquez%20-%20Malfoid%20AU%20PT2%20Bilibili%20%28Reupload%29.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=Zk1wC0b1J8A", label: "J.A. Vázquez - Malfoid AU PT2 Bilibili (Reupload)"}
     tags: [gallery-maintainer, x, youtube]
   - id: "creator-blazzsatan"
     title: "Blazz"
