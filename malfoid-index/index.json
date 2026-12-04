@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-04",
-  "count": 4180,
+  "count": 4187,
   "greylisted_count": 708,
   "works": [
     {
@@ -123679,6 +123679,167 @@
       "language": "English",
       "added": "2026-12-04",
       "summary": "Malfoid video on YouTube by Aurora Malfoy.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-dvDR75eav-Y",
+      "title": "Draconia Malfoy - Falling Into You Melody ❤️✨ | Cinematic Fan Edit #2 #harrypotteredit #draconia",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Ultimate Gamerex",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=dvDR75eav-Y",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-04",
+      "summary": "Malfoid video on YouTube by Ultimate Gamerex.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-m-B5yWwLTkU",
+      "title": "Malfoid - 3D Character Modeling [Blender]",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Devaneio",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=m-B5yWwLTkU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-04",
+      "summary": "Malfoid video on YouTube by Devaneio.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-4suma2qQZ54",
+      "title": "Ginny Saw Harry With Draconia Malfoid! | HARRY x DRACONIA",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Cosmic Harry",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=4suma2qQZ54",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-04",
+      "summary": "Malfoid video on YouTube by Cosmic Harry.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-BfhSly3NZTw",
+      "title": "Draconia Malfoy's Theme",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Iago Augusto - Topic",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=BfhSly3NZTw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-04",
+      "summary": "Malfoid video on YouTube by Iago Augusto - Topic.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-oDQMMRerIKo",
+      "title": "First Kiss on the Hogwarts Express #HarryPotter #DracoMalfoy #hogwarts",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Draco Malroy",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=oDQMMRerIKo",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-04",
+      "summary": "Malfoid video on YouTube by Draco Malroy.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-PDxKU9qO8wU",
+      "title": "🔥Harry Potter & Draco Malfoy's Emotional Story ❤️✨ | Hogwarts Love & Magic 🪄",
+      "kinds": [
+        "video"
+      ],
+      "creator": "VINITSHOT-009",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=PDxKU9qO8wU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-04",
+      "summary": "Malfoid video on YouTube by VINITSHOT-009.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-cG6N_4xdeNM",
+      "title": "Slytherins Can Be Brave Enough to Love, Too.",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Flash⚡️_AIGC",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=cG6N_4xdeNM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-04",
+      "summary": "Malfoid video on YouTube by Flash⚡️_AIGC.",
       "tags": [
         "video",
         "youtube"
