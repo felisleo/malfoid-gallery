@@ -9411,14 +9411,15 @@
     },
     {
       "id": "site-malfoid-duckdns",
-      "title": "Malfoid archive (malfoid.duckdns.org)",
+      "title": "Malfoid archive (malfoid-archive.com)",
       "kinds": [
         "other"
       ],
       "creator": "@lightingman117",
       "first_name": "",
-      "url": "https://malfoid.duckdns.org/",
+      "url": "https://malfoid-archive.com/",
       "also": [
+        "https://malfoid.duckdns.org/",
         "https://x.com/lightingman117"
       ],
       "language": "English",

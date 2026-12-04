@@ -3199,13 +3199,13 @@ works:
     summary: "A personally curated collection of all Malfoid media, selected for canny likeness to cannon or quality likeness. Thousands of posts curated down to a list of the good stuff, so you don't have to filter out the ai slop. Tv mode, ratings, likes, downloads, chat with her (no logging, no cost, no login, no ads), photo/video/gif filters and many other easter eggs on this site!"
     tags: [gallery, images, video, ratings]
   - id: "site-malfoid-duckdns"
-    title: "Malfoid archive (malfoid.duckdns.org)"
+    title: "Malfoid archive (malfoid-archive.com)"
     first_name: ""
     kind: other
     format: other
     creator: "@lightingman117"
-    url: "https://malfoid.duckdns.org/"
-    also: ["https://x.com/lightingman117"]
+    url: "https://malfoid-archive.com/"
+    also: ["https://malfoid.duckdns.org/", "https://x.com/lightingman117"]
     language: "English"
     added: 2026-11-16
     summary: "A read-only file archive that indexes and keeps copies of Malfoid content, in folders for archive.org copies, music, series and stories."
