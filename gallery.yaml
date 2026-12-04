@@ -517,7 +517,7 @@ entries:
     input: "input/2026-11-06-advent-04.yaml"
     image: "images/2026-11-06-advent-04.jpg"
     planned: 2026-12-04
-    posted:
+    posted: {date: 2026-12-04, x: "https://x.com/rhedak1/status/2128616743623114800"}
   - id: "2026-11-06-advent-05"
     title: "Advent day 5: gingerbread kitchen"
     created: 2026-11-06
@@ -699,7 +699,7 @@ entries:
     input: "input/2026-12-01-31days-04.yaml"
     image: "images/2026-12-01-31days-04.jpg"
     planned: 2026-12-04
-    posted:
+    posted: {date: 2026-12-04, x: "https://x.com/rhedak1/status/2128665321456443514"}
   - id: "2026-12-01-31days-05"
     title: "Day 5: Holiday drinks at the cafe"
     created: 2026-12-01
