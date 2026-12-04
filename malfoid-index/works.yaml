@@ -1712,6 +1712,8 @@ works:
       - {url: "https://www.youtube.com/watch?v=ECBT9lxDR3k", label: "It's Not a Date (It's a Rematch)", also: ["https://malfoid.duckdns.org/music/zandran2/2026-11-29%20It%27s%20Not%20a%20Date%20%28It%27s%20a%20Rematch%29.mp4"]}
       - {url: "https://www.youtube.com/watch?v=8J7QRUbwKx0", label: "That's My Boy", also: ["https://malfoid.duckdns.org/music/zandran2/2026-11-30%20That%27s%20My%20Boy.mp4"]}
       - {url: "https://www.youtube.com/watch?v=K5pBwk-KKdM", label: "Through the Door", also: ["https://malfoid.duckdns.org/music/zandran2/2026-11-30%20Through%20the%20Door.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=Do7Ilf4cdeU", label: "Keep Your Head Down"}
+      - {url: "https://www.youtube.com/watch?v=IiesERbi-Yw", label: "Let the Fire Choose"}
     tags: [music, video, x, youtube]
   - id: "video-foyege-malfoy-story"
     thumb: "https://i.ytimg.com/vi/Waim1H0GR_A/hqdefault.jpg"
@@ -2123,6 +2125,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=SpcDfOwscpc", label: "Malfoid - Ronsy", also: ["https://malfoid.duckdns.org/video/UnstableG3n/2026-11-20%20Malfoid%20-%20Ronsy.mp4"]}
       - {url: "https://www.youtube.com/watch?v=cDpENTgNf5w", label: "Malfoid - Pansy's Patronus", also: ["https://malfoid.duckdns.org/video/UnstableG3n/2026-12-01%20Malfoid%20-%20Pansy%27s%20Patronus.mp4"]}
       - {url: "https://www.youtube.com/watch?v=Y2fTYAsy_jM", label: "Malfoid - Yule ball"}
+      - {url: "https://www.youtube.com/watch?v=5To7lZMkUdI", label: "Malfoid - Doom"}
     tags: [video, ai-generated, x, youtube]
   - id: "creator-crimsonaigc"
     title: "Crimsonaigc"
@@ -4084,6 +4087,8 @@ works:
       - {url: "https://www.youtube.com/watch?v=TS-XfuEgNHg", label: "\"This tea is a crime.\" Malfoy | The Quibbler Extra #malfoy #malfoid", also: ["https://malfoid.duckdns.org/video/Karma%20Moe%20-%20%E8%87%AA%E6%A5%AD%E8%87%AA%E8%90%8C%20%28zerozakiyamo%29/2026-12-01%20%EF%BC%82This%20tea%20is%20a%20crime.%EF%BC%82%20Malfoy%20%EF%BD%9C%20The%20Quibbler%20Extra%20%23malfoy%20%23malfoid.mp4"]}
       - {url: "https://www.youtube.com/watch?v=RaDp7ZHUevo", label: "When Malfoy is a Girl: Snape's Potions Class, Pepperup in 5 Steps (English Dub) | Mind the Step 01"}
       - {url: "https://www.youtube.com/watch?v=F-VEHyWrLtM", label: "Malfoy Won't Be Honest: The Eagle Owl on Loan (English Dub) | Luna's Creature Files"}
+      - {url: "https://www.youtube.com/watch?v=zwvaz8Bdw8c", label: "She Skipped the Waiting Part of the Bow | Malfoy Won't Be Honest Ep.34"}
+      - {url: "https://www.youtube.com/watch?v=uVZUPdQh4tQ", label: "When Malfoy is a Girl: The Squid Petition (English Dub) | The Quibbler Extra"}
     items:
       - title: "TS Malfoy: neat right to the knot (AI art)"
         url: "https://x.com/zerozakiyamo/status/2125892829444784418"
@@ -4550,6 +4555,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=pM2fkcGKGtE", label: "Malfoid: \"Potter merch is worth at least $67,000.\"", also: ["https://malfoid.duckdns.org/video/CatG%20%28%EC%BA%A3%EC%A5%90%29/2026-11-18%20Malfoid%EF%BC%9A%20%EF%BC%82Potter%20merch%20is%20worth%20at%20least%20%2467%2C000.%EF%BC%82.mp4"]}
       - {url: "https://malfoid.duckdns.org/video/CatG%20%28%EC%BA%A3%EC%A5%90%29/2026-11-17%20%5BMalfoid%5D%20The%20Philosopher%E2%80%99s%20Stone%20MV.mp4", label: "[Malfoid] The Philosopher’s Stone MV", also: ["ignored: https://www.youtube.com/watch?v=4r2vSaY6Zk0"]}
       - {url: "https://x.com/CatG5835/status/2126905864246468983", label: "Malfoid Side Story | Selling Potter Merch: Final Episode", also: ["https://malfoid.duckdns.org/video/CatG%20%28%EC%BA%A3%EC%A5%90%29/2026-11-29%20Malfoid%20Side%20Story%20%EF%BD%9C%20Selling%20Potter%20Merch%EF%BC%9A%20Final%20Episode.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=dLsqDn2qYck", label: "Malfoid: Date Episode Teaser"}
     tags: [animation, video, youtube, x]
   - id: "game-night-of-the-zomfoids"
     title: "Night of the Zomfoids"
@@ -5103,6 +5109,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=MVrk3ar2Wik", label: "Female Draco Malfoy Attacked Harry… Against Her Will", also: ["https://malfoid.duckdns.org/video/emma_studio99/2026-10-31%20Female%20Draco%20Malfoy%20Attacked%20Harry%E2%80%A6%20Against%20Her%20Will.mp4"]}
       - {url: "https://www.youtube.com/watch?v=80LUBaYsMco", label: "Female Draco Malfoy Can't Let Go", also: ["https://malfoid.duckdns.org/video/emma_studio99/2026-10-27%20Female%20Draco%20Malfoy%20Can%27t%20Let%20Go.mp4"]}
       - {url: "https://www.youtube.com/watch?v=F71Y1t6jhSQ", label: "What If Draco Malfoy Were a Girl? | SHUT UP, POTTER! EP01–05 (Full Compilation)", also: ["https://malfoid.duckdns.org/video/emma_studio99/2026-11-18%20What%20If%20Draco%20Malfoy%20Were%20a%20Girl%EF%BC%9F%20%EF%BD%9C%20SHUT%20UP%2C%20POTTER%21%20EP01%E2%80%9305%20%28Full%20Compilation%29.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=PO6jcJX7DK0", label: "A Malfoy Never Bows Or Does She? | EP09"}
   - id: "creator-gasia112"
     title: "GaSIA"
     first_name: ""
@@ -6490,6 +6497,7 @@ works:
       - {url: "https://www.youtube.com/shorts/QN8a7x2JhXk", label: "Short: Luna exposes Malfoy's secret crush", also: ["https://malfoid.duckdns.org/video/PlotFlipStudios-t9e/2026-10-24%20Short%EF%BC%9A%20Luna%20exposes%20Malfoy%27s%20secret%20crush.mp4"]}
       - {url: "https://www.youtube.com/shorts/zbus6j2vU5c", label: "I Made an Anime Opening for Harry Potter, but Malfoy is a girl!? (Short)", also: ["https://malfoid.duckdns.org/video/PlotFlipStudios-t9e/2026-10-28%20I%20Made%20an%20Anime%20Opening%20for%20Harry%20Potter%2C%20but%20Malfoy%20is%20a%20girl%21%EF%BC%9F%20%28Short%29.mp4"]}
       - {url: "https://www.youtube.com/watch?v=icXz3IyQZZM", label: "【My Slytherin Rival Is a Girl?!】A Quidditch SHOWDOWN Between Malfoy and Ginny!", also: ["https://malfoid.duckdns.org/video/PlotFlipStudios-t9e/2026-11-19%20%E3%80%90My%20Slytherin%20Rival%20Is%20a%20Girl%EF%BC%9F%21%E3%80%91A%20Quidditch%20SHOWDOWN%20Between%20Malfoy%20and%20Ginny%21.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=6ojTewdP2U0", label: "【My Slytherin Rival Is a Girl?!】The Christmas That Changed Malfoy"}
     tags: [video, anime, youtube]
   - id: "comic-webtoon-hogwarts-reset-draconia"
     title: "Hogwarts Reset: The Draconia Malfoid Anomaly"
@@ -6624,6 +6632,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=q9dAGV2h-AU", label: "Harry Potter Asks Female Draco Malfoy to Dance 💚⚡ | Hogwarts Romance | EP 1", also: ["https://malfoid.duckdns.org/video/AICutieverse/2026-10-28%20Harry%20Potter%20Asks%20Female%20Draco%20Malfoy%20to%20Dance%20%F0%9F%92%9A%E2%9A%A1%20%EF%BD%9C%20Hogwarts%20Romance%20%EF%BD%9C%20EP%201.mp4"]}
       - {url: "https://www.youtube.com/watch?v=vNvo_r16ubg", label: "Dobby Is Free… and the Malfoys Can't Even Cook 😂🔥 | Harry Potter #Shorts", also: ["https://malfoid.duckdns.org/video/AICutieverse%20%28AICutieverseTV%29/2026-11-03%20Dobby%20Is%20Free%E2%80%A6%20and%20the%20Malfoys%20Can%27t%20Even%20Cook%20%F0%9F%98%82%F0%9F%94%A5%20%EF%BD%9C%20Harry%20Potter%20%23Shorts.mp4"]}
       - {url: "https://www.youtube.com/watch?v=2Kvr_0AX-jo", label: "Lady Malfoy Meets Harry Potter… and Leaves a Kiss Mark?! 😳💋 | Female Draco Malfoy"}
+      - {url: "https://www.youtube.com/watch?v=RTLZ0QZ2jAI", label: "Lady Malfoy in a MAID OUTFIT?! 😳💚 | Female Draco Malfoy × Harry Potter"}
     tags: [video, archive]
   - id: "creator-ma-ao3reader-z2r"
     title: "AO3 Reader"
@@ -7932,6 +7941,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/Oswald%20Silverton/", "https://topovn.github.io/malfoid-artwork-archive/?artist=OswaldSilverton#gallery"]
     added: 2026-11-20
     summary: "Malfoid videos by Oswald Silverton, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=A5HdNH54cbM", label: "Malfoid's life lessons"}
     tags: [video, archive]
   - id: "creator-ma-uc0jtk3r-zsixhfym51dp-lq"
     title: "Otaku Apocalypse - Topic"
@@ -8184,6 +8195,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=BsK7aEGWnA0", label: "POV: Draconia Sentenced to Live as a Muggle | Malfoid AU", also: ["https://malfoid.duckdns.org/video/ReelSerye/2026-11-18%20POV%EF%BC%9A%20Draconia%20Sentenced%20to%20Live%20as%20a%20Muggle%20%EF%BD%9C%20Malfoid%20AU.mp4"]}
       - {url: "https://www.youtube.com/watch?v=mlj7u4qLhZM", label: "Living in a Non Magical World | Malfoid Day 1 AU", also: ["https://malfoid.duckdns.org/video/ReelSerye/2026-11-21%20Living%20in%20a%20Non%20Magical%20World%20%EF%BD%9C%20Malfoid%20Day%201%20AU.mp4"]}
       - {url: "https://www.youtube.com/watch?v=17jgOeXfPg0", label: "Malfoid vs Chores, Rain & a Goose | First Person POV | AU Part 3 Living in a Non Magical World", also: ["https://malfoid.duckdns.org/video/ReelSerye/2026-11-24%20Malfoid%20vs%20Chores%2C%20Rain%20%26%20a%20Goose%20%EF%BD%9C%20First%20Person%20POV%20%EF%BD%9C%20AU%20Part%203%20Living%20in%20a%20Non%20Magical%20World.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=LdZJpJkYO9o", label: "Inviting Draconia for Christmas | Spending Christmas with Malfoid (AU) Part I"}
     tags: [video, archive]
   - id: "creator-ma-rezeisalive"
     title: "Reze is Alive"
@@ -10185,6 +10197,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=xZtZl9I59fs", label: "EP4: Malfoy Spies on Potter", also: ["https://malfoid.duckdns.org/video/Matiel_AI/2026-11-16%20EP4%EF%BC%9A%20Malfoy%20Spies%20on%20Potter.mp4"]}
       - {url: "https://www.youtube.com/watch?v=R378bPdhtZg", label: "EP5: Malfoy Avoids Potter", also: ["https://malfoid.duckdns.org/video/Matiel_AI/2026-11-22%20EP5%EF%BC%9A%20Malfoy%20Avoids%20Potter.mp4"]}
       - {url: "https://www.youtube.com/watch?v=ee8RrslcO3A", label: "EP6: Potter Apologizes to Malfoy", also: ["https://malfoid.duckdns.org/video/Matiel_AI/2026-11-23%20EP6%EF%BC%9A%20Potter%20Apologizes%20to%20Malfoy.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=QgnmOyz_cl0", label: "Malfoy and Potter Arrive at the Yule Ball | Malfoid AI Fan Film EP9"}
     tags: [creator, video, youtube]
   - id: "artist-khyleri"
     title: "khyleri"
@@ -36456,6 +36469,7 @@ works:
     summary: "Original AI-made Malfoid series, starting with Draconia and Harry in EP.01."
     videos:
       - {url: "https://www.youtube.com/watch?v=nVrNbW2ai4A", label: "Malfoid | I Didn't Want This, Potter ❤️ | Draconia x Harry | EP.01", also: ["https://malfoid.duckdns.org/video/Sleepy%20Head%20%28SleepyHeadRead%29/2026-11-25%20Malfoid%20%EF%BD%9C%20I%20Didn%27t%20Want%20This%2C%20Potter%20%E2%9D%A4%EF%B8%8F%20%EF%BD%9C%20Draconia%20x%20Harry%20%EF%BD%9C%20EP.01.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=y9X0rofsq4k", label: "Draconia Malfoy | Well, That's Quick Progress 🐶 | Prefect Draconia EP.03"}
     tags: [video, youtube, ai, series]
   - id: "creator-deadspella"
     title: "DeadSpell"
@@ -37130,6 +37144,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=pIKQcEPQ6DA", label: "Draconia Malfoid She's watching Harry sleep.", also: ["https://malfoid.duckdns.org/video/azulrecap%20%28repth-recap%29/2026-11-22%20Draconia%20Malfoid%20She%27s%20watching%20Harry%20sleep.mp4"]}
       - {url: "https://www.youtube.com/watch?v=ol-K8r3iHDg", label: "Draconia Malfoid Moments with Harry", also: ["https://malfoid.duckdns.org/video/azulrecap%20%28repth-recap%29/2026-11-23%20Draconia%20Malfoid%20Moments%20with%20Harry.mp4"]}
       - {url: "https://www.youtube.com/watch?v=b9czhPLPZag", label: "Draconia Malfoid Come sleep a little longer, Harry.", also: ["https://malfoid.duckdns.org/video/azulrecap%20%28repth-recap%29/2026-11-24%20Draconia%20Malfoid%20Come%20sleep%20a%20little%20longer%2C%20Harry.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=X1Ht8-hzNbA", label: "Draconia Malfoid and Vivian Two personalities that are difficult for Harry to understand."}
     tags: [video, youtube, ai]
   - id: "creator-apoteker-anita"
     title: "Apoteker Anita"
@@ -37143,6 +37158,7 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=t1pwOGSgObs", label: "They Met Again at Platform 9¾ … Neither Said a Word - Draconia Malfoid and Her backstreet boyfriend.", also: ["https://malfoid.duckdns.org/video/Apoteker%20Anita/2026-11-30%20They%20Met%20Again%20at%20Platform%209%C2%BE%20%E2%80%A6%20Neither%20Said%20a%20Word%20-%20Draconia%20Malfoid%20and%20Her%20backstreet%20boyfriend.mp4"]}
       - {url: "https://www.youtube.com/watch?v=kOr_PPHaC4U", label: "Ep. 4 - Miss Malfoy, Hagrid, and mr. Potter - Draconia Malfoid & the secret boyfriend, Harry Potter"}
+      - {url: "https://www.youtube.com/watch?v=fyNefKJx9SM", label: "Ep.5 - Late Night Confessions in the Slytherin Dormitory 🐍 | Draconia Malfoy - Miss Malfoid & Secret"}
     tags: [video, youtube, ai]
   - id: "creator-the-ai-gen-lab"
     title: "The AI Gen Lab"
@@ -38144,6 +38160,17 @@ works:
       - {url: "https://www.youtube.com/watch?v=Eclzt0VIbBo", label: "Draconia Malfoid & Michael (DraconiaPool)", also: ["https://malfoid.duckdns.org/video/draconiapool/2026-11-27%20Draconia%20Malfoid%20%26%20Michael%20%28DraconiaPool%29.mp4"]}
       - {url: "https://www.youtube.com/watch?v=MEonGyeLuvI", label: "*music only* Draconia Malfoid - Where the Emerald Rises 'For Lily' (DraconiaPool)", also: ["https://malfoid.duckdns.org/music/draconiapool/2026-11-28%20%EF%BC%8Amusic%20only%EF%BC%8A%20Draconia%20Malfoid%20-%20Where%20the%20Emerald%20Rises%20%27For%20Lily%27%20%28DraconiaPool%29.mp4"]}
       - {url: "https://www.youtube.com/watch?v=seb-nHPo5c8", label: "*music only* Draconia Malfoid - Footsteps in the Hallway (DraconiaPool)", also: ["https://malfoid.duckdns.org/music/draconiapool/2026-11-28%20%EF%BC%8Amusic%20only%EF%BC%8A%20Draconia%20Malfoid%20-%20Footsteps%20in%20the%20Hallway%20%28DraconiaPool%29.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=Tn-aYpZTsNQ", label: "*music only* Draconia Malfoid - Harry Potter Is Mine (DraconiaPool)"}
+      - {url: "https://www.youtube.com/watch?v=87-L702mqVo", label: "*music only* Draconia Malfoid - Obviously (DraconiaPool)"}
+      - {url: "https://www.youtube.com/watch?v=yerdIi8VFUM", label: "*music only* Draconia Malfoid - Yeah, I'm Draconia And I Do Country"}
+      - {url: "https://www.youtube.com/watch?v=DFJ3xmdSiE8", label: "*music only* Draconia Malfoid - Slytherin And Gryffindor (DraconiaPool)"}
+      - {url: "https://www.youtube.com/watch?v=URkHaDzs9Tk", label: "*music only* Draconia Malfoid - Eyes On Me, Heart On Potter (DraconiaPool)"}
+      - {url: "https://www.youtube.com/watch?v=wIsq93Ljz2c", label: "*music only* Draconia Malfoid - Silver Serpent On My Pickup (DraconiaPool)"}
+      - {url: "https://www.youtube.com/watch?v=wbFEo-PeYaA", label: "*music only* Draconia Malfoid - Tailgate Toast For Jason (DraconiaPool)"}
+      - {url: "https://www.youtube.com/watch?v=zTry5Y5o4Kg", label: "*music only* Draconia Malfoid - Chaos In Greasepaint (DraconiaPool) *Tribute To Heath Ledger*"}
+      - {url: "https://www.youtube.com/watch?v=BQ8LYlJXyCg", label: "*music only* Draconia Malfoid - Two Seats, One Crown (DraconiaPool)"}
+      - {url: "https://www.youtube.com/watch?v=Sy430Y7vQWw", label: "*music only* Draconia Malfoid - Windows Down, Grin On (DraconiaPool)"}
+      - {url: "https://www.youtube.com/watch?v=BMjVhEEBxYs", label: "*music only* Draconia Malfoid - This One's For You (DraconiaPool)"}
     tags: [video, youtube]
   - id: "creator-nyalexis-lestrange"
     title: "Nyalexis_LeStrange"
@@ -38182,6 +38209,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=2uRCVKs_dpM", label: "💚It Won't Stop Remembering | lilmovieperp's Malfoid A Brief History of Magical Indiscretions(Part 2)", also: ["https://malfoid.duckdns.org/video/Nyalexis%20%28Nyalexis_LeStrange%29/2026-11-18%20%F0%9F%92%9AIt%20Won%27t%20Stop%20Remembering%20%EF%BD%9C%20lilmovieperp%27s%20Malfoid%20A%20Brief%20History%20of%20Magical%20Indiscretions%28Part%202%29.mp4"]}
       - {url: "https://www.youtube.com/watch?v=NosqPb2BdM0", label: "Who's Wand Was That? #malfoid #lilmovieperp #Nyalexis #draconia #Wyvera", also: ["https://malfoid.duckdns.org/video/Nyalexis%20%28Nyalexis_LeStrange%29/2026-11-21%20Who%27s%20Wand%20Was%20That%EF%BC%9F%20%23malfoid%20%23lilmovieperp%20%23Nyalexis%20%23draconia%20%23Wyvera.mp4"]}
       - {url: "https://www.youtube.com/watch?v=vEw1QW8BRX0", label: "💚She Now Yearns instead. What is Grief, if not Love Persevering | lilmovieperp's Malfoid(Prologue 5)", also: ["https://malfoid.duckdns.org/video/Nyalexis%20%28Nyalexis_LeStrange%29/2026-11-22%20%F0%9F%92%9AShe%20Now%20Yearns%20instead.%20What%20is%20Grief%2C%20if%20not%20Love%20Persevering%20%EF%BD%9C%20lilmovieperp%27s%20Malfoid%28Prologue%205%29.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=RDYgRcZCO2Y", label: "When She Saw Harry with Ginny #Draconia #Mal #Malfoid #Nyalexis #Wyvera #harrypotter"}
     tags: [video, youtube]
   - id: "creator-dancing-malfoid"
     title: "Dancing Malfoid"
