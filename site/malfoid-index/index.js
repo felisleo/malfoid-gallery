@@ -321,7 +321,7 @@
     if (host === "youtube.com" || host === "youtu.be") return "YouTube";
     if (host === "rumble.com") return "Rumble";
     if (host === "drive.google.com") return "Google Drive";
-    if (host === "malfoid.duckdns.org") return "M.A.";
+    if (host === "malfoid.duckdns.org" || host === "malfoid-archive.com") return "M.A.";
     if (host === "rhedak.github.io" && /^\/rhedak-bio(\/|$)/.test(new URL(href).pathname)) return "bio";
     if (host === "bilibili.com") return "bilibili";
     var names = { "ko-fi.com": "Ko-fi", "linktr.ee": "Linktree", "tiktok.com": "TikTok", "instagram.com": "Instagram",
