@@ -40949,3 +40949,79 @@ works:
     added: 2026-12-03
     summary: "Malfoid video on YouTube by SpellVerse."
     tags: [video, youtube]
+  - id: "creator-aightcrunsh"
+    title: "AightCrunsh"
+    first_name: ""
+    kind: [creator, music, video]
+    creator: "AightCrunsh"
+    url: "https://www.youtube.com/channel/UCmGY9Sf7ciqa9o5ACjLUiWg"
+    language: "English"
+    added: 2026-12-04
+    summary: "Malfoid music and songs on YouTube by AightCrunsh (two tracks so far)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=a1CjRDTLdVU", label: "🐍🎸 Po-Po-Pottah! (Only Pottah)"}
+      - {url: "https://www.youtube.com/watch?v=_KwUUSiy6dk", label: "MY RAVEN, MY BADGER | FONDers — Track 03 | Malfoid"}
+    tags: [music, video, youtube]
+  - id: "video-yt-vVGY6BWa92A"
+    title: "MALFOID ANIME: SPELLBOUND – THE DARKNESS WITHIN"
+    kind: video
+    creator: "Deuce Ex Machina"
+    url: "https://www.youtube.com/watch?v=vVGY6BWa92A"
+    language: "English"
+    added: 2026-12-04
+    summary: "Malfoid video on YouTube by Deuce Ex Machina."
+    tags: [video, youtube]
+  - id: "video-yt-XeI-5yo8yIY"
+    title: "The Malfoidichis Ep 1.5 PT. 2: Memories - The Placement Trials"
+    kind: video
+    creator: "Wolfvelthar"
+    url: "https://www.youtube.com/watch?v=XeI-5yo8yIY"
+    language: "English"
+    added: 2026-12-04
+    summary: "Malfoid video on YouTube by Wolfvelthar."
+    tags: [video, youtube]
+  - id: "video-yt-HDjPxJVrL5Y"
+    title: "Episode 2: \"The Duel\" | A Draconia Malfoy Series"
+    kind: video
+    creator: "The Animation Dojo"
+    url: "https://www.youtube.com/watch?v=HDjPxJVrL5Y"
+    language: "English"
+    added: 2026-12-04
+    summary: "Malfoid video on YouTube by The Animation Dojo."
+    tags: [video, youtube]
+  - id: "video-yt-KY-2zvRXeIo"
+    title: "Would You Stay a Little Longer? | Harry Potter & Draconia Malfoy"
+    kind: video
+    creator: "Rui Chen"
+    url: "https://www.youtube.com/watch?v=KY-2zvRXeIo"
+    language: "English"
+    added: 2026-12-04
+    summary: "Malfoid video on YouTube by Rui Chen."
+    tags: [video, youtube]
+  - id: "video-yt-SaWxJva28NU"
+    title: "What If Harry and Malfoid Were Stuck Under One Invisibility Cloak?"
+    kind: video
+    creator: "Scarborne Harry"
+    url: "https://www.youtube.com/watch?v=SaWxJva28NU"
+    language: "English"
+    added: 2026-12-04
+    summary: "Malfoid video on YouTube by Scarborne Harry."
+    tags: [video, youtube]
+  - id: "video-yt-Rcmh6LdqoUc"
+    title: "I don't like you.. Potter - Malfoid Song"
+    kind: video
+    creator: "Eray & AI"
+    url: "https://www.youtube.com/watch?v=Rcmh6LdqoUc"
+    language: "English"
+    added: 2026-12-04
+    summary: "Malfoid video on YouTube by Eray & AI."
+    tags: [video, youtube]
+  - id: "video-yt-33ZE6nHf6IA"
+    title: "Inevitability | Part 5✨ Trailer"
+    kind: video
+    creator: "Aurora Malfoy"
+    url: "https://www.youtube.com/watch?v=33ZE6nHf6IA"
+    language: "English"
+    added: 2026-12-04
+    summary: "Malfoid video on YouTube by Aurora Malfoy."
+    tags: [video, youtube]

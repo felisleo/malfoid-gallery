@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-03",
-  "count": 4172,
+  "latest_added": "2026-12-04",
+  "count": 4180,
   "greylisted_count": 708,
   "works": [
     {
@@ -123481,6 +123481,204 @@
       "language": "English",
       "added": "2026-12-03",
       "summary": "Malfoid video on YouTube by SpellVerse.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-aightcrunsh",
+      "title": "AightCrunsh",
+      "kinds": [
+        "creator",
+        "music",
+        "video"
+      ],
+      "creator": "AightCrunsh",
+      "first_name": "",
+      "url": "https://www.youtube.com/channel/UCmGY9Sf7ciqa9o5ACjLUiWg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-04",
+      "summary": "Malfoid music and songs on YouTube by AightCrunsh (two tracks so far).",
+      "tags": [
+        "music",
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=a1CjRDTLdVU",
+          "label": "🐍🎸 Po-Po-Pottah! (Only Pottah)",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=_KwUUSiy6dk",
+          "label": "MY RAVEN, MY BADGER | FONDers — Track 03 | Malfoid",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-vVGY6BWa92A",
+      "title": "MALFOID ANIME: SPELLBOUND – THE DARKNESS WITHIN",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Deuce Ex Machina",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=vVGY6BWa92A",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-04",
+      "summary": "Malfoid video on YouTube by Deuce Ex Machina.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-XeI-5yo8yIY",
+      "title": "The Malfoidichis Ep 1.5 PT. 2: Memories - The Placement Trials",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Wolfvelthar",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=XeI-5yo8yIY",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-04",
+      "summary": "Malfoid video on YouTube by Wolfvelthar.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-HDjPxJVrL5Y",
+      "title": "Episode 2: \"The Duel\" | A Draconia Malfoy Series",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Animation Dojo",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=HDjPxJVrL5Y",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-04",
+      "summary": "Malfoid video on YouTube by The Animation Dojo.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-KY-2zvRXeIo",
+      "title": "Would You Stay a Little Longer? | Harry Potter & Draconia Malfoy",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Rui Chen",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=KY-2zvRXeIo",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-04",
+      "summary": "Malfoid video on YouTube by Rui Chen.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-SaWxJva28NU",
+      "title": "What If Harry and Malfoid Were Stuck Under One Invisibility Cloak?",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Scarborne Harry",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=SaWxJva28NU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-04",
+      "summary": "Malfoid video on YouTube by Scarborne Harry.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-Rcmh6LdqoUc",
+      "title": "I don't like you.. Potter - Malfoid Song",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Eray & AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=Rcmh6LdqoUc",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-04",
+      "summary": "Malfoid video on YouTube by Eray & AI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-33ZE6nHf6IA",
+      "title": "Inevitability | Part 5✨ Trailer",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Aurora Malfoy",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=33ZE6nHf6IA",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-04",
+      "summary": "Malfoid video on YouTube by Aurora Malfoy.",
       "tags": [
         "video",
         "youtube"
