@@ -21,7 +21,6 @@
 }
 .partners a:hover::after, .partners a:focus-visible::after { opacity: 1; visibility: visible; transform: none; }
 .partners img { width: 16px; height: 16px; border-radius: 3px; }
-.partners .pm { display: inline-grid; place-items: center; flex: none; min-width: 22px; height: 16px; padding: 0 4px; box-sizing: border-box; border-radius: 3px; background: var(--emerald-deep); color: #effff8; font-size: 8.5px; font-weight: 700; line-height: 1; white-space: nowrap; }
 @media (max-width: 640px) {
   .partners { flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 14px; text-align: center; }
   .partners-label { flex-basis: 100%; }
