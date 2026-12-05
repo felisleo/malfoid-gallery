@@ -1666,6 +1666,10 @@ works:
       - {url: "https://www.youtube.com/watch?v=Mm7TBLWSniI", label: "Draconia Malfoy and the Boy Who Said No | Anime Opening 2", also: ["https://malfoid.duckdns.org/video/Nomoontwo/2026-10-17%20Draconia%20Malfoy%20and%20the%20Boy%20Who%20Said%20No%20%EF%BD%9C%20Anime%20Opening%202.mp4"]}
       - {url: "https://www.youtube.com/watch?v=yoZkuSbbSsQ", label: "Draconia | It's Always You | Season 1 Anime Ending", also: ["https://malfoid.duckdns.org/video/Nomoontwo/2026-10-19%20Draconia%20%EF%BD%9C%20It%27s%20Always%20You%20%EF%BD%9C%20Season%201%20Anime%20Ending.mp4"]}
       - {url: "https://www.youtube.com/watch?v=j5l8vNhxvQY", label: "Draconia Season 2 Ending | Eternal Spell | Harry × FemDraco", also: ["https://malfoid.duckdns.org/video/Nomoontwo/2026-10-20%20Draconia%20Season%202%20Ending%20%EF%BD%9C%20Eternal%20Spell%20%EF%BD%9C%20Harry%20%C3%97%20FemDraco.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=lH43fN9vgKc", label: "Draconia Malfoy and the Boy Who Said No | Chapter 2.1b: Head Girl, Obviously | Audiobook"}
+      - {url: "https://www.youtube.com/watch?v=4A-G6hNws0k", label: "Draconia Malfoy and the Boy Who Said No | Chapter 2: The Remembrall | Audiobook"}
+      - {url: "https://www.youtube.com/watch?v=ECXO2xKs_rg", label: "Draconia Malfoy and the Boy Who Said No | Chapter 1.1: The Empty Seat | Audiobook"}
+      - {url: "https://www.youtube.com/watch?v=sLZKMTdhrX0", label: "Draconia Malfoy and the Boy Who Said No | Chapter 1: The Girl Who Was Never Told No | Audiobook"}
     tags: [enemiestolovers, slowburn, romance, wattpad, x, video, youtube]
   - id: "fanfic-the-malfoid-saga"
     thumb: "https://rhedak.github.io/malfoid-gallery/malfoid-index/thumbs/malfoid-saga-girl-who-noticed-him.webp"
