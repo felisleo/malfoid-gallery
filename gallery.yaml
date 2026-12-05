@@ -524,7 +524,7 @@ entries:
     input: "input/2026-11-06-advent-05.yaml"
     image: "images/2026-11-06-advent-05.jpg"
     planned: 2026-12-05
-    posted:
+    posted: {date: 2026-12-05, x: "https://x.com/rhedak1/status/2128980001987109337"}
   - id: "2026-11-06-advent-06"
     title: "Advent day 6: St Nicholas stocking"
     created: 2026-11-06
@@ -706,7 +706,7 @@ entries:
     input: "input/2026-12-01-31days-05.yaml"
     image: "images/2026-12-01-31days-05.jpg"
     planned: 2026-12-05
-    posted:
+    posted: {date: 2026-12-05, x: "https://x.com/rhedak1/status/2129029633530356190"}
   - id: "2026-12-01-31days-06"
     title: "Day 6: Stuffing the stockings"
     created: 2026-12-01
