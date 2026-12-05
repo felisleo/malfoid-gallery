@@ -414,6 +414,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/Anime%20Minutes%20(TheAnimeTheoryy)/"]
     added: 2026-11-20
     summary: "Malfoid videos by Anime Minutes, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=va-w-s99_LQ", label: "Harry And Malfoid Break up after fight | Harry X Malfoid #malfoid"}
     tags: [video, archive]
   # unclear (text)
   - id: "creator-ma-animesiasunbae"
@@ -1176,6 +1178,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/Dancing%20Malfoid%20(MalfoidAI)/"]
     added: 2026-11-20
     summary: "Malfoid videos by Dancing Malfoid, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=fPms4Uf1VxA", label: "She Grabbed Potter's Tie… Big Mistake 😳 | MALFOID × POTTER"}
     tags: [video, archive]
   # unclear (text)
   - id: "creator-ma-dantecomic77"
@@ -1323,6 +1327,7 @@ works:
     summary: "Malfoid videos by Dinodragonbooboo STUDIO, archived on the M.A. (Malfoid Archive)."
     videos:
       - {url: "https://www.youtube.com/watch?v=bBCCo6rP7Hw", label: "Malfoid x Potter: Meet the Parents (feat. Lucius and Narcissa Malfoy)", also: ["https://malfoid.duckdns.org/stories/Dinodragonbooboo%20STUDIO%20%28dinodragonbooboo%29/2026-12-03%20Malfoid%20x%20Potter%EF%BC%9A%20Meet%20the%20Parents%20%28feat.%20Lucius%20and%20Narcissa%20Malfoy%29.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=YGEPcerE-YQ", label: "Malfoid x Potter | The Weight of a Name – Christmas Special 2"}
     tags: [video, archive]
   # unclear (text)
   - id: "creator-ma-dir-e9-87-91-e6-96-87-e7-80-9aatlas"
@@ -2099,6 +2104,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/JJABNAL/"]
     added: 2026-11-20
     summary: "Malfoid videos by JJABNAL, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=mRMqhJSAhWU", label: "The Malfoy — EP8 | Come a bit closer to me | A story that never was"}
     tags: [video, archive]
   # unclear (text)
   - id: "creator-ma-jkcotakunation"
@@ -3332,6 +3339,7 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=KVUJmLsBPzI", label: "Malfoid Discovers Ginny Is A Weasley!", also: ["https://malfoid.duckdns.org/video/Nox%20Comic%20%28NoxComic01%29/2026-12-03%20Malfoid%20Discovers%20Ginny%20Is%20A%20Weasley%21.mp4"]}
       - {url: "https://www.youtube.com/watch?v=MBrZeYmk9jI", label: "Harry Potter Saves Malfoid With Unmatched Rizz!", also: ["https://malfoid.duckdns.org/video/Nox%20Comic%20%28NoxComic01%29/2026-12-03%20Harry%20Potter%20Saves%20Malfoid%20With%20Unmatched%20Rizz%21.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=UXt3Rq-jTpc", label: "He Defeated Voldemort, Yet a Toddler Is Ending Him!"}
     tags: [video, archive]
   # other (text)
   - id: "creator-ma-noxvoice-ru"
@@ -3610,6 +3618,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/PumkinSnatch/"]
     added: 2026-11-20
     summary: "Malfoid videos by PumkinSnatch, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=p2KUifJkolA", label: "Potter Still Doesn't Know! | Episode 1"}
     tags: [video, archive]
   # unclear (text)
   - id: "creator-ma-quirkleheart"
@@ -4599,6 +4609,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/ThePotterFiles%20(ThePotterFiless)/"]
     added: 2026-11-20
     summary: "Malfoid videos by     ThePotterFiles, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=4uRrrv-bP3s", label: "Malfoid Accidentally Drank Harry's Love Potion"}
     tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-the-ericking-tv-live"
@@ -5923,6 +5935,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/nikke-dxj/"]
     added: 2026-11-20
     summary: "Malfoid videos by nikke-dxj, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=tp1-nlqdHgM", label: "\"This time, you won't have to wait ten years.\" (Malfoid & Harry)"}
     tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-paquim"
@@ -6121,6 +6135,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/yiqing_ling%20(lyq017)/"]
     added: 2026-11-20
     summary: "Malfoid videos by yiqing_ling, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=9vfEDXF8vvk", label: "S2 丨 Part 2     Undercurrent"}
     tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-zaixea"
