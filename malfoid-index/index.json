@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-05",
-  "count": 4212,
+  "count": 4211,
   "greylisted_count": 708,
   "works": [
     {
@@ -4063,7 +4063,10 @@
       "creator": "PeterC (nomoontwo)",
       "first_name": "Draconia",
       "url": "https://www.wattpad.com/story/416789252-draconia-malfoy-and-the-boy-who-said-no",
-      "also": [],
+      "also": [
+        "https://x.com/nomoontwo_",
+        "https://www.youtube.com/channel/UCf4VIx65p7T9GPZHeI0haWQ"
+      ],
       "language": "English",
       "added": "2026-11-09",
       "summary": "Draconia Malfoy has been raised to expect the best of everything, and Harry Potter turns down her offer. A slow-burn enemies-to-lovers story on Wattpad.",
@@ -4071,11 +4074,43 @@
         "enemiestolovers",
         "slowburn",
         "romance",
-        "wattpad"
+        "wattpad",
+        "x",
+        "video",
+        "youtube"
       ],
       "length": "novel",
       "format": "other",
-      "videos": [],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=l9B_DX--5qc",
+          "label": "Draconia Malfoy and the Boy Who Said No | Anime Opening",
+          "also": [
+            "https://malfoid.duckdns.org/video/Nomoontwo/2026-10-16%20Draconia%20Malfoy%20and%20the%20Boy%20Who%20Said%20No%20%EF%BD%9C%20Anime%20Opening.mp4"
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Mm7TBLWSniI",
+          "label": "Draconia Malfoy and the Boy Who Said No | Anime Opening 2",
+          "also": [
+            "https://malfoid.duckdns.org/video/Nomoontwo/2026-10-17%20Draconia%20Malfoy%20and%20the%20Boy%20Who%20Said%20No%20%EF%BD%9C%20Anime%20Opening%202.mp4"
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yoZkuSbbSsQ",
+          "label": "Draconia | It's Always You | Season 1 Anime Ending",
+          "also": [
+            "https://malfoid.duckdns.org/video/Nomoontwo/2026-10-19%20Draconia%20%EF%BD%9C%20It%27s%20Always%20You%20%EF%BD%9C%20Season%201%20Anime%20Ending.mp4"
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=j5l8vNhxvQY",
+          "label": "Draconia Season 2 Ending | Eternal Spell | Harry × FemDraco",
+          "also": [
+            "https://malfoid.duckdns.org/video/Nomoontwo/2026-10-20%20Draconia%20Season%202%20Ending%20%EF%BD%9C%20Eternal%20Spell%20%EF%BD%9C%20Harry%20%C3%97%20FemDraco.mp4"
+          ]
+        }
+      ],
       "items": [],
       "greylisted": false
     },
@@ -106556,66 +106591,6 @@
       "length": "novel",
       "format": "other",
       "videos": [],
-      "items": [],
-      "greylisted": false
-    },
-    {
-      "id": "creator-nomoontwo",
-      "title": "PeterC",
-      "kinds": [
-        "creator",
-        "fanfic",
-        "video"
-      ],
-      "creator": "PeterC (@nomoontwo_)",
-      "first_name": "Draconia",
-      "url": "https://x.com/nomoontwo_",
-      "also": [
-        "https://www.wattpad.com/story/416789252-draconia-malfoy-and-the-boy-who-said-no",
-        "https://www.youtube.com/channel/UCf4VIx65p7T9GPZHeI0haWQ"
-      ],
-      "language": "English",
-      "added": "2026-11-26",
-      "summary": "Writes Malfoid fanfic on Wattpad, including Draconia Malfoy and the Boy Who Said No, posts Malfoid content on X, and makes Draconia anime openings and endings on YouTube.",
-      "tags": [
-        "fanfic",
-        "wattpad",
-        "x",
-        "video",
-        "youtube"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [
-        {
-          "url": "https://www.youtube.com/watch?v=l9B_DX--5qc",
-          "label": "Draconia Malfoy and the Boy Who Said No | Anime Opening",
-          "also": [
-            "https://malfoid.duckdns.org/video/Nomoontwo/2026-10-16%20Draconia%20Malfoy%20and%20the%20Boy%20Who%20Said%20No%20%EF%BD%9C%20Anime%20Opening.mp4"
-          ]
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=Mm7TBLWSniI",
-          "label": "Draconia Malfoy and the Boy Who Said No | Anime Opening 2",
-          "also": [
-            "https://malfoid.duckdns.org/video/Nomoontwo/2026-10-17%20Draconia%20Malfoy%20and%20the%20Boy%20Who%20Said%20No%20%EF%BD%9C%20Anime%20Opening%202.mp4"
-          ]
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=yoZkuSbbSsQ",
-          "label": "Draconia | It's Always You | Season 1 Anime Ending",
-          "also": [
-            "https://malfoid.duckdns.org/video/Nomoontwo/2026-10-19%20Draconia%20%EF%BD%9C%20It%27s%20Always%20You%20%EF%BD%9C%20Season%201%20Anime%20Ending.mp4"
-          ]
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=j5l8vNhxvQY",
-          "label": "Draconia Season 2 Ending | Eternal Spell | Harry × FemDraco",
-          "also": [
-            "https://malfoid.duckdns.org/video/Nomoontwo/2026-10-20%20Draconia%20Season%202%20Ending%20%EF%BD%9C%20Eternal%20Spell%20%EF%BD%9C%20Harry%20%C3%97%20FemDraco.mp4"
-          ]
-        }
-      ],
       "items": [],
       "greylisted": false
     },

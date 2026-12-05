@@ -26,6 +26,12 @@
       "platform": "youtube",
       "handle": "maelle_gold",
       "reason": "Reuploads other creators' videos (J.A. Vázquez's Harry Potter AU and Galakushi's series)"
+    },
+    {
+      "platform": "youtube",
+      "handle": "soulleetv",
+      "reason": "Reuploads nomoontwo's fanfic chapters without credit (the channel has no work of its own)",
+      "evidence": "https://www.youtube.com/@SoulLeeTV"
     }
   ],
   "domains": [
