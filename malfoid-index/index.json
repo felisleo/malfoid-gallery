@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-05",
-  "count": 4211,
+  "latest_added": "2026-12-06",
+  "count": 4240,
   "greylisted_count": 708,
   "works": [
     {
@@ -4729,6 +4729,11 @@
             "https://x.com/adayasmr/status/2124272684490174924",
             "https://malfoid.duckdns.org/video/Lumos%20Lumos%20%28ADayASMR%29/2026-11-21%20Lumos%20Lumos%20Anime%20%28ft.%20Cantis%20Cantis%29%20%5BOfficial%20Music%20Video%5D.mp4"
           ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=2kkAbCir_XQ",
+          "label": "Lumos Lumos Multiverse 2 (ft. Ding Ding) [Music Video]",
+          "also": []
         }
       ],
       "items": [],
@@ -108159,7 +108164,13 @@
       ],
       "length": "unknown",
       "format": "other",
-      "videos": [],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=noN4gXl07LI",
+          "label": "Last dance - By Yuuki",
+          "also": []
+        }
+      ],
       "items": [
         {
           "title": "Would you accept a dance with her? (AI picture)",
@@ -124673,6 +124684,673 @@
       "language": "English",
       "added": "2026-12-05",
       "summary": "Malfoid video on YouTube by Draconia Malfoy.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-jUeFNtOcarw",
+      "title": "Malfoid: A Matter of Personal Security",
+      "kinds": [
+        "video"
+      ],
+      "creator": "LiLMoviePerp",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=jUeFNtOcarw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by LiLMoviePerp.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-i_uR8q8Chrg",
+      "title": "Draconia Malfoid: The Last Silver Light | Chapter 2 | 4K Epic Dark Fantasy | Seedance AI Short Film",
+      "kinds": [
+        "video"
+      ],
+      "creator": "A3Film",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=i_uR8q8Chrg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by A3Film.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-M9C5zKhOwmk",
+      "title": "Date with My Enemy | Harry Potter & Draconia (Malfoid)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Hidden Chapter",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=M9C5zKhOwmk",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by Hidden Chapter.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-7TxJs9h_f7o",
+      "title": "Part 4 - Lumos in the Dark (Be My Light) - Draconia Series",
+      "kinds": [
+        "video"
+      ],
+      "creator": "LouieVerse",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=7TxJs9h_f7o",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by LouieVerse.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-VaW6vRModKs",
+      "title": "MALFOID — THE CHRISTMAS PROMISE 🎄✨",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Fz",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=VaW6vRModKs",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by Fz.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-D7lpDwhhfvA",
+      "title": "MALFOID - The Ghost Who Knows Too Much 👻Two rivals. One nosy ghost.",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Fz",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=D7lpDwhhfvA",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by Fz.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-QtC7Jk1VzaM",
+      "title": "You Caught Me, Potter | Draconia Malfoid | Foyege Inspired Broom Fall Music",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Olivia Norwood Music",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=QtC7Jk1VzaM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by Olivia Norwood Music.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-IuCCbwiPqGY",
+      "title": "What If Draco Malfoy Was a Girl? 🔴 Live Drawing",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Michael DeNicola",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=IuCCbwiPqGY",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by Michael DeNicola.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-uC5JKvfGMxk",
+      "title": "BE SEEING YOU | An Original Cinematic Music Video | MV | Malfoid",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Glenn CH",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=uC5JKvfGMxk",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by Glenn CH.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-6Lg2l9URNV8",
+      "title": "Malfoid-Zedd-Clarity Acoustic",
+      "kinds": [
+        "video"
+      ],
+      "creator": "110CaloriesHaHa",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=6Lg2l9URNV8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by 110CaloriesHaHa.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-FscfOn9cUC8",
+      "title": "A FAIR LIKENESS | Full Malfoid Animated Movie (Draconia Malfoy x Harry Potter)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Castmanor",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=FscfOn9cUC8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by Castmanor.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-TDf0dg-9Dzo",
+      "title": "MARRY ME, POTTER | Full Malfoid Animated Movie (Draconia Malfoy x Harry Potter)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Castmanor",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=TDf0dg-9Dzo",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by Castmanor.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-5c9Ap1zov4I",
+      "title": "Draconia Malfoy | Episode 1: Philosopher's Stone | Part 1",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Denefit_RobZ",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=5c9Ap1zov4I",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by Denefit_RobZ.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-t_A9JvQExqg",
+      "title": "Harry x Dracona: The Snowball Fight | Harry Malfoid Saga",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Harry Legacy",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=t_A9JvQExqg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by Harry Legacy.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-Gao39sUCjxk",
+      "title": "TEIFF EP 4 [2/2] - One Kiss, Two Secret | Harry × Draconia Malfoy",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Hidden Potter",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=Gao39sUCjxk",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by Hidden Potter.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-OeBV1u00Gk8",
+      "title": "Malice and Pottroast | Part 1 - 6 | Malfoid",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Forgotten Chapter",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=OeBV1u00Gk8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by The Forgotten Chapter.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-vEd0sgOUSKY",
+      "title": "A Happy Ending, At Last - Miss Malfoy HE DLC (Sweetness Warning)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Shadow 9898",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=vEd0sgOUSKY",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by The Shadow 9898.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-q6mBBOBC7ow",
+      "title": "Episode 14 - Troll First Dinner Later- Magic ! Mostly out of Spite- #malfoid  #potterhead",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Malfoid Experience",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=q6mBBOBC7ow",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by The Malfoid Experience.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-UivlJcL9-KU",
+      "title": "Ron and Pansy - The Most Unexpected Malfoid Subplot That Somehow Still Works",
+      "kinds": [
+        "video"
+      ],
+      "creator": "ScarletOne",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=UivlJcL9-KU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by ScarletOne.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-2Uq3AGMf0T4",
+      "title": "Malfoid Just Revealed the Key to Flawless Rewriting",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Sir. Spellbound",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=2Uq3AGMf0T4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by Sir. Spellbound.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-VfprqSrlckM",
+      "title": "DRACONIA - I Don't Ask Twice (Radio Edit)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Draconia Malfoy",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=VfprqSrlckM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by Draconia Malfoy.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-KoVt3b9d2UY",
+      "title": "A Life With Her | Draconia Malfoy (Official Music Video)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Melodycozy",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=KoVt3b9d2UY",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by Melodycozy.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-wXtGNbBXrkk",
+      "title": "MALFOID - Nothing Lasts Forever",
+      "kinds": [
+        "video"
+      ],
+      "creator": "STRAITACID",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=wXtGNbBXrkk",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by STRAITACID.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-lpW_8UOO92g",
+      "title": "Malfoid is in love with Harry",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Sara Wilcker",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=lpW_8UOO92g",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by Sara Wilcker.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-5BTOx4LWzx8",
+      "title": "Draconia Malfoid confesses the truth about Harry Potter",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Evan Wilson",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=5BTOx4LWzx8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by Evan Wilson.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-2i9nyb89aCw",
+      "title": "The Serpent and the Scar - Book 1 - Chapter 1",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Its Norama",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=2i9nyb89aCw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by Its Norama.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-IlFFD2tejrg",
+      "title": "✨ Malfoy Watching Quidditch Is Too Cute! 🧹💛 | Magical School Life 🏰 | Live Action Fantasy",
+      "kinds": [
+        "video"
+      ],
+      "creator": "IMΛL",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=IlFFD2tejrg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by IMΛL.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-KBLyfM4oQ4s",
+      "title": "Ginny's Love Potion:Just One Drop and He'll Love You",
+      "kinds": [
+        "video"
+      ],
+      "creator": "SoftMan",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=KBLyfM4oQ4s",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by SoftMan.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-jI_h5PnVZLM",
+      "title": "Harry vs Malfoid duel",
+      "kinds": [
+        "video"
+      ],
+      "creator": "AEYE Gamer",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=jI_h5PnVZLM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-06",
+      "summary": "Malfoid video on YouTube by AEYE Gamer.",
       "tags": [
         "video",
         "youtube"
