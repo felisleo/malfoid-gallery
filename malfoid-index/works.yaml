@@ -41525,3 +41525,18 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=jI_h5PnVZLM", label: "Harry vs Malfoid duel"}
     tags: [video, youtube]
+  - id: "creator-draconiamalfoy3"
+    title: "Draconia Malfoy 🐍🦁"
+    first_name: "Draconia"
+    kind: [creator, art, video]
+    creator: "@DraconiaMalfoy3"
+    url: "https://x.com/DraconiaMalfoy3"
+    language: "English"
+    added: 2026-12-06
+    summary: "Malfoid AI art and videos on X, posted as Draconia Malfoy. The posts below are a sample; three are images and one is a video."
+    videos:
+      - {url: "https://x.com/DraconiaMalfoy3/status/2128210312533082279", label: "Video made for the DoktorPlague115 Discord server, with Slytherin members"}
+      - {url: "https://x.com/DraconiaMalfoy3/status/2129523750152413431", label: "Pre-match gossip with Ginny"}
+      - {url: "https://x.com/DraconiaMalfoy3/status/2129516195665867003", label: "Arrived at the stadium"}
+      - {url: "https://x.com/DraconiaMalfoy3/status/2129290749770613028", label: "The Rose Window Waltz"}
+    tags: [art, video, ai-art, x]
