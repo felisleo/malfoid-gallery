@@ -41309,7 +41309,6 @@ works:
       - {url: "https://www.youtube.com/watch?v=M9C5zKhOwmk", label: "Date with My Enemy | Harry Potter & Draconia (Malfoid)"}
       - {url: "https://www.youtube.com/watch?v=vStl5eOUXno", label: "Dancing with My Enemy | Harry Potter & Draconia (Malfoid)"}
       - {url: "https://www.youtube.com/watch?v=SLaZkVpDLM0", label: "He Was Meant to Hate Her… Until That Night 🍓 | Draconia Malfoy"}
-      - {url: "https://www.youtube.com/watch?v=39404DuDAU8", label: "Why Fans' Favorite Draconia Fix Breaks the Entire Ending of Harry Potter"}
       - {url: "https://www.youtube.com/watch?v=0M_5yoQSOl8", label: "POV: You're Harry Potter... But Draco Malfoy Was Born a Girl (Draconia)"}
     tags: [video, youtube]
   - id: "creator-louieversecinematics"
@@ -41461,7 +41460,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=PV0grBjqHTY", label: "A Little Spell Called Love✨(Official Music Video) | Draconia Malfoy"}
     tags: [video, youtube]
   - id: "creator-straitacid"
-    thumb: "https://i.ytimg.com/vi/Dnh_SaTJKcg/hqdefault.jpg"
+    thumb: "https://i.ytimg.com/vi/wXtGNbBXrkk/hqdefault.jpg"
     title: "STRAITACID"
     first_name: ""
     kind: [creator, video]
@@ -41471,7 +41470,6 @@ works:
     added: 2026-12-06
     summary: "Posts Malfoid videos on YouTube. The videos listed below are embedded."
     videos:
-      - {url: "https://www.youtube.com/watch?v=Dnh_SaTJKcg", label: "Just how good is Foyege, really? (side by side Malfoid comparison)"}
       - {url: "https://www.youtube.com/watch?v=wXtGNbBXrkk", label: "MALFOID - Nothing Lasts Forever"}
     tags: [video, youtube]
   - id: "creator-evanwilson2465"
