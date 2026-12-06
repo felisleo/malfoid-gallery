@@ -531,7 +531,7 @@ entries:
     input: "input/2026-11-06-advent-06.yaml"
     image: "images/2026-11-06-advent-06.jpg"
     planned: 2026-12-06
-    posted:
+    posted: {date: 2026-12-06, x: "https://x.com/rhedak1/status/2129346212180734061"}
   - id: "2026-11-06-advent-07"
     title: "Advent day 7: snowy castle courtyard scarf"
     created: 2026-11-06
@@ -713,7 +713,7 @@ entries:
     input: "input/2026-12-01-31days-06.yaml"
     image: "images/2026-12-01-31days-06.jpg"
     planned: 2026-12-06
-    posted:
+    posted: {date: 2026-12-06, x: "https://x.com/rhedak1/status/2129386627235815697"}
   - id: "2026-12-01-31days-07"
     title: "Day 7: Ugly Christmas sweater"
     created: 2026-12-01
