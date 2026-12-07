@@ -706,17 +706,6 @@ works:
     summary: "Malfoid videos by BayMax (●—●), archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unclear (text)
-  - id: "creator-ma-frostymckleinbottle"
-    title: "Benjamin A. Oliver"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Benjamin A. Oliver (@FrostyMcKleinBottle)"
-    url: "https://www.youtube.com/@FrostyMcKleinBottle"
-    also: ["https://malfoid.duckdns.org/video/Benjamin%20A.%20Oliver%20(FrostyMcKleinBottle)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Benjamin A. Oliver, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  # unclear (text)
   - id: "creator-ma-bestworld6094"
     title: "Best World"
     first_name: ""
@@ -836,17 +825,6 @@ works:
     also: ["https://malfoid.duckdns.org/video/Bruno%20Fics%20(brunofics5152)/"]
     added: 2026-11-20
     summary: "Malfoid videos by Bruno Fics, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  # unclear (text)
-  - id: "creator-ma-bubbakingg"
-    title: "Bubba Ai"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Bubba Ai (@BubbaKingg)"
-    url: "https://www.youtube.com/@BubbaKingg"
-    also: ["https://malfoid.duckdns.org/video/Bubba%20Ai%20(BubbaKingg)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Bubba Ai, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unclear (text)
   - id: "creator-ma-bubbletalescomics"
@@ -2713,17 +2691,6 @@ works:
     also: ["https://malfoid.duckdns.org/video/Malfoy%20Tales/"]
     added: 2026-11-20
     summary: "Malfoid videos by Malfoy Tales, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  # other (text)
-  - id: "creator-ma-mversefilms"
-    title: "Malfoy Verse"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Malfoy Verse (@MVerseFilms)"
-    url: "https://www.youtube.com/@MVerseFilms"
-    also: ["https://malfoid.duckdns.org/video/Malfoy%20Verse%20(MVerseFilms)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Malfoy Verse, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # other (text)
   - id: "creator-ma-malfoytsyt"
@@ -4822,28 +4789,6 @@ works:
     summary: "Malfoid videos by Villain Bunny, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unknown (no sample)
-  - id: "creator-ma-viperstudios3"
-    title: "ViperStudios3"
-    first_name: ""
-    kind: [creator, video]
-    creator: "ViperStudios3 (@viperstudios3)"
-    url: "https://www.youtube.com/@viperstudios3"
-    also: ["https://malfoid.duckdns.org/video/ViperStudios3/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by ViperStudios3, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  # unknown (no sample)
-  - id: "creator-ma-viralglitchez"
-    title: "Viral Glitchez"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Viral Glitchez (@ViralGlitchez)"
-    url: "https://www.youtube.com/@ViralGlitchez"
-    also: ["https://malfoid.duckdns.org/video/Viral%20Glitchez/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Viral Glitchez, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  # unknown (no sample)
   - id: "creator-ma-visualsequence-d4n"
     title: "Visual Sequence"
     first_name: ""
@@ -5866,17 +5811,6 @@ works:
       - {url: "https://www.youtube.com/watch?v=GHt15vHPtK4", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.13", also: ["https://malfoid.duckdns.org/video/malfoid-K/2026-11-30%20malfoid%20%EF%BD%9C%20%ED%95%B4%EB%A6%AC%EA%BC%AC%EC%8B%9C%EA%B8%B0%EF%BC%9A%20Make%20Harry%20Fall%20for%20Me%20%F0%9F%92%98%EF%BD%9C%20EP.13.mp4"]}
     added: 2026-11-20
     summary: "Malfoid videos by malfoid-K, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  # unknown (no sample)
-  - id: "creator-ma-mike-kant"
-    title: "marcusran"
-    first_name: ""
-    kind: [creator, video]
-    creator: "marcusran (@Mike-kant)"
-    url: "https://www.youtube.com/@Mike-kant"
-    also: ["https://malfoid.duckdns.org/video/marcusran%20(Mike-kant)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by marcusran, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-maru999"
