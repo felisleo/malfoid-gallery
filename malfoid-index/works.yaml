@@ -1546,8 +1546,8 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=Lg4EZcwSjfg", label: "Malfoid meets Harry Potter for the first time at Madam Malkins", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-10-19%20Malfoid%20meets%20Harry%20Potter%20for%20the%20first%20time%20at%20Madam%20Malkins.mp4"]}
       - {url: "https://www.youtube.com/shorts/R02SWtCRxAM", label: "Malfoid meets Harry Potter for the first time at Madam Malkins (Short)", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-10-19%20Malfoid%20meets%20Harry%20Potter%20for%20the%20first%20time%20at%20Madam%20Malkins%20%28Short%29.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=37RBe0dIzB8", label: "Malfoid the Girl Who Yearned (Comic Video) - Prologue: The Boy and the Girl"}
-      - {url: "https://www.youtube.com/watch?v=lBLZ0O5ugvA", label: "Malfoid the Girl who Yearned (Comic Video) - Ch01: The Quiet Years"}
+      - {url: "https://www.youtube.com/watch?v=z01OZLPkjuk", label: "Malfoid the Girl Who Yearned (Comic Video) - Prologue: The Boy and the Girl [v2]"}
+      - {url: "https://www.youtube.com/watch?v=Ayq7HhBk3BY", label: "Malfoid the Girl who Yearned (Comic Video) - Ch01: The Quiet Years [v2]"}
       - {url: "videos/autumn-2.mp4", label: "Autumn 2 (gallery video)"}
       - {url: "videos/black-friday-checkout-1.mp4", label: "Black friday checkout 1 (gallery video)"}
       - {url: "videos/black-friday-street-1.mp4", label: "Black friday street 1 (gallery video)"}
