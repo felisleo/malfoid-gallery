@@ -2,8 +2,8 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-07",
-  "count": 4243,
-  "greylisted_count": 700,
+  "count": 4241,
+  "greylisted_count": 698,
   "works": [
     {
       "id": "webcomic-malfoid-girl-who-yearned",
@@ -109975,7 +109975,10 @@
       "creator": "Himura",
       "first_name": "",
       "url": "https://www.youtube.com/channel/UC5H-oLd6EW61mNughOjArxg",
-      "also": [],
+      "also": [
+        "https://www.youtube.com/@Himura509",
+        "https://malfoid.duckdns.org/video/Himura/"
+      ],
       "language": "English",
       "added": "2026-12-02",
       "summary": "Malfoid videos on YouTube by Himura (archive import, 65 videos).",
@@ -115079,7 +115082,10 @@
       "creator": "BayMax",
       "first_name": "",
       "url": "https://www.youtube.com/channel/UC5LWZtxmjiWiUd4x2ttYOMw",
-      "also": [],
+      "also": [
+        "https://www.youtube.com/@superdragonball",
+        "https://malfoid.duckdns.org/video/BayMax/"
+      ],
       "language": "English",
       "added": "2026-12-02",
       "summary": "Malfoid videos on YouTube by BayMax (archive import, 21 videos).",
@@ -128252,32 +128258,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-superdragonball",
-      "title": "BayMax (●—●)",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "BayMax (●—●) (@superdragonball)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@superdragonball",
-      "also": [
-        "https://malfoid.duckdns.org/video/BayMax/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by BayMax (●—●), archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-bestworld6094",
       "title": "Best World",
       "kinds": [
@@ -131336,32 +131316,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Hima Falcon, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-himura509",
-      "title": "Himura509AI",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Himura509AI (@Himura509)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@Himura509",
-      "also": [
-        "https://malfoid.duckdns.org/video/Himura/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Himura509AI, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"

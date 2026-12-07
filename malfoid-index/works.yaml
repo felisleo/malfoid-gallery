@@ -37518,6 +37518,7 @@ works:
     kind: [creator, video]
     creator: "Himura"
     url: "https://www.youtube.com/channel/UC5H-oLd6EW61mNughOjArxg"
+    also: ["https://www.youtube.com/@Himura509", "https://malfoid.duckdns.org/video/Himura/"]
     language: "English"
     added: 2026-12-02
     summary: "Malfoid videos on YouTube by Himura (archive import, 65 videos)."
@@ -38382,6 +38383,7 @@ works:
     kind: [creator, video]
     creator: "BayMax"
     url: "https://www.youtube.com/channel/UC5LWZtxmjiWiUd4x2ttYOMw"
+    also: ["https://www.youtube.com/@superdragonball", "https://malfoid.duckdns.org/video/BayMax/"]
     language: "English"
     added: 2026-12-02
     summary: "Malfoid videos on YouTube by BayMax (archive import, 21 videos)."

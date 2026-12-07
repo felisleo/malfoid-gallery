@@ -695,17 +695,6 @@ works:
     summary: "Malfoid videos by Barf, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unclear (text)
-  - id: "creator-ma-superdragonball"
-    title: "BayMax (●—●)"
-    first_name: ""
-    kind: [creator, video]
-    creator: "BayMax (●—●) (@superdragonball)"
-    url: "https://www.youtube.com/@superdragonball"
-    also: ["https://malfoid.duckdns.org/video/BayMax/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by BayMax (●—●), archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  # unclear (text)
   - id: "creator-ma-bestworld6094"
     title: "Best World"
     first_name: ""
@@ -1928,17 +1917,6 @@ works:
     also: ["https://malfoid.duckdns.org/video/Hima%20Falcon/"]
     added: 2026-11-20
     summary: "Malfoid videos by Hima Falcon, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  # unclear (text)
-  - id: "creator-ma-himura509"
-    title: "Himura509AI"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Himura509AI (@Himura509)"
-    url: "https://www.youtube.com/@Himura509"
-    also: ["https://malfoid.duckdns.org/video/Himura/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Himura509AI, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unclear (text)
   - id: "creator-ma-historyoflegends-o1p"
