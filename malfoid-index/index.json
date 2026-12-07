@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-06",
-  "count": 4217,
+  "latest_added": "2026-12-07",
+  "count": 4218,
   "greylisted_count": 708,
   "works": [
     {
@@ -125426,6 +125426,33 @@
           "also": []
         }
       ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "gallery-yuuki4malfoid",
+      "title": "Yuuki Gallery",
+      "kinds": [
+        "gallery"
+      ],
+      "creator": "Yuuki4Malfoid (@Yuuki4Malfoid)",
+      "first_name": "Draconia",
+      "url": "https://yuuki4malfoid.github.io/gallery/",
+      "also": [
+        "https://x.com/Yuuki4Malfoid"
+      ],
+      "language": "English",
+      "added": "2026-12-07",
+      "summary": "A searchable gallery of Yuuki4Malfoid's Malfoid pictures and clips, with a random Featured strip. The creator's X account is linked.",
+      "tags": [
+        "gallery",
+        "art",
+        "video",
+        "x"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
       "items": [],
       "greylisted": false
     },

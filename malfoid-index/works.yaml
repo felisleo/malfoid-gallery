@@ -41540,3 +41540,15 @@ works:
       - {url: "https://x.com/DraconiaMalfoy3/status/2129516195665867003", label: "Arrived at the stadium"}
       - {url: "https://x.com/DraconiaMalfoy3/status/2129290749770613028", label: "The Rose Window Waltz"}
     tags: [art, video, ai-art, x]
+  - id: "gallery-yuuki4malfoid"
+    thumb: "https://yuuki4malfoid.github.io/gallery/images/IMG_7694.jpg"
+    title: "Yuuki Gallery"
+    first_name: "Draconia"
+    kind: gallery
+    creator: "Yuuki4Malfoid (@Yuuki4Malfoid)"
+    url: "https://yuuki4malfoid.github.io/gallery/"
+    also: ["https://x.com/Yuuki4Malfoid"]
+    language: "English"
+    added: 2026-12-07
+    summary: "A searchable gallery of Yuuki4Malfoid's Malfoid pictures and clips, with a random Featured strip. The creator's X account is linked."
+    tags: [gallery, art, video, x]
