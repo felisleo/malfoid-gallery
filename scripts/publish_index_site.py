@@ -8,10 +8,12 @@ Writes:
 
 The index pages reference the gallery's shared files with "../" (favicons, style.css). On the
 index site they are copied to the root and the paths are rewritten to match.
+The gallery's own clips (videos/*.mp4) stay on malfoid.jp, so works.json links to them there.
 
 Usage:
     python3 scripts/publish_index_site.py <gallery_out> <index_out>
 """
+import json
 import os
 import shutil
 import sys
@@ -19,6 +21,20 @@ import sys
 INDEX_HOST = "https://malfoid-index.com/"
 GALLERY_HOST = "https://malfoid.jp/"
 SHARED = ["favicon.ico", "favicon-32.png", "apple-touch-icon.png", "style.css", "site.webmanifest"]
+
+
+def point_clips_at_gallery(path):
+    """Rewrite the gallery's own clips in works.json to full malfoid.jp addresses."""
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+    for w in data["works"]:
+        for v in w.get("videos") or []:
+            for key in ("url", "embed"):
+                u = v.get(key) or ""
+                if u.startswith(("videos/", "../videos/")):
+                    v[key] = GALLERY_HOST + u.removeprefix("../")
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
 
 
 def main(gallery, index):
@@ -30,6 +46,7 @@ def main(gallery, index):
     if os.path.exists(index):
         shutil.rmtree(index)
     shutil.copytree(src, index)
+    point_clips_at_gallery(os.path.join(index, "works.json"))
     for name in SHARED:
         if os.path.isfile(os.path.join(gallery, name)):
             shutil.copy2(os.path.join(gallery, name), os.path.join(index, name))
