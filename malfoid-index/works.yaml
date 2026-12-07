@@ -41541,7 +41541,7 @@ works:
       - {url: "https://x.com/DraconiaMalfoy3/status/2129290749770613028", label: "The Rose Window Waltz"}
     tags: [art, video, ai-art, x]
   - id: "gallery-yuuki4malfoid"
-    thumb: "https://yuuki4malfoid.github.io/gallery/images/IMG_7694.jpg"
+    thumb: "banners/yuuki-gallery.jpg"
     title: "Yuuki Gallery"
     first_name: "Draconia"
     kind: gallery
