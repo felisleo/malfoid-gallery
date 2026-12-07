@@ -2,8 +2,8 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-07",
-  "count": 4242,
-  "greylisted_count": 702,
+  "count": 4243,
+  "greylisted_count": 700,
   "works": [
     {
       "id": "webcomic-malfoid-girl-who-yearned",
@@ -3432,10 +3432,12 @@
         "https://malfoid.duckdns.org/video/MalfoidSoftware/",
         "https://www.youtube.com/@MalfoidSoftware"
       ],
-      "language": "",
+      "language": "English",
       "added": "2026-11-08",
       "summary": "Malfoid Software on X and YouTube, with 12 videos on the channel and a Patreon for support.",
       "tags": [
+        "video",
+        "ai",
         "youtube",
         "patreon",
         "x"
@@ -3566,6 +3568,405 @@
           "url": "https://www.youtube.com/watch?v=oXDo7H68wiA",
           "label": "Malfoid And Neville (Walking a Mile in The Others Shoes)",
           "also": []
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2126507994712265103",
+          "label": "Malfoid video, 2026-11-28",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-28%20Malfoid%20video%2C%202026-11-28.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2126303233853333838",
+          "label": "Malfoid video, 2026-11-27 (clip from Walking a mile)",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-27%20Malfoid%20video%2C%202026-11-27%20%28clip%20from%20Walking%20a%20mile%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2125737319189901730",
+          "label": "Walking a mile in one another's shoes (clip from the next Malfoid video)",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-25%20Walking%20a%20mile%20in%20one%20another%27s%20shoes%20%28clip%20from%20the%20next%20Malfoid%20video%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2120534808606458072",
+          "label": "Malfoid video, 2026-11-11",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-11%20Malfoid%20video%2C%202026-11-11%20%282%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2114037591041269967",
+          "label": "Malfoid video, 2026-10-24",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-24%20Malfoid%20video%2C%202026-10-24.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2124532249324388759",
+          "label": "Malfoid video, 2026-11-22",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-22%20Malfoid%20video%2C%202026-11-22.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2122032372233191434",
+          "label": "Malfoid video, 2026-11-15",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-15%20Malfoid%20video%2C%202026-11-15.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2124265244847427666",
+          "label": "Malfoid video, 2026-11-21",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-21%20Malfoid%20video%2C%202026-11-21.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2112357093139448200",
+          "label": "Malfoid video, 2026-10-20",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-20%20Malfoid%20video%2C%202026-10-20.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2117606961307165074",
+          "label": "Malfoid video, 2026-11-03",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-03%20Malfoid%20video%2C%202026-11-03.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2111886641942220882",
+          "label": "Malfoid video, 2026-10-18",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-18%20Malfoid%20video%2C%202026-10-18.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2110112453220761833",
+          "label": "Malfoid video, 2026-10-13",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-13%20Malfoid%20video%2C%202026-10-13.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2114864182721954034",
+          "label": "Malfoid video, 2026-10-26",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-26%20Malfoid%20video%2C%202026-10-26.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2123103215986102397",
+          "label": "Malfoid video, 2026-11-18",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-18%20Malfoid%20video%2C%202026-11-18.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2122685991525752886",
+          "label": "Malfoid video, 2026-11-17",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-17%20Malfoid%20video%2C%202026-11-17.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2114086982842548447",
+          "label": "Malfoid video, 2026-10-24",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-24%20Malfoid%20video%2C%202026-10-24%20%282%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2108989263945863385",
+          "label": "Malfoid video, 2026-10-10",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-10%20Malfoid%20video%2C%202026-10-10.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2118159654140203322",
+          "label": "Malfoid video, 2026-11-05",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-05%20Malfoid%20video%2C%202026-11-05.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2119870010055151746",
+          "label": "Malfoid video, 2026-11-09",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-09%20Malfoid%20video%2C%202026-11-09.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2110542738131476937",
+          "label": "Malfoid video, 2026-10-15",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-15%20Malfoid%20video%2C%202026-10-15.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2117970346263629896",
+          "label": "Malfoid video, 2026-11-04",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-04%20Malfoid%20video%2C%202026-11-04.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2120316270763561245",
+          "label": "Malfoid video, 2026-11-11",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-11%20Malfoid%20video%2C%202026-11-11.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2119443771742097776",
+          "label": "Malfoid video, 2026-11-08",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-08%20Malfoid%20video%2C%202026-11-08.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2122885134643085726",
+          "label": "Malfoid video, 2026-11-18",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-18%20Malfoid%20video%2C%202026-11-18%20%282%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2117778936554021204",
+          "label": "Malfoid video, 2026-11-04",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-04%20Malfoid%20video%2C%202026-11-04%20%282%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2115953239996633359",
+          "label": "Malfoid video, 2026-10-29",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-29%20Malfoid%20video%2C%202026-10-29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2123615497505939551",
+          "label": "Malfoid video, 2026-11-20",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-20%20Malfoid%20video%2C%202026-11-20.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2124299395097325744",
+          "label": "Malfoid video, 2026-11-22",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-22%20Malfoid%20video%2C%202026-11-22%20%282%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2117329733990174747",
+          "label": "Malfoid video, 2026-11-02",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-02%20Malfoid%20video%2C%202026-11-02.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2116578272569897430",
+          "label": "Malfoid video, 2026-10-31",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-31%20Malfoid%20video%2C%202026-10-31.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2110875123091673181",
+          "label": "Malfoid video, 2026-10-15",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-15%20Malfoid%20video%2C%202026-10-15%20%282%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2113808115179168132",
+          "label": "Malfoid video, 2026-10-24",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-24%20Malfoid%20video%2C%202026-10-24%20%283%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2123885648566256036",
+          "label": "Malfoid video, 2026-11-20",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-20%20Malfoid%20video%2C%202026-11-20%20%282%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2109096995667222553",
+          "label": "Malfoid video, 2026-10-11",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-11%20Malfoid%20video%2C%202026-10-11.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2118771872972091589",
+          "label": "Malfoid video, 2026-11-06",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-06%20Malfoid%20video%2C%202026-11-06%20%282%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2115418001990148114",
+          "label": "Malfoid video, 2026-10-28",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-28%20Malfoid%20video%2C%202026-10-28.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2122769865140543756",
+          "label": "Malfoid video, 2026-11-17",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-17%20Malfoid%20video%2C%202026-11-17%20%282%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2119183301608894964",
+          "label": "Malfoid video, 2026-11-07",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-07%20Malfoid%20video%2C%202026-11-07%20%282%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2119124675703771435",
+          "label": "Malfoid video, 2026-11-07",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-07%20Malfoid%20video%2C%202026-11-07%20%283%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2111430961971777552",
+          "label": "Malfoid video, 2026-10-17",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-17%20Malfoid%20video%2C%202026-10-17.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2118506602072297647",
+          "label": "Malfoid video, 2026-11-06",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-06%20Malfoid%20video%2C%202026-11-06.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2119623254516105282",
+          "label": "Malfoid video, 2026-11-09",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-09%20Malfoid%20video%2C%202026-11-09%20%282%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2109774804341374984",
+          "label": "Malfoid video, 2026-10-12",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-12%20Malfoid%20video%2C%202026-10-12.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2121663756857987073",
+          "label": "Malfoid video, 2026-11-14",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-14%20Malfoid%20video%2C%202026-11-14.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2121317502844031467",
+          "label": "Malfoid video, 2026-11-13",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-13%20Malfoid%20video%2C%202026-11-13.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2116919181388263672",
+          "label": "Malfoid video, 2026-11-01",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-01%20Malfoid%20video%2C%202026-11-01.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2118866639957729461",
+          "label": "Malfoid video, 2026-11-07",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-07%20Malfoid%20video%2C%202026-11-07.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2117696570028417113",
+          "label": "Malfoid video, 2026-11-03",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-03%20Malfoid%20video%2C%202026-11-03%20%282%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2121723844188590141",
+          "label": "Malfoid video, 2026-11-14",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-14%20Malfoid%20video%2C%202026-11-14%20%282%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2110090881575661756",
+          "label": "Malfoid video, 2026-10-13",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-13%20Malfoid%20video%2C%202026-10-13%20%282%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2108758518295629840",
+          "label": "Malfoid video, 2026-10-10",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-10%20Malfoid%20video%2C%202026-10-10%20%282%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2114407184230416822",
+          "label": "Malfoid video, 2026-10-25",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-25%20Malfoid%20video%2C%202026-10-25.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2114684749750939690",
+          "label": "Malfoid video, 2026-10-26",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-26%20Malfoid%20video%2C%202026-10-26%20%282%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2121059705137345010",
+          "label": "Malfoid video, 2026-11-13",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-13%20Malfoid%20video%2C%202026-11-13%20%282%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2114316981327286650",
+          "label": "Malfoid video, 2026-10-25",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-25%20Malfoid%20video%2C%202026-10-25%20%282%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2118066630987313435",
+          "label": "Malfoid video, 2026-11-04",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-04%20Malfoid%20video%2C%202026-11-04%20%283%29.mp4"
+          ]
+        },
+        {
+          "url": "https://x.com/MalfoidSoftware/status/2118333331003859058",
+          "label": "Malfoid video, 2026-11-05",
+          "also": [
+            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-05%20Malfoid%20video%2C%202026-11-05%20%282%29.mp4"
+          ]
         }
       ],
       "items": [],
@@ -4351,6 +4752,16 @@
         {
           "url": "https://www.youtube.com/watch?v=9stS1FDmnew",
           "label": "Home Ground",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ZC-WYvO2hd8",
+          "label": "Fourth Name",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=8yJ6o-VW7Lc",
+          "label": "Iron Out of the Water",
           "also": []
         }
       ],
@@ -15042,6 +15453,11 @@
           "also": [
             "https://malfoid.duckdns.org/video/KYL0REN%20dragonball-z/2026-11-21%20malfoid%20%EF%BD%9C%20%ED%95%B4%EB%A6%AC%EA%BC%AC%EC%8B%9C%EA%B8%B0%EF%BC%9A%20Make%20Harry%20Girl%20Fall%20for%20Me%20%F0%9F%92%98%EF%BD%9C%20the%20Suspicious%20Polyjuice.mp4"
           ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=QSDjb08T-xc",
+          "label": "Malfoid’s Trials at the Weasleys’ — Episode 3: A Pinch of Mischief 🏡 malfoy x ron",
+          "also": []
         }
       ],
       "items": [],
@@ -16456,6 +16872,11 @@
           "also": [
             "https://malfoid.duckdns.org/video/Draconia%20Malfoid/2026-12-04%20She%20Saved%20Him%20in%20Secret%20for%20Six%20Years%20%28The%20Untold%20Stories%29%20%EF%BD%9C%20Foyege%20Draconia%20Malfoid%20Full%20Movie.mp4"
           ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1_nr55oZ9zk",
+          "label": "He Erased Her Memory To Save Her But He Couldn't Forget Draconia x Harry Full Story & HE Altern",
+          "also": []
         }
       ],
       "items": [],
@@ -28435,6 +28856,11 @@
           "also": [
             "https://malfoid.duckdns.org/video/MINDA%20DUBS/2026-12-04%20FEM%20DRACO%20SAYS%20IT%27S%20%EF%BC%82TOO%20LATE%20FOR%20US%EF%BC%82%20AFTER%20YEARS%20APART%EF%BC%9F%21%20%F0%9F%98%B1%F0%9F%90%8D%E2%9A%A1.mp4"
           ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=JPC8lhrEhPk",
+          "label": "FEM DRACO JUST DECLARED THEIR HOUSE A SLYTHERIN HOUSE OVER HOGWARTS LETTERS?! 😱🐍⚡",
+          "also": []
         }
       ],
       "items": [],
@@ -105175,430 +105601,6 @@
       "greylisted": false
     },
     {
-      "id": "creator-malfoidsoftware",
-      "title": "Malfoid Software",
-      "kinds": [
-        "creator"
-      ],
-      "creator": "Malfoid Software",
-      "first_name": "",
-      "url": "https://x.com/MalfoidSoftware",
-      "also": [],
-      "language": "English",
-      "added": "2026-11-26",
-      "summary": "AI-made Malfoid videos. This clip is from a video in progress.",
-      "tags": [
-        "video",
-        "x",
-        "ai"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2126507994712265103",
-          "label": "Malfoid video, 2026-11-28",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-28%20Malfoid%20video%2C%202026-11-28.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2126303233853333838",
-          "label": "Malfoid video, 2026-11-27 (clip from Walking a mile)",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-27%20Malfoid%20video%2C%202026-11-27%20%28clip%20from%20Walking%20a%20mile%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2125737319189901730",
-          "label": "Walking a mile in one another's shoes (clip from the next Malfoid video)",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-25%20Walking%20a%20mile%20in%20one%20another%27s%20shoes%20%28clip%20from%20the%20next%20Malfoid%20video%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2120534808606458072",
-          "label": "Malfoid video, 2026-11-11",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-11%20Malfoid%20video%2C%202026-11-11%20%282%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2114037591041269967",
-          "label": "Malfoid video, 2026-10-24",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-24%20Malfoid%20video%2C%202026-10-24.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2124532249324388759",
-          "label": "Malfoid video, 2026-11-22",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-22%20Malfoid%20video%2C%202026-11-22.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2122032372233191434",
-          "label": "Malfoid video, 2026-11-15",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-15%20Malfoid%20video%2C%202026-11-15.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2124265244847427666",
-          "label": "Malfoid video, 2026-11-21",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-21%20Malfoid%20video%2C%202026-11-21.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2112357093139448200",
-          "label": "Malfoid video, 2026-10-20",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-20%20Malfoid%20video%2C%202026-10-20.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2117606961307165074",
-          "label": "Malfoid video, 2026-11-03",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-03%20Malfoid%20video%2C%202026-11-03.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2111886641942220882",
-          "label": "Malfoid video, 2026-10-18",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-18%20Malfoid%20video%2C%202026-10-18.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2110112453220761833",
-          "label": "Malfoid video, 2026-10-13",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-13%20Malfoid%20video%2C%202026-10-13.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2114864182721954034",
-          "label": "Malfoid video, 2026-10-26",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-26%20Malfoid%20video%2C%202026-10-26.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2123103215986102397",
-          "label": "Malfoid video, 2026-11-18",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-18%20Malfoid%20video%2C%202026-11-18.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2122685991525752886",
-          "label": "Malfoid video, 2026-11-17",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-17%20Malfoid%20video%2C%202026-11-17.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2114086982842548447",
-          "label": "Malfoid video, 2026-10-24",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-24%20Malfoid%20video%2C%202026-10-24%20%282%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2108989263945863385",
-          "label": "Malfoid video, 2026-10-10",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-10%20Malfoid%20video%2C%202026-10-10.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2118159654140203322",
-          "label": "Malfoid video, 2026-11-05",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-05%20Malfoid%20video%2C%202026-11-05.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2119870010055151746",
-          "label": "Malfoid video, 2026-11-09",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-09%20Malfoid%20video%2C%202026-11-09.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2110542738131476937",
-          "label": "Malfoid video, 2026-10-15",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-15%20Malfoid%20video%2C%202026-10-15.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2117970346263629896",
-          "label": "Malfoid video, 2026-11-04",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-04%20Malfoid%20video%2C%202026-11-04.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2120316270763561245",
-          "label": "Malfoid video, 2026-11-11",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-11%20Malfoid%20video%2C%202026-11-11.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2119443771742097776",
-          "label": "Malfoid video, 2026-11-08",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-08%20Malfoid%20video%2C%202026-11-08.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2122885134643085726",
-          "label": "Malfoid video, 2026-11-18",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-18%20Malfoid%20video%2C%202026-11-18%20%282%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2117778936554021204",
-          "label": "Malfoid video, 2026-11-04",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-04%20Malfoid%20video%2C%202026-11-04%20%282%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2115953239996633359",
-          "label": "Malfoid video, 2026-10-29",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-29%20Malfoid%20video%2C%202026-10-29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2123615497505939551",
-          "label": "Malfoid video, 2026-11-20",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-20%20Malfoid%20video%2C%202026-11-20.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2124299395097325744",
-          "label": "Malfoid video, 2026-11-22",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-22%20Malfoid%20video%2C%202026-11-22%20%282%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2117329733990174747",
-          "label": "Malfoid video, 2026-11-02",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-02%20Malfoid%20video%2C%202026-11-02.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2116578272569897430",
-          "label": "Malfoid video, 2026-10-31",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-31%20Malfoid%20video%2C%202026-10-31.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2110875123091673181",
-          "label": "Malfoid video, 2026-10-15",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-15%20Malfoid%20video%2C%202026-10-15%20%282%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2113808115179168132",
-          "label": "Malfoid video, 2026-10-24",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-24%20Malfoid%20video%2C%202026-10-24%20%283%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2123885648566256036",
-          "label": "Malfoid video, 2026-11-20",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-20%20Malfoid%20video%2C%202026-11-20%20%282%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2109096995667222553",
-          "label": "Malfoid video, 2026-10-11",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-11%20Malfoid%20video%2C%202026-10-11.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2118771872972091589",
-          "label": "Malfoid video, 2026-11-06",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-06%20Malfoid%20video%2C%202026-11-06%20%282%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2115418001990148114",
-          "label": "Malfoid video, 2026-10-28",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-28%20Malfoid%20video%2C%202026-10-28.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2122769865140543756",
-          "label": "Malfoid video, 2026-11-17",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-17%20Malfoid%20video%2C%202026-11-17%20%282%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2119183301608894964",
-          "label": "Malfoid video, 2026-11-07",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-07%20Malfoid%20video%2C%202026-11-07%20%282%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2119124675703771435",
-          "label": "Malfoid video, 2026-11-07",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-07%20Malfoid%20video%2C%202026-11-07%20%283%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2111430961971777552",
-          "label": "Malfoid video, 2026-10-17",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-17%20Malfoid%20video%2C%202026-10-17.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2118506602072297647",
-          "label": "Malfoid video, 2026-11-06",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-06%20Malfoid%20video%2C%202026-11-06.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2119623254516105282",
-          "label": "Malfoid video, 2026-11-09",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-09%20Malfoid%20video%2C%202026-11-09%20%282%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2109774804341374984",
-          "label": "Malfoid video, 2026-10-12",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-12%20Malfoid%20video%2C%202026-10-12.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2121663756857987073",
-          "label": "Malfoid video, 2026-11-14",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-14%20Malfoid%20video%2C%202026-11-14.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2121317502844031467",
-          "label": "Malfoid video, 2026-11-13",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-13%20Malfoid%20video%2C%202026-11-13.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2116919181388263672",
-          "label": "Malfoid video, 2026-11-01",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-01%20Malfoid%20video%2C%202026-11-01.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2118866639957729461",
-          "label": "Malfoid video, 2026-11-07",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-07%20Malfoid%20video%2C%202026-11-07.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2117696570028417113",
-          "label": "Malfoid video, 2026-11-03",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-03%20Malfoid%20video%2C%202026-11-03%20%282%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2121723844188590141",
-          "label": "Malfoid video, 2026-11-14",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-14%20Malfoid%20video%2C%202026-11-14%20%282%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2110090881575661756",
-          "label": "Malfoid video, 2026-10-13",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-13%20Malfoid%20video%2C%202026-10-13%20%282%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2108758518295629840",
-          "label": "Malfoid video, 2026-10-10",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-10%20Malfoid%20video%2C%202026-10-10%20%282%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2114407184230416822",
-          "label": "Malfoid video, 2026-10-25",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-25%20Malfoid%20video%2C%202026-10-25.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2114684749750939690",
-          "label": "Malfoid video, 2026-10-26",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-26%20Malfoid%20video%2C%202026-10-26%20%282%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2121059705137345010",
-          "label": "Malfoid video, 2026-11-13",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-13%20Malfoid%20video%2C%202026-11-13%20%282%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2114316981327286650",
-          "label": "Malfoid video, 2026-10-25",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-10-25%20Malfoid%20video%2C%202026-10-25%20%282%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2118066630987313435",
-          "label": "Malfoid video, 2026-11-04",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-04%20Malfoid%20video%2C%202026-11-04%20%283%29.mp4"
-          ]
-        },
-        {
-          "url": "https://x.com/MalfoidSoftware/status/2118333331003859058",
-          "label": "Malfoid video, 2026-11-05",
-          "also": [
-            "https://malfoid.duckdns.org/video/MalfoidSoftware/2026-11-05%20Malfoid%20video%2C%202026-11-05%20%282%29.mp4"
-          ]
-        }
-      ],
-      "items": [],
-      "greylisted": false
-    },
-    {
       "id": "creator-theprussian1",
       "title": "The Prussian",
       "kinds": [
@@ -115234,6 +115236,11 @@
           "also": [
             "https://malfoid.duckdns.org/video/BayMax/2026-11-29%20Lying%20Hearts%20%F0%9F%96%A4%20Episode%20%EF%BD%9C%20Draconia%20Malfoy%20%C3%97%20Harry%20Potter%20%EF%BD%9C%20Alternate%20Timeline%20-%20Malfoid%20%26%20Pottah%20%F0%9F%92%9A.mp4"
           ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=cCeGBLtj7Fw",
+          "label": "Part 3 - Lumos in the Dark (Be My Light) - Draconia Series #prisonerofazkaban",
+          "also": []
         }
       ],
       "items": [],
@@ -126484,6 +126491,130 @@
       "greylisted": false
     },
     {
+      "id": "creator-ma-rawailegends",
+      "title": "Raw AI Legends",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "Raw AI Legends (@RawAILegends)",
+      "first_name": "",
+      "url": "https://www.youtube.com/@RawAILegends",
+      "also": [
+        "https://malfoid.duckdns.org/video/Raw%20AI%20Legends/"
+      ],
+      "language": "English",
+      "added": "2026-12-07",
+      "summary": "Malfoid videos by Raw AI Legends, archived on the M.A. (Malfoid Archive).",
+      "tags": [
+        "video",
+        "archive"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=xF2SrtzBGSM",
+          "label": "Draconia Ep - 44",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-ma-bangyyy6438",
+      "title": "DramaAI",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "DramaAI (@bangyyy6438)",
+      "first_name": "",
+      "url": "https://www.youtube.com/@bangyyy6438",
+      "also": [
+        "https://malfoid.duckdns.org/video/DramaAI%20(bangyyy6438)/"
+      ],
+      "language": "English",
+      "added": "2026-12-07",
+      "summary": "Malfoid videos by DramaAI, archived on the M.A. (Malfoid Archive).",
+      "tags": [
+        "video",
+        "archive"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhtfcdM8xQc",
+          "label": "“Stay Away From Miss Malfoy Harry Potter” #harrypotter #hogwarts #shortvideo #slytherin",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-azkabanalumni",
+      "title": "Azkaban Alumni",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "@AzkabanAlumni",
+      "first_name": "",
+      "url": "https://www.youtube.com/@AzkabanAlumni",
+      "also": [],
+      "language": "Japanese, English subtitles",
+      "added": "2026-12-07",
+      "summary": "Posts Malfoid videos on YouTube. The videos listed below are embedded.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=PmrJgLvDe2w",
+          "label": "Quidditch Introductions Part 2 | Azkaban Alumni Series Ep. 9",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-teatimeat3",
+      "title": "Tea Time",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "@TeaTimeAt3",
+      "first_name": "",
+      "url": "https://www.youtube.com/@TeaTimeAt3",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-07",
+      "summary": "Posts Malfoid videos on YouTube. The videos listed below are embedded.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=GoaKkoNXNe0",
+          "label": "【Harry & Malfoy】Draco Malfoy's Tsundere Side Is Too Cute! 💚💕 | Harry Potter Live Action | Romantic 3",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
       "id": "creator-ma-sinofpridez",
       "title": "-ה (PRIDE)",
       "kinds": [
@@ -130156,32 +130287,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by DragonTank1400, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-bangyyy6438",
-      "title": "DramaAI",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "DramaAI (@bangyyy6438)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@bangyyy6438",
-      "also": [
-        "https://malfoid.duckdns.org/video/DramaAI%20(bangyyy6438)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by DramaAI, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -135516,32 +135621,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by RaisingDragonAvecRain, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-rawailegends",
-      "title": "Raw AI Legends",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Raw AI Legends (@RawAILegends)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@RawAILegends",
-      "also": [
-        "https://malfoid.duckdns.org/video/Raw%20AI%20Legends/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Raw AI Legends, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"

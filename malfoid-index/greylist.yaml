@@ -1488,17 +1488,6 @@ works:
     summary: "Malfoid videos by DragonTank1400, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unclear (text)
-  - id: "creator-ma-bangyyy6438"
-    title: "DramaAI"
-    first_name: ""
-    kind: [creator, video]
-    creator: "DramaAI (@bangyyy6438)"
-    url: "https://www.youtube.com/@bangyyy6438"
-    also: ["https://malfoid.duckdns.org/video/DramaAI%20(bangyyy6438)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by DramaAI, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  # unclear (text)
   - id: "creator-ma-dreamscout"
     title: "Dreamscout"
     first_name: ""
@@ -3731,17 +3720,6 @@ works:
     also: ["https://malfoid.duckdns.org/video/RaisingDragonAvecRain%20(RaisingDragonHo)/"]
     added: 2026-11-20
     summary: "Malfoid videos by RaisingDragonAvecRain, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  # unclear (text)
-  - id: "creator-ma-rawailegends"
-    title: "Raw AI Legends"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Raw AI Legends (@RawAILegends)"
-    url: "https://www.youtube.com/@RawAILegends"
-    also: ["https://malfoid.duckdns.org/video/Raw%20AI%20Legends/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Raw AI Legends, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # other (text)
   - id: "creator-ma-rebelromeo01"
