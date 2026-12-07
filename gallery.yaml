@@ -538,7 +538,7 @@ entries:
     input: "input/2026-11-06-advent-07.yaml"
     image: "images/2026-11-06-advent-07.jpg"
     planned: 2026-12-07
-    posted:
+    posted: {date: 2026-12-07, x: "https://x.com/rhedak1/status/2129708228145824202"}
   - id: "2026-11-06-advent-08"
     title: "Advent day 8: candlelit library Christmas book"
     created: 2026-11-06
@@ -720,7 +720,7 @@ entries:
     input: "input/2026-12-01-31days-07.yaml"
     image: "images/2026-12-01-31days-07.jpg"
     planned: 2026-12-07
-    posted:
+    posted: {date: 2026-12-07, x: "https://x.com/rhedak1/status/2129735199479222299"}
   - id: "2026-12-01-31days-08"
     title: "Day 8: Excessive Christmas decorating"
     created: 2026-12-01
