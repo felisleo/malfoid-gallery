@@ -41511,6 +41511,8 @@ works:
     summary: "Malfoid videos by marcusran, archived on the M.A. (Malfoid Archive)."
     videos:
       - {url: "https://www.youtube.com/watch?v=0UbmEZcD6ws", label: "Malfoid misses him…"}
+      - {url: "https://www.youtube.com/watch?v=Ayw1crGNCWY", label: "Malfoid visits London and the Dursleys?!"}
+      - {url: "https://www.youtube.com/watch?v=TYZjaVepLNI", label: "Malfoid wants to know...."}
     tags: [video, archive]
   - id: "creator-ma-viperstudios3"
     thumb: "https://i.ytimg.com/vi/6N93Y3RJvE0/hqdefault.jpg"
@@ -41525,6 +41527,12 @@ works:
     summary: "Malfoid videos by ViperStudios3, archived on the M.A. (Malfoid Archive)."
     videos:
       - {url: "https://www.youtube.com/watch?v=6N93Y3RJvE0", label: "The Draconia Affair Episode 5: Let's go with the Emerald"}
+      - {url: "https://www.youtube.com/watch?v=Wo7luXWFJTI", label: "Doing the Draconia Malfoy trend and trying some new tools and techniques!"}
+      - {url: "https://www.youtube.com/watch?v=nrFaRFRvbfA", label: "Harry x Malfoid Halloween special"}
+      - {url: "https://www.youtube.com/watch?v=fTZsk39zj-0", label: "The Draconia Affair: Episode 1"}
+      - {url: "https://www.youtube.com/watch?v=I2TFVXfvHjA", label: "The Draconia Affair: Episode 2"}
+      - {url: "https://www.youtube.com/watch?v=4epGjEtVJLw", label: "The Draconia Affair: Episode 3"}
+      - {url: "https://www.youtube.com/watch?v=TBOrRa1_3-w", label: "The Draconia Affair: Episode 4"}
     tags: [video, archive]
   - id: "creator-ma-frostymckleinbottle"
     thumb: "https://i.ytimg.com/vi/ziGU1BvCcNU/hqdefault.jpg"
@@ -41539,6 +41547,17 @@ works:
     summary: "Malfoid videos by Benjamin A. Oliver, archived on the M.A. (Malfoid Archive)."
     videos:
       - {url: "https://www.youtube.com/watch?v=ziGU1BvCcNU", label: "Harry Is a Girl Malfoy and Malfoy Is a Ferret at the Yule Ball"}
+      - {url: "https://www.youtube.com/watch?v=Kc7TguEREC0", label: "A Word in the Defense of the Malfoid Meme"}
+      - {url: "https://www.youtube.com/watch?v=SI0r-39b2RE", label: "Two Words in Defense of the Malfoid Meme"}
+      - {url: "https://www.youtube.com/watch?v=TlcfYeewW70", label: "Three Words In Defense of the Malfoid Meme - Into the Draconiaverse"}
+      - {url: "https://www.youtube.com/watch?v=EEixb1dAJqU", label: "Four Words in Defense of the Malfoid Meme - Live Action Yule Ball"}
+      - {url: "https://www.youtube.com/watch?v=sbQicsoQRcQ", label: "Malfoid is Absolutely Covered in Nargles"}
+      - {url: "https://www.youtube.com/watch?v=pJpe-kVlbz8", label: "Happy Tsunderween from the Draconiaverse (In Support of the Malfoid Meme)"}
+      - {url: "https://www.youtube.com/watch?v=IYbvh3hK3rE", label: "Five Words in Defense of the Malfoid Meme - Draconia And The Cursed Children"}
+      - {url: "https://www.youtube.com/watch?v=CXs5CXWY-BU", label: "Hogwarts, but It’s a Mass Effect Game | Malfoid Effect"}
+      - {url: "https://www.youtube.com/watch?v=11pV2UFsdiw", label: "Weasley is our Queen - Twintails Malfoid"}
+      - {url: "https://www.youtube.com/watch?v=v4wFCAPumm0", label: "Bring Your Potter to Game Night - Twintails Malfoid Hosts the Draconiaverse"}
+      - {url: "https://www.youtube.com/watch?v=7oRezsTEQCY", label: "A Very Malfoid Thanksgiving at Ilvermorny"}
     tags: [video, archive]
   - id: "creator-ma-viralglitchez"
     thumb: "https://i.ytimg.com/vi/AaAhsy3iZrU/hqdefault.jpg"
@@ -41568,6 +41587,12 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=gGSj1XaLYQU", label: "Moka & Bubba's Wildlife Documentary: The Students of the Castle"}
       - {url: "https://www.youtube.com/watch?v=zJ-P-26NZ6w", label: "WHO RUNS THE DUNGEON? | Draconia Malfoid Rap (Official Music Video) Dok-Verse"}
+      - {url: "https://www.youtube.com/watch?v=DuNKNQZHK_0", label: "Say It In The Dark — Harry x Malfoid | Anime Metal Duet (Fem Draco AU)"}
+      - {url: "https://www.youtube.com/watch?v=KrsXKTEI-vs", label: "Harry Potter X Draconia Malfoid | \"Tell Me That You Hate Me\" Music Video"}
+      - {url: "https://www.youtube.com/watch?v=SYw75a-aA4M", label: "Harry & Draconia - Tell Me It Was Worth It | Sad Harry Potter Music Video"}
+      - {url: "https://www.youtube.com/watch?v=IVyY5omz30w", label: "SCAR & SILVER | Harry Potter as a Halloween Anime Opening (Harry x Draconia)"}
+      - {url: "https://www.youtube.com/watch?v=WUoQS0_nI-E", label: "Dangers of Yearning (Malfoid) | Guest Star @DoktorPlague115 | Pop x Death Metal Music Video"}
+      - {url: "https://www.youtube.com/watch?v=DCgVnzObN3w", label: "\"Nothing New Going On With Draconia\" | A BubbaAi Vlog"}
     tags: [video, archive]
   - id: "creator-ma-mversefilms"
     thumb: "https://i.ytimg.com/vi/0omrnmievms/hqdefault.jpg"
@@ -41582,6 +41607,9 @@ works:
     summary: "Malfoid videos by Malfoy Verse, archived on the M.A. (Malfoid Archive)."
     videos:
       - {url: "https://www.youtube.com/watch?v=0omrnmievms", label: "Goodbye, Malfoy —The Fracture | The Final Chapter (Full Cinematic Film 4K) #Foyege #WB #MalfoyFemale"}
+      - {url: "https://www.youtube.com/watch?v=4ezYZR_A9ms", label: "The Malfoy Diaries 🐍 | Female Draco Malfoy × 5 Original Songs | Dark Pop Playlist"}
+      - {url: "https://www.youtube.com/watch?v=FboJLyWTE2s", label: "[Official] Almost Us (Forbidden Love Ver.) | Harry × Female Malfoy Duet | Lyric Video"}
+      - {url: "https://www.youtube.com/watch?v=sZbC5eRSpTo", label: "[MVerse] #1 The Gathering Darkness | Female Malfoy – A Cinematic Fan Film #Foyege"}
     tags: [video, archive]
   - id: "creator-kaosjammo"
     thumb: "https://i.ytimg.com/vi/B5_opXgMG0k/hqdefault.jpg"
@@ -41608,6 +41636,8 @@ works:
     summary: "Posts Malfoid videos on YouTube. The videos listed below are embedded."
     videos:
       - {url: "https://www.youtube.com/watch?v=BwUa9r9OS7M", label: "Moral Support | Harry & Malfoid"}
+      - {url: "https://www.youtube.com/watch?v=wmE8e2rVPr4", label: "Just Another Day | Harry x Malfoid"}
+      - {url: "https://www.youtube.com/watch?v=H0VQJoAggp8", label: "Encouraging Collaboration | Harry & Malfoid"}
     tags: [video, youtube]
   - id: "creator-k-o-e-p-k-e"
     thumb: "https://i.ytimg.com/vi/-T1RE4o5LTU/hqdefault.jpg"
@@ -41621,6 +41651,10 @@ works:
     summary: "Posts Malfoid videos on YouTube. The videos listed below are embedded."
     videos:
       - {url: "https://www.youtube.com/watch?v=-T1RE4o5LTU", label: "Malfoid - I Would Rather Live | Harry Potter x Draconia Malfoy (Official Music Video)"}
+      - {url: "https://www.youtube.com/watch?v=muTDj9YUWk8", label: "Malfoid – I Hate That I Want You | Draconia Malfoy x Harry Potter (Official Music Video)"}
+      - {url: "https://www.youtube.com/watch?v=9kKozhLLz8g", label: "Malfoid -- The One I Was Born to Hate | Draconia Malfoy x Harry Potter (Official Music Video)"}
+      - {url: "https://www.youtube.com/watch?v=I8kSyZgpX64", label: "Malfoid - If I Could Lose This Name | Draconia Malfoy x Harry Potter (Official Music Video)"}
+      - {url: "https://www.youtube.com/watch?v=8sIq3a52rXk", label: "Malfoid - Every Little Thing About You | Harry Potter x Draconia Malfoy (Official Music Video)"}
     tags: [video, youtube]
   - id: "creator-oopsthatsyou"
     thumb: "https://i.ytimg.com/vi/zo8ZGhnu9q8/hqdefault.jpg"
@@ -41634,6 +41668,7 @@ works:
     summary: "Posts Malfoid videos on YouTube. The videos listed below are embedded."
     videos:
       - {url: "https://www.youtube.com/watch?v=zo8ZGhnu9q8", label: "Draconia Malfoid's Lonely Christmas | All I Have Is Snow ❄️ | Official Music Video"}
+      - {url: "https://www.youtube.com/watch?v=Cdj_bAoYmSU", label: "Draconia Malfoid asks me for a Date And Things Got Romantic 💚"}
     tags: [video, youtube]
   - id: "creator-sagasongcinema"
     thumb: "https://i.ytimg.com/vi/WAIksnKdns8/hqdefault.jpg"
@@ -41647,6 +41682,8 @@ works:
     summary: "Posts Malfoid videos on YouTube. The videos listed below are embedded."
     videos:
       - {url: "https://www.youtube.com/watch?v=WAIksnKdns8", label: "Too Close | MALFOID EP.03 — One Spoon Between Us"}
+      - {url: "https://www.youtube.com/watch?v=-vTbs4J5F3o", label: "Unlike Me | MALFOID EP.01 — The Boy Who Didn't Look Back"}
+      - {url: "https://www.youtube.com/watch?v=5Ju1-pxTBzE", label: "I Never Blink First | MALFOID — Her Untold Songs (EP.02)"}
     tags: [video, youtube]
   - id: "creator-thatstupidcomputer"
     thumb: "https://i.ytimg.com/vi/Nm8jaOAQ3jk/hqdefault.jpg"
@@ -41686,6 +41723,7 @@ works:
     summary: "Posts Malfoid videos on YouTube. The videos listed below are embedded."
     videos:
       - {url: "https://www.youtube.com/watch?v=xgd4DspQpcM", label: "The Malfoy Directive | Draconia Malfoy × Harry Potter | Episode 2"}
+      - {url: "https://www.youtube.com/watch?v=0oM2nS3mTlU", label: "So You're Harry Potter? | Draconia Malfoy × Harry Potter | Episode 1"}
     tags: [video, youtube]
   - id: "creator-draconiayoutube"
     thumb: "https://i.ytimg.com/vi/WrmZPFunM7g/hqdefault.jpg"
@@ -41713,6 +41751,8 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=spNG8Aa9DKU", label: "Episode 6 | Snow on the Quidditch Stands: How One Loophole Sparked Umbridge's War"}
       - {url: "https://www.youtube.com/watch?v=zJ6hqjpa8-Y", label: "Why Did She Guard Locked Doors? Harry, Draconia & the Malfoy Manor Warning | S1 Ep 7-8"}
+      - {url: "https://www.youtube.com/watch?v=kFE4-VjhLUw", label: "Before The Ring: She Walked Away From Everything — Harry & Draconia (Full Movie)"}
+      - {url: "https://www.youtube.com/watch?v=Np9WsQGoJGs", label: "How Draconia Malfoy Ended a Corridor Ambush Without Raising Her Wand | Episode 5"}
     tags: [video, youtube]
   - id: "creator-lostchapter"
     thumb: "https://i.ytimg.com/vi/vGtjtQ3kWCA/hqdefault.jpg"
@@ -41753,6 +41793,24 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=jBzq16U-ZWk", label: "[Ep11] Don't Flatter Yourself | 착각하지 마 | Ts malfoy"}
       - {url: "https://www.youtube.com/watch?v=X6YqlJRLOGs", label: "[Ep12] So why keep every letter? | 편지는 왜 다 모아 놨을까 | TS Malfoy"}
+      - {url: "https://www.youtube.com/watch?v=CttKHSH6-Dk", label: "Playing It Cool — She Took the Long Way Home on Purpose | 일부러 돌아가는 길 | TS Malfoy"}
+      - {url: "https://www.youtube.com/watch?v=g1QO__GM0t8", label: "Not Her. Look at Me. | 걔 말고.. | TS Malfoy"}
+      - {url: "https://www.youtube.com/watch?v=FFh-ahK79aA", label: "TS Malfoy’s true feelings revealed by a single snowball | 눈덩이 하나에 속마음 들킨 TS 말포이"}
+      - {url: "https://www.youtube.com/watch?v=BaD_YYsChfE", label: "Not a Date. Don't be late | TSmalfoy"}
+      - {url: "https://www.youtube.com/watch?v=YN6XXlUfC-0", label: "That Wasn't the Plan… | 이럴 생각은 아니었는데… | TSMalfoy | TS말포이"}
+      - {url: "https://www.youtube.com/watch?v=IznuNvTx9Go", label: "Why Didn't She Take the Taxi? | 조금만 더 걷자 | TS Malfoy"}
+      - {url: "https://www.youtube.com/watch?v=IJ5CTw30LGM", label: "Malfoy Lets Her Guard Down | London Swing TS말포이"}
+      - {url: "https://www.youtube.com/watch?v=1w9BTOh8eV4", label: "Why Malfoy Won't Let him Move | TSMalfoy"}
+      - {url: "https://www.youtube.com/watch?v=6swA3Syw5pY", label: "She Swore It Wasn't a Date — Then Took His Hand | 손은 왜 잡아? | TS Malfoy"}
+      - {url: "https://www.youtube.com/watch?v=1K5z1k8Llmk", label: "Malfoy Came Back | 널 두고 갈 순 없잖아 | TSMalfoy | TS말포이"}
+      - {url: "https://www.youtube.com/watch?v=cZJg0bGhTWo", label: "She Walked Ahead, But Kept Looking Back | 어딜 봐? | TS Malfoy"}
+      - {url: "https://www.youtube.com/watch?v=XIR1Gg6jtys", label: "60 Hours to Make Malfoy Say \"I Love You\" | 60시간 갈아 넣은 고백 | TS Malfoy"}
+      - {url: "https://www.youtube.com/watch?v=7Gegu3MVXXU", label: "[Ep01] She Fixed His Tie… Then Refused to Tell Him Her Name | 첫만남 | TS Malfoy"}
+      - {url: "https://www.youtube.com/watch?v=8APrCf9RIQs", label: "[Ep03] She Walked Into the Dark Woods for Him… and Swore It Meant Nothing | 어두운 숲 | TS Malfoy"}
+      - {url: "https://www.youtube.com/watch?v=U7vujJ6b7zM", label: "[Ep04] \"Keep It. I've Got Dozens.\" — She Only Had One | 리본 · 언젠가 | TS Malfoy"}
+      - {url: "https://www.youtube.com/watch?v=kMuRumT4cJQ", label: "[Ep05] She Wanted the Last Copy… He Wanted a Saturday | 마지막 한 권 | TS Malfoy"}
+      - {url: "https://www.youtube.com/watch?v=JnY_dzjl024", label: "[Ep06] It Was Just Practice… Until the Potion Wore Off | 연습일 뿐이었는데 | TS Malfoy"}
+      - {url: "https://www.youtube.com/watch?v=8UYHJbZkgHA", label: "Malfoy in Seoul… She Swore It Wasn't a Tour | 말포이 인 서울 | TS Malfoy"}
     tags: [video, youtube]
   - id: "creator-simuruk"
     thumb: "https://i.ytimg.com/vi/U00XNRuqpa4/hqdefault.jpg"
@@ -41779,6 +41837,9 @@ works:
     summary: "Posts Malfoid videos on YouTube. The videos listed below are embedded."
     videos:
       - {url: "https://www.youtube.com/watch?v=YeyNcsJksBY", label: "🎄 Merry Christmas, Here With You ❤️ | Harry Potter & Draconia Malfoy"}
+      - {url: "https://www.youtube.com/watch?v=zi6xMmfJen4", label: "DRACONIA MALFOY & HARRY POTTER - A LITTLE TOO LATE"}
+      - {url: "https://www.youtube.com/watch?v=PrqvbZwok4Y", label: "Between Winter and Spring ❄️🌸 | A Draconia Malfoy & Harry Potter Love Story | AI Music Video"}
+      - {url: "https://www.youtube.com/watch?v=6sO0otES3j0", label: "Draconia Malfoy ❤ | Christmas Feels So Cold Without You ❄️🎄"}
     tags: [video, youtube]
   - id: "creator-arjaketabugader"
     thumb: "https://i.ytimg.com/vi/rIL-m_DxWyI/hqdefault.jpg"
@@ -41792,6 +41853,10 @@ works:
     summary: "Posts Malfoid videos on YouTube. The videos listed below are embedded."
     videos:
       - {url: "https://www.youtube.com/watch?v=rIL-m_DxWyI", label: "Forbidden Love Draconia Malfoid (Christmas Special Episode) #malfoid #draconia #drarry #lovestory"}
+      - {url: "https://www.youtube.com/watch?v=mOwxbfiKYOU", label: "FORBIDDEN LOVE (Draconia x Harry Series) EPISODE 01"}
+      - {url: "https://www.youtube.com/watch?v=W_A5jKqc0wg", label: "FORBIDDEN LOVE EPISODE 2 (DRACONIA X HARRY SERIES) #draconia #malfoid #drarry #lovestory #forbidden"}
+      - {url: "https://www.youtube.com/watch?v=p_4hmtHD3E4", label: "Forbidden Love Episode 3 (malfoidxpotter) #malfoid #draconia #drarry #harry #lovestory #forbidden"}
+      - {url: "https://www.youtube.com/watch?v=kGoZmGDLQbw", label: "Forbidden Love (Music Video) Song Title: I still Choose you. #malfoyxharry #draconia #malfoid"}
     tags: [video, youtube]
   - id: "creator-phasmid"
     thumb: "https://i.ytimg.com/vi/BW98tbtXiMc/hqdefault.jpg"
@@ -41831,6 +41896,7 @@ works:
     summary: "Posts Malfoid videos on YouTube. The videos listed below are embedded."
     videos:
       - {url: "https://www.youtube.com/watch?v=uTAXDsHXGUM", label: "Malfoid Act 1 Scene 5.2 to 6.4"}
+      - {url: "https://www.youtube.com/watch?v=hKOWxtoEfho", label: "Malfoid - Act 1 Scene 1 to 5.1"}
     tags: [video, youtube]
   - id: "creator-cauldrohn"
     thumb: "https://i.ytimg.com/vi/7yOqFApdihw/hqdefault.jpg"
@@ -41857,6 +41923,7 @@ works:
     summary: "Posts Malfoid videos on YouTube. The videos listed below are embedded."
     videos:
       - {url: "https://www.youtube.com/watch?v=r_E2cj5gxdo", label: "Malfoid 😭💔 But The Truth Will Make You Cry! (Full Movie)"}
+      - {url: "https://www.youtube.com/watch?v=5a5x2HDKnJo", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP 20"}
     tags: [video, youtube]
   - id: "creator-namplume"
     thumb: "https://i.ytimg.com/vi/LvtqXz5qQEA/hqdefault.jpg"
@@ -41870,6 +41937,14 @@ works:
     summary: "Posts Malfoid videos on YouTube. The videos listed below are embedded."
     videos:
       - {url: "https://www.youtube.com/watch?v=LvtqXz5qQEA", label: "[Malfoid] Book 1- Chapter 10"}
+      - {url: "https://www.youtube.com/watch?v=iX0hmKpOLpc", label: "[Malfoid] Book 1- Chapter 1"}
+      - {url: "https://www.youtube.com/watch?v=IPGCSeKsojE", label: "[Malfoid] Book 1- Chapter 2"}
+      - {url: "https://www.youtube.com/watch?v=p6KNMLTc_Uo", label: "[Malfoid] Book 1- Chapter 3"}
+      - {url: "https://www.youtube.com/watch?v=lUF1AalHv0k", label: "[Malfoid] Book 1- Chapter 4"}
+      - {url: "https://www.youtube.com/watch?v=Y6jlJ7i_d3o", label: "[Malfoid] Book 1- Chapter 5"}
+      - {url: "https://www.youtube.com/watch?v=ENWTebfFYio", label: "[Malfoid] Book 1- Chapter 6"}
+      - {url: "https://www.youtube.com/watch?v=ZoG7Xm_1zAg", label: "[Malfoid] Book 1- Chapter 7"}
+      - {url: "https://www.youtube.com/watch?v=hQNgKWy3WHU", label: "[Malfoid] Book 1- Chapter 9"}
     tags: [video, youtube]
   - id: "creator-therestrictedshelf"
     thumb: "https://i.ytimg.com/vi/ott5Wi723_0/hqdefault.jpg"
@@ -41911,6 +41986,53 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=xF2SrtzBGSM", label: "Draconia Ep - 44"}
       - {url: "https://www.youtube.com/watch?v=Kl0mtPeoxSA", label: "Draconia Ep - 45"}
+      - {url: "https://www.youtube.com/watch?v=mi7QkotBgiw", label: "Draconia and Harry secret experiment!! - Ep. 1"}
+      - {url: "https://www.youtube.com/watch?v=meXrGarLso4", label: "Why Draconia Can't Stay Away From Harry - Ep. 2"}
+      - {url: "https://www.youtube.com/watch?v=wwTYcNG4MKg", label: "Draconia and Harry Never Expected This Potion - Ep. 3"}
+      - {url: "https://www.youtube.com/watch?v=r2z6XfDsNTo", label: "Draconia's Secret Feelings For Harry - Ep. 4"}
+      - {url: "https://www.youtube.com/watch?v=K27JK0gTsIs", label: "Draconia and Harry Almost Got Caught - Ep. 5"}
+      - {url: "https://www.youtube.com/watch?v=FZL7po8150Y", label: "Draconia and Harry: The Weight of Silver - Ep 6"}
+      - {url: "https://www.youtube.com/watch?v=cQvzAwLcfkA", label: "Draconia and Harry: Fractured Allegiance - Ep 7"}
+      - {url: "https://www.youtube.com/watch?v=8wEDIlz7oSA", label: "Draconia and Harry - Ep 8"}
+      - {url: "https://www.youtube.com/watch?v=fGsKe-14BLE", label: "Draconia and Harry - Ep 9"}
+      - {url: "https://www.youtube.com/watch?v=dnwaphU1q-4", label: "Draconia and Harry - Ep 10"}
+      - {url: "https://www.youtube.com/watch?v=EmFimvQxrF8", label: "Draconia and Harry - Ep 11"}
+      - {url: "https://www.youtube.com/watch?v=aW9IQQZ9vus", label: "Draconia and Harry - Ep 12"}
+      - {url: "https://www.youtube.com/watch?v=VZznkFwwiso", label: "Draconia and Harry - Ep 13"}
+      - {url: "https://www.youtube.com/watch?v=rycQwjm8n0k", label: "Draconia and Harry - Ep 14"}
+      - {url: "https://www.youtube.com/watch?v=oOSgILLOC6k", label: "Draconia and Harry - Ep 15"}
+      - {url: "https://www.youtube.com/watch?v=1ThI8ytEDQc", label: "Draconia and Harry - Ep 16"}
+      - {url: "https://www.youtube.com/watch?v=oDLmRyaJn5s", label: "Draconia and Harry - Ep 17"}
+      - {url: "https://www.youtube.com/watch?v=EpIWznunKEM", label: "Draconia and Harry - Ep 18"}
+      - {url: "https://www.youtube.com/watch?v=pboD9o4Lnos", label: "Draconia and Harry - Ep 19"}
+      - {url: "https://www.youtube.com/watch?v=97p6IkApFNM", label: "Draconia and Harry - Ep 20"}
+      - {url: "https://www.youtube.com/watch?v=NV8HKaZPDuI", label: "Draconia and Harry Animated - Ep 1"}
+      - {url: "https://www.youtube.com/watch?v=l6oYDlwN5jw", label: "Draconia and Harry - Ep 21"}
+      - {url: "https://www.youtube.com/watch?v=nU80FU3CSj4", label: "Draconia and Harry - Ep 22"}
+      - {url: "https://www.youtube.com/watch?v=k3O5FkFmFpg", label: "Draconia and Harry Animated - Ep 2"}
+      - {url: "https://www.youtube.com/watch?v=eqMu0Ko7344", label: "Draconia and Harry - Ep 23"}
+      - {url: "https://www.youtube.com/watch?v=uAVQNpRxqUU", label: "Draconia and Harry Animated - Ep 3"}
+      - {url: "https://www.youtube.com/watch?v=hE8G6vpY9QA", label: "Draconia and Harry - Ep 24"}
+      - {url: "https://www.youtube.com/watch?v=WX9mFLVL39g", label: "Draconia and Harry Animated - Ep 4"}
+      - {url: "https://www.youtube.com/watch?v=vF5-sqp9tAg", label: "Draconia and Harry - Ep 25"}
+      - {url: "https://www.youtube.com/watch?v=WxMPnJ8M6Ug", label: "Draconia and Harry - Ep 26​"}
+      - {url: "https://www.youtube.com/watch?v=jPtt8uUl0I4", label: "Draconia and Harry - Ep 27"}
+      - {url: "https://www.youtube.com/watch?v=Xuy2q3AtLng", label: "Draconia and Harry - Ep 28"}
+      - {url: "https://www.youtube.com/watch?v=hPYaFZWYorc", label: "Draconia and Harry - Ep 29"}
+      - {url: "https://www.youtube.com/watch?v=a4Tpkt_6_pU", label: "Draconia & Harry - Ep 30"}
+      - {url: "https://www.youtube.com/watch?v=uFAfKa3RWFc", label: "Draconia & Harry - Ep 31"}
+      - {url: "https://www.youtube.com/watch?v=gRggERkef4Y", label: "Draconia & Harry - Ep 32"}
+      - {url: "https://www.youtube.com/watch?v=eaO53QgkIkk", label: "Draconia & Harry - Ep 33"}
+      - {url: "https://www.youtube.com/watch?v=K3FiEB26SxU", label: "Draconia & Harry Ep - 34"}
+      - {url: "https://www.youtube.com/watch?v=jVoXyxwK8Ls", label: "Draconia y Harry Ep - 35"}
+      - {url: "https://www.youtube.com/watch?v=Nk5mzxFwubU", label: "Draconia & Harry - Ep 36"}
+      - {url: "https://www.youtube.com/watch?v=kPotZ3urMJU", label: "Draconia & Harry - Ep 37"}
+      - {url: "https://www.youtube.com/watch?v=8nByfcuwfMQ", label: "Draconia & Harry - Ep 38"}
+      - {url: "https://www.youtube.com/watch?v=fIDswSprCU8", label: "Draconia & Harry Ep - 39"}
+      - {url: "https://www.youtube.com/watch?v=bqis690TTI0", label: "Draconia & Harry - Ep 40"}
+      - {url: "https://www.youtube.com/watch?v=ghx3E4l551Q", label: "Draconia & Harry - Ep 41"}
+      - {url: "https://www.youtube.com/watch?v=K4Ij-luspaA", label: "Draconia & Harry - Ep 42"}
+      - {url: "https://www.youtube.com/watch?v=3lD07Z_UoXc", label: "Draconia - Ep 43"}
     tags: [video, archive]
   - id: "creator-ma-bangyyy6438"
     thumb: "https://i.ytimg.com/vi/mhtfcdM8xQc/hqdefault.jpg"
@@ -41938,6 +42060,7 @@ works:
     summary: "Posts Malfoid videos on YouTube. The videos listed below are embedded."
     videos:
       - {url: "https://www.youtube.com/watch?v=PmrJgLvDe2w", label: "Quidditch Introductions Part 2 | Azkaban Alumni Series Ep. 9"}
+      - {url: "https://www.youtube.com/watch?v=8FoQylKtnLM", label: "Draconia Malfoid Vs. Pansy Parkinson (Fan Created Anime Short)"}
     tags: [video, youtube]
   - id: "creator-teatimeat3"
     thumb: "https://i.ytimg.com/vi/GoaKkoNXNe0/hqdefault.jpg"
@@ -41967,6 +42090,30 @@ works:
       - {url: "https://www.youtube.com/watch?v=bBCCo6rP7Hw", label: "Malfoid x Potter: Meet the Parents (feat. Lucius and Narcissa Malfoy)", also: ["https://malfoid.duckdns.org/stories/Dinodragonbooboo%20STUDIO%20%28dinodragonbooboo%29/2026-12-03%20Malfoid%20x%20Potter%EF%BC%9A%20Meet%20the%20Parents%20%28feat.%20Lucius%20and%20Narcissa%20Malfoy%29.mp4"]}
       - {url: "https://www.youtube.com/watch?v=YGEPcerE-YQ", label: "Malfoid x Potter | The Weight of a Name – Christmas Special 2", also: ["https://malfoid.duckdns.org/video/Dinodragonbooboo%20STUDIO%20%28dinodragonbooboo%29/2026-12-05%20Malfoid%20x%20Potter%20%EF%BD%9C%20The%20Weight%20of%20a%20Name%20%E2%80%93%20Christmas%20Special%202.mp4"]}
       - {url: "https://www.youtube.com/watch?v=_k2QjilUY34", label: "Malfoid x Potter | The Chosen One Chooses Her : a fanmade malfoid and potter story"}
+      - {url: "https://www.youtube.com/watch?v=j_gGzEkFQEs", label: "Malfoid x Potter:The Dance She Wanted: A fan made genderbend malfoy and potter story"}
+      - {url: "https://www.youtube.com/watch?v=9IxMsoYc8FI", label: "Malfoid x Potter: She Was Afraid to Fly, until Harry Held Her ❤️🦅| a fanmade malfoy and potter story"}
+      - {url: "https://www.youtube.com/watch?v=_SyvkgLLvO8", label: "The Gryffindor Scarf: a fan made genderbend malfoid and potter story"}
+      - {url: "https://www.youtube.com/watch?v=PnEJq11UXjw", label: "Malfoid x Potter: Taste of Your Own Medicine: a fan made genderbend malfoid and potter story 🧪💜"}
+      - {url: "https://www.youtube.com/watch?v=AUSAZtl40RM", label: "Malfoid x Potter: Roots of Affection | Fanfiction: a fanmade malfoid, mandrake and potter story.🌱💚"}
+      - {url: "https://www.youtube.com/watch?v=47PpqkQxVGo", label: "Malfoid x Potter: The Pureblood Slip - Malfoid Almost Confesses: a fanmade malfoid and potter story."}
+      - {url: "https://www.youtube.com/watch?v=neWgkzSiHdw", label: "Malfoid x Potter :Halloween Special | Midnight, Mist, and Malfoid"}
+      - {url: "https://www.youtube.com/watch?v=QKU916W22Po", label: "Malfoid x Potter: Halloween Special 2 | Midnight Lanterns and Pride | Halloween Romance"}
+      - {url: "https://www.youtube.com/watch?v=WYnKeq8f4DM", label: "Malfoid x Potter : “Touch Him and Die! | Malfoy’s Ancient Magic Awakens”"}
+      - {url: "https://www.youtube.com/watch?v=E6iLi464WUM", label: "Malfoid x Potter | A Magical Shopping Trip… or a Secret Date? : a fanmade malfoid and potter story."}
+      - {url: "https://www.youtube.com/watch?v=chaaE2nDjDo", label: "Malfoid x Potter: The Slytherin Tsundere"}
+      - {url: "https://www.youtube.com/watch?v=v-LhZu72Li0", label: "Malfoid x Potter: Malfoy's Daydreaming Fantasies : a fanmade malfoid and potter story."}
+      - {url: "https://www.youtube.com/watch?v=sSgTHPuuHFs", label: "Malfoid x Potter: She Was Always the One He Wanted | a fanmade malfoid and potter story."}
+      - {url: "https://www.youtube.com/watch?v=4SzRqCK3aTc", label: "\"Stoop Low to You\" - Luvén | Malfoid's Song for Potter (Official Music Video)"}
+      - {url: "https://www.youtube.com/watch?v=plJHfyAmpts", label: "Malfoid x Potter — A Werewolf, a Shield, and a Secret Love: a fanmade malfoid and potter story"}
+      - {url: "https://www.youtube.com/watch?v=YylQeAwe0nQ", label: "Malfoid x Potter — The Curse of Love: Malfoy’s Breaking Point : a fanmade malfoid and potter story"}
+      - {url: "https://www.youtube.com/watch?v=EnKNn66WEoQ", label: "Malfoid x Potter: The Mirror of Erised: a fanmade malfoid and potter story @dinodragonbooboo"}
+      - {url: "https://www.youtube.com/watch?v=otQvQJX1LaE", label: "Malfoid x Potter : The Confession That Brought Him Back to Life | a fanmade malfoid and potter story"}
+      - {url: "https://www.youtube.com/watch?v=Z7jFAWNy0_8", label: "Malfoid x Potter: The Stag's Shield | Potter's Hidden Power Awakens!"}
+      - {url: "https://www.youtube.com/watch?v=mPTr7plZHF0", label: "Malfoid x Potter: Malfoy's Jealous Confession to Potter | a fanmade malfoid and potter story"}
+      - {url: "https://www.youtube.com/watch?v=lxRLFafpu94", label: "Malfoid x Potter: An Accidental Kiss?! | Unlucky Charms & Unintended Consequences"}
+      - {url: "https://www.youtube.com/watch?v=aqUnbf2f_os", label: "Malfoid x Potter: There's Always a Room for You and Me :a fanmade malfoid and potter story"}
+      - {url: "https://www.youtube.com/watch?v=aqhqS7SGQh8", label: "Malfoid x Potter: A Hairy Situation! | Harry Accidentally Changes Malfoy's Hair!"}
+      - {url: "https://www.youtube.com/watch?v=azBbCA0xol8", label: "Malfoid x Potter: No Mistletoe Needed : a fanmade malfoid and potter story - Christmas Special"}
     tags: [video, archive]
   - id: "creator-ma-yolu-0821"
     thumb: "https://i.ytimg.com/vi/3jpvbnEPWgc/hqdefault.jpg"
@@ -41981,6 +42128,11 @@ works:
     summary: "Malfoid videos by Yolu, archived on the M.A. (Malfoid Archive)."
     videos:
       - {url: "https://www.youtube.com/watch?v=3jpvbnEPWgc", label: "Would Malfoid Ever Act Rashly for Him? — The Night Before the Ministry — Ch.3: Departure"}
+      - {url: "https://www.youtube.com/watch?v=2bT3k592Ot0", label: "Would the Malfoid Heiress Ever Fall for Harry Potter?"}
+      - {url: "https://www.youtube.com/watch?v=leUPe47vFZI", label: "Will Draconia Malfoid Pick Her, No Second Thoughts? — The Black Lake"}
+      - {url: "https://www.youtube.com/watch?v=KDZAgCCRkyg", label: "Wouldn't Draconia Malfoid Ask Harry Potter to the Ball?"}
+      - {url: "https://www.youtube.com/watch?v=pqa5O_fKT7s", label: "Take an Expelliarmus From Malfoid — School Arc: Ch. 1, Before Departure"}
+      - {url: "https://www.youtube.com/watch?v=M1-jl3VeW2g", label: "Only for Him: Draconia's Pride — Omen Arc: Ch.2 Before Departure"}
     tags: [video, archive]
   - id: "creator-ma-malfoid-k"
     thumb: "https://i.ytimg.com/vi/OatQeXDP_2w/hqdefault.jpg"
@@ -41993,6 +42145,24 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=GHt15vHPtK4", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.13", also: ["https://malfoid.duckdns.org/video/malfoid-K/2026-11-30%20malfoid%20%EF%BD%9C%20%ED%95%B4%EB%A6%AC%EA%BC%AC%EC%8B%9C%EA%B8%B0%EF%BC%9A%20Make%20Harry%20Fall%20for%20Me%20%F0%9F%92%98%EF%BD%9C%20EP.13.mp4"]}
       - {url: "https://www.youtube.com/watch?v=OatQeXDP_2w", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.19"}
+      - {url: "https://www.youtube.com/watch?v=LdKW0t4pYYo", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.01"}
+      - {url: "https://www.youtube.com/watch?v=4ViBEN1bDWc", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.02"}
+      - {url: "https://www.youtube.com/watch?v=DYgQtwE_C0g", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.03"}
+      - {url: "https://www.youtube.com/watch?v=hu_evivwRbQ", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.04"}
+      - {url: "https://www.youtube.com/watch?v=zLdBJ0Ja1xI", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.05"}
+      - {url: "https://www.youtube.com/watch?v=rAIKgnftcec", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.06"}
+      - {url: "https://www.youtube.com/watch?v=zbQz7dUU3gk", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.01~07"}
+      - {url: "https://www.youtube.com/watch?v=OcB5DSxcBhU", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.08"}
+      - {url: "https://www.youtube.com/watch?v=y1SJuK4WIXw", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.09"}
+      - {url: "https://www.youtube.com/watch?v=bbFTGA5X3P4", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.10"}
+      - {url: "https://www.youtube.com/watch?v=sYutFPiC0Cg", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.11"}
+      - {url: "https://www.youtube.com/watch?v=52cWpljo84A", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.12"}
+      - {url: "https://www.youtube.com/watch?v=SF6NhxosVbI", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.14"}
+      - {url: "https://www.youtube.com/watch?v=GJuSSNLRM4A", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.15"}
+      - {url: "https://www.youtube.com/watch?v=-vFUHrtIm4A", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.16"}
+      - {url: "https://www.youtube.com/watch?v=dX3GXouz88g", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.17"}
+      - {url: "https://www.youtube.com/watch?v=mLwMtiiItT8", label: "malfoid | Neville Falls for Malfoy?! (해리꼬시기)💘| EP.07~13"}
+      - {url: "https://www.youtube.com/watch?v=nP2PCZIzcfQ", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.18"}
     language: "English"
     added: 2026-12-08
     summary: "Malfoid videos by malfoid-K, archived on the M.A. (Malfoid Archive)."
@@ -42011,6 +42181,13 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=5Yq45XxT42Y", label: "Malfoid Year 8 - Meeting the Malfoys Episode 1", also: ["https://malfoid.duckdns.org/video/Drifblim/2026-12-03%20Malfoid%20Year%208%20-%20Meeting%20the%20Malfoys%20Episode%201.mp4"]}
       - {url: "https://www.youtube.com/watch?v=OEJpL1Pm6E4", label: "'Green and Silver' Book 5, Chapter 15, \"The Mistletoe\". A Malfoid fanfic by BerSly26"}
+      - {url: "https://www.youtube.com/watch?v=5j37dM4S9PM", label: "Draconia and the Scarf - Bloopers"}
+      - {url: "https://www.youtube.com/watch?v=OZWpV5TG8Tk", label: "Malfoid Year 4 - Harry and Draconia at the Quidditch World Cup"}
+      - {url: "https://www.youtube.com/watch?v=zKoB8E9dPjs", label: "Malfoid Year 4 - The First Task"}
+      - {url: "https://www.youtube.com/watch?v=x-wknpjI83o", label: "Malfoid Year 4 - The Invitation"}
+      - {url: "https://www.youtube.com/watch?v=V1k8n8kOeRk", label: "Malfoid Year 4 - The Yule Ball"}
+      - {url: "https://www.youtube.com/watch?v=WVuGvsjKSS0", label: "Harry knows how to reset Malfoid's brain"}
+      - {url: "https://www.youtube.com/watch?v=VuthsTpQFgI", label: "What If Malfoid Experimented with Time Travel?"}
     tags: [video, archive]
   - id: "video-yt-qrqamG9uXbo"
     title: "[The Mark] Don't Get Up - Malfoy (Lyric Video) | Malfoid"
@@ -42068,6 +42245,7 @@ works:
     summary: "Malfoy and Harry videos on YouTube by thecux studio."
     videos:
       - {url: "https://www.youtube.com/watch?v=xMz3q1HLut0", label: "Walk Me Through the Snow | Malfoy & Harry Music Video"}
+      - {url: "https://www.youtube.com/watch?v=SDFkUbyQq0I", label: "Harry & Draconia Malfoy's Summer in Korea | She Hates the Summer (MV)"}
     tags: [video, youtube]
   - id: "creator-snowcherry"
     thumb: "https://i.ytimg.com/vi/XentNe6j_PI/hqdefault.jpg"
@@ -42107,6 +42285,7 @@ works:
     summary: "Episodes of the Harry & Malfoy series on YouTube."
     videos:
       - {url: "https://www.youtube.com/watch?v=yXEvnZYZPcY", label: "Harry & Malfoy | He Stole Her Engagement Dance 💘 | S2 EP.05"}
+      - {url: "https://www.youtube.com/watch?v=-Xz5i_uBkhE", label: "malfoid | Make Harry Fall for Me S2 💘 | EP.02 Betrothal Trap"}
     tags: [video, youtube]
   - id: "creator-ma-blinkstudio-o"
     thumb: "https://i.ytimg.com/vi/5buII9PAxK4/hqdefault.jpg"
@@ -42121,6 +42300,10 @@ works:
     summary: "Malfoid videos by Blink Studio, archived on the M.A. (Malfoid Archive)."
     videos:
       - {url: "https://www.youtube.com/watch?v=5buII9PAxK4", label: "Why are you following me!? (TS Malfoy)"}
+      - {url: "https://www.youtube.com/watch?v=7u5dWTWi_I0", label: "Don't steal it.. (TS Malfoy)"}
+      - {url: "https://www.youtube.com/watch?v=WpL29RQGRRQ", label: "Now we’re even! (TS Malfoy)"}
+      - {url: "https://www.youtube.com/watch?v=ch7ltV6F_-c", label: "Don’t you dare fall! (TS Malfoy)"}
+      - {url: "https://www.youtube.com/watch?v=MP4zM8ZNAjs", label: "…So this was all a setup!? (TS Malfoy)"}
     tags: [video, archive]
   - id: "creator-ma-animelifeverse"
     thumb: "https://i.ytimg.com/vi/0zhtP6csguo/hqdefault.jpg"
@@ -42150,6 +42333,15 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=Bz5jG1JmQII", label: "Draconia Malfoid : The Werewolf's Curse（The Girl Who Lived ）（Episode 2）", also: ["https://malfoid.duckdns.org/video/ZODIACELLEZ/2026-12-02%20Draconia%20Malfoid%20%EF%BC%9A%20The%20Werewolf%27s%20Curse%EF%BC%88The%20Girl%20Who%20Lived%20%EF%BC%89%EF%BC%88Episode%202%EF%BC%89.mp4"]}
       - {url: "https://www.youtube.com/watch?v=A6S_p5WwSzY", label: "Draconia Malfoid: Universe 616 – The Fall of Hogwarts"}
+      - {url: "https://www.youtube.com/watch?v=1ib0ZWh9HUI", label: "Malfoid & Potter: Midnight Tales of Hogwarts (Female Draco Malfoy) (Draconia)(Marauder's Map)"}
+      - {url: "https://www.youtube.com/watch?v=eH7q1LEwdrI", label: "Malfoid & Potter: 13 Halloween Surprises (Episode 1)"}
+      - {url: "https://www.youtube.com/watch?v=F-FQ9Tp2ibs", label: "Malfoid & Potter: 13 Halloween Surprises (Episode 2）(Female Draco Malfoy) (Draconia)"}
+      - {url: "https://www.youtube.com/watch?v=omy3QFmy24Y", label: "Malfoid & Potter: The Moon, the Wolf, and the Elf…（13 Halloween Surprises Episode 4）"}
+      - {url: "https://www.youtube.com/watch?v=y9xeaxyf0tM", label: "Malfoid & Potter: 13 Halloween Surprises (Episode 5）(Female Draco Malfoy) (Draconia)"}
+      - {url: "https://www.youtube.com/watch?v=q3i0MT2vjcg", label: "Draconia Malfoid : The Yule Ball Across the Multiverse （Episode 1）"}
+      - {url: "https://www.youtube.com/watch?v=7k4obqlpcJc", label: "Draconia Malfoid : The Yule Ball Across the Multiverse"}
+      - {url: "https://www.youtube.com/watch?v=4RBJMqFh2Pg", label: "Draconia Malfoid : The Yule Ball Across the Multiverse （Episode 2）"}
+      - {url: "https://www.youtube.com/watch?v=de4QPiMIhpo", label: "Draconia Malfoid : The Werewolf's Curse（The Girl Who Lived ）"}
     tags: [video, archive]
   - id: "creator-ma-nandanomics"
     thumb: "https://i.ytimg.com/vi/W_YxtmDbNd8/hqdefault.jpg"
@@ -42164,6 +42356,22 @@ works:
     summary: "Malfoid videos by Nandanomics, archived on the M.A. (Malfoid Archive)."
     videos:
       - {url: "https://www.youtube.com/watch?v=W_YxtmDbNd8", label: "Don’t Roll Your Eyes | Harry × Draconia"}
+      - {url: "https://www.youtube.com/watch?v=yCfb2aESGwk", label: "Was That a Confession—or an Insult? | Harry × Draconia"}
+      - {url: "https://www.youtube.com/watch?v=wimwMPylUwg", label: "The Question Harry Almost Didn’t Ask | Harry × Draconia"}
+      - {url: "https://www.youtube.com/watch?v=fCqSRtj5TT8", label: "She Was Bored. He Wasn’t Ready to Leave. | Harry × Draconia"}
+      - {url: "https://www.youtube.com/watch?v=0rtpJ8P9cQw", label: "Nobody Insults You as Politely as Draconia | Harry × Draconia"}
+      - {url: "https://www.youtube.com/watch?v=7R3bV3lwTD0", label: "Nobody Reads Draconia. Harry Tried. | Harry × Draconia"}
+      - {url: "https://www.youtube.com/watch?v=yOnA1zyzn5k", label: "Harry Skipped the Party for Her | Harry × Draconia"}
+      - {url: "https://www.youtube.com/watch?v=Cqxc2VpjXQ8", label: "Do Not Tell Me That It Gets Easier | Harry x Draconia | Lyric Video"}
+      - {url: "https://www.youtube.com/watch?v=ceLFj-xlRCc", label: "Draconia Wants Him on Her Side | Harry × Draconia"}
+      - {url: "https://www.youtube.com/watch?v=_euwevFjyLk", label: "Harry Wants Their Relationship Kept Secret | Harry × Draconia | Beside You — Part 1"}
+      - {url: "https://www.youtube.com/watch?v=dbmK_2SzjX4", label: "\"I left him waiting.\" | Harry x Draconia | Beside You - Part II"}
+      - {url: "https://www.youtube.com/watch?v=FFO8J2Lq48Y", label: "Go On and Love Her If You Can | Let Me Be | Harry × Draconia | Lyric Video"}
+      - {url: "https://www.youtube.com/watch?v=_csl4_YQ0jg", label: "What You Gonna Do for Me | Harry x Draconia | Lyric Video"}
+      - {url: "https://www.youtube.com/watch?v=wNu5sL7mIDo", label: "If It’s Real at 2 A.M., It’ll Hold Till 10 A.M. | Sleep on It | Harry × Draconia | Lyric Video"}
+      - {url: "https://www.youtube.com/watch?v=L42uwRfxXy4", label: "She Ran After Him in the Rain | Harry × Draconia | Beside You — Part 4"}
+      - {url: "https://www.youtube.com/watch?v=jfctFgRY7Zo", label: "Sorry | Harry's Version | Harry & Draconia | Lyric Video"}
+      - {url: "https://www.youtube.com/watch?v=dM0v28qUNaw", label: "Sorry | Draconia's Version | Harry & Draconia | Lyric Video"}
     tags: [video, archive]
   - id: "creator-ma-thedefye"
     thumb: "https://i.ytimg.com/vi/9Lxbqa6UYno/hqdefault.jpg"
@@ -42178,6 +42386,10 @@ works:
     summary: "Malfoid videos by Defye, archived on the M.A. (Malfoid Archive)."
     videos:
       - {url: "https://www.youtube.com/watch?v=9Lxbqa6UYno", label: "Defye – Saboteur: Part Deux (Official Lyric Video)"}
+      - {url: "https://www.youtube.com/watch?v=VnVIuO57l3g", label: "Sing Anyway -Defye | A Potter x Malfoid (AMV)"}
+      - {url: "https://www.youtube.com/watch?v=Zn52l2MsbYI", label: "Sing Anyway – Defye | Malfoid × Potter Battle of the Bands (Official Lyric Video)"}
+      - {url: "https://www.youtube.com/watch?v=aNgLKBa7YTY", label: "Sing Anyway? (Dark Lord Reprise) — Defye | Malfoid x Potter Battle of the Bands (Lyric Video)"}
+      - {url: "https://www.youtube.com/watch?v=wjf_8JzoauI", label: "\"Every Insult Is a Harmony\" 🎶 | Malfoid × Potter Lyric Video | Same Key – Defye"}
     tags: [video, archive]
   - id: "video-yt-lJcFSHaFEOg"
     title: "Harry & Lyra Malfoy Funny Moments Compilation #HarryPotter #LyraMalfoy #AnimeAnimation #Hogwarts"
@@ -42214,3 +42426,91 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=uxqBmVUeqLM", label: "Harry & Draconia’s Daughter Meets Her Protector 💚 | Harry Potter AU"}
     tags: [video, youtube]
+  - id: "video-yt-Tv9bhOkEh5s"
+    title: "[The Mark] Fallen Stars - Malfoy (Lyric Video) | Malfoid"
+    first_name: ""
+    kind: video
+    creator: "Batoodlin"
+    url: "https://www.youtube.com/watch?v=Tv9bhOkEh5s"
+    embed: "https://www.youtube.com/watch?v=Tv9bhOkEh5s"
+    language: "English"
+    added: 2026-12-08
+    summary: "A Malfoid video on YouTube by Batoodlin."
+    tags: ["video", "youtube"]
+  - id: "video-yt-9J0yk3Sd-Yk"
+    title: "Don't Tell Me Later - Malfoy (Lyric Video) | Malfoid"
+    first_name: ""
+    kind: video
+    creator: "Batoodlin"
+    url: "https://www.youtube.com/watch?v=9J0yk3Sd-Yk"
+    embed: "https://www.youtube.com/watch?v=9J0yk3Sd-Yk"
+    language: "English"
+    added: 2026-12-08
+    summary: "A Malfoid video on YouTube by Batoodlin."
+    tags: ["video", "youtube"]
+  - id: "video-yt-cQSwAj5IcwI"
+    title: "Project Patronus | Malfoid"
+    first_name: ""
+    kind: video
+    creator: "Batoodlin"
+    url: "https://www.youtube.com/watch?v=cQSwAj5IcwI"
+    embed: "https://www.youtube.com/watch?v=cQSwAj5IcwI"
+    language: "English"
+    added: 2026-12-08
+    summary: "A Malfoid video on YouTube by Batoodlin."
+    tags: ["video", "youtube"]
+  - id: "video-yt-1qn454T3_nU"
+    title: "The Moment Harry and Lyra Malfoy Shocked Everyone #HarryPotter #LyraMalfoy #Hogwarts #AnimeShorts"
+    first_name: ""
+    kind: video
+    creator: "Anime isu english"
+    url: "https://www.youtube.com/watch?v=1qn454T3_nU"
+    embed: "https://www.youtube.com/watch?v=1qn454T3_nU"
+    language: "English"
+    added: 2026-12-08
+    summary: "A Malfoid video on YouTube by Anime isu english."
+    tags: ["video", "youtube"]
+  - id: "video-yt-f9UORTjmGAs"
+    title: "Draconia Malfoy X Harry Potter - Can't get my eyes off | DJ Melody - #melodic #fusion #techno #dj"
+    first_name: ""
+    kind: video
+    creator: "DJ Melody"
+    url: "https://www.youtube.com/watch?v=f9UORTjmGAs"
+    embed: "https://www.youtube.com/watch?v=f9UORTjmGAs"
+    language: "English"
+    added: 2026-12-08
+    summary: "A Malfoid video on YouTube by DJ Melody."
+    tags: ["video", "youtube"]
+  - id: "video-yt-H1YUfgtTtcg"
+    title: "Draconia Malfoy X Harry Potter - Every moment is treasure | DJ Melody - #love #romantic #fusion #fyp"
+    first_name: ""
+    kind: video
+    creator: "DJ Melody"
+    url: "https://www.youtube.com/watch?v=H1YUfgtTtcg"
+    embed: "https://www.youtube.com/watch?v=H1YUfgtTtcg"
+    language: "English"
+    added: 2026-12-08
+    summary: "A Malfoid video on YouTube by DJ Melody."
+    tags: ["video", "youtube"]
+  - id: "video-yt-pblE_KMrB8Q"
+    title: "Draconia Malfoy X Harry Potter - First kiss with you | DJ Melody - #love #melodic #fyp #fusion"
+    first_name: ""
+    kind: video
+    creator: "DJ Melody"
+    url: "https://www.youtube.com/watch?v=pblE_KMrB8Q"
+    embed: "https://www.youtube.com/watch?v=pblE_KMrB8Q"
+    language: "English"
+    added: 2026-12-08
+    summary: "A Malfoid video on YouTube by DJ Melody."
+    tags: ["video", "youtube"]
+  - id: "video-yt-mLVvxlgspPg"
+    title: "Draconia Malfoy X Harry Potter - I am here | DJ Melody - #fypシ #love #fusion #romantic #melodic"
+    first_name: ""
+    kind: video
+    creator: "DJ Melody"
+    url: "https://www.youtube.com/watch?v=mLVvxlgspPg"
+    embed: "https://www.youtube.com/watch?v=mLVvxlgspPg"
+    language: "English"
+    added: 2026-12-08
+    summary: "A Malfoid video on YouTube by DJ Melody."
+    tags: ["video", "youtube"]
