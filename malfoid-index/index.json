@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-08",
-  "count": 4260,
+  "count": 4261,
   "greylisted_count": 692,
   "works": [
     {
@@ -127987,6 +127987,52 @@
       "length": "unknown",
       "format": "other",
       "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-minstrelcool",
+      "title": "MinstrelCool",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "MinstrelCool (@MinstrelCool)",
+      "first_name": "Draco",
+      "url": "https://www.youtube.com/@MinstrelCool",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Fan videos and music videos on YouTube with a female Draco Malfoy and Harry Potter.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=bQYPF65AlrI",
+          "label": "Female Draco Malfoy × Harry Potter | \"STYLE\" Music Video",
+          "also": [
+            "https://malfoid.duckdns.org/music/MinstrelCool/2026-10-30%20MinstrelCool%20-%20Female%20Draco%20Malfoy%20%C3%97%20Harry%20Potter%20%EF%BD%9C%20%EF%BC%82STYLE%EF%BC%82%20Music%20Video%20%5BbQYPF65AlrI%5D%20%5BYT%20bQYPF65AlrI%5D.mp4"
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=rh7_Idwr4-8",
+          "label": "Fem!Draco × Harry | TROUBLE MAKER | HarryPotter",
+          "also": [
+            "https://malfoid.duckdns.org/video/MinstrelCool/2026-11-13%20MinstrelCool%20-%20Fem%21Draco%20%C3%97%20Harry%20%EF%BD%9C%20TROUBLE%20MAKER%20%EF%BD%9C%20HarryPotter%20%5Brh7_Idwr4-8%5D%20%5BYT%20rh7_Idwr4-8%5D.mp4"
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Fs_iTLLOPz8",
+          "label": "Straight Guy Draco HATES \"Fem-Draco\"… Then Shows How It's Done",
+          "also": [
+            "https://malfoid.duckdns.org/video/MinstrelCool/2026-12-07%20MinstrelCool%20-%20Straight%20Guy%20Draco%20HATES%20%EF%BC%82Fem-Draco%EF%BC%82%E2%80%A6%20Then%20Shows%20How%20It%27s%20Done%20%5BFs_iTLLOPz8%5D%20%5BYT%20Fs_iTLLOPz8%5D.mp4"
+          ]
+        }
+      ],
       "items": [],
       "greylisted": false
     },
