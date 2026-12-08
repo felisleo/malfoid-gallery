@@ -545,7 +545,7 @@ entries:
     input: "input/2026-11-06-advent-08.yaml"
     image: "images/2026-11-06-advent-08.jpg"
     planned: 2026-12-08
-    posted:
+    posted: {date: 2026-12-08, x: "https://x.com/rhedak1/status/2130064269245067605"}
   - id: "2026-11-06-advent-09"
     title: "Advent day 9: Christmas market"
     created: 2026-11-06
@@ -727,7 +727,7 @@ entries:
     input: "input/2026-12-01-31days-08.yaml"
     image: "images/2026-12-01-31days-08.jpg"
     planned: 2026-12-08
-    posted:
+    posted: {date: 2026-12-08, x: "https://x.com/rhedak1/status/2130097474153119983"}
   - id: "2026-12-01-31days-09"
     title: "Day 9: A Harry Potter snowman"
     created: 2026-12-01
