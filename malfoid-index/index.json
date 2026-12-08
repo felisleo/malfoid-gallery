@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-08",
-  "count": 4284,
+  "count": 4322,
   "greylisted_count": 694,
   "works": [
     {
@@ -128516,6 +128516,880 @@
       "language": "English",
       "added": "2026-12-08",
       "summary": "An anime opening for a parody about female Malfoy and Harry, by POI36.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-JsID8d4Ehbo",
+      "title": "Draconia and Harry: The Cauldron's Edge - Ep 2",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=JsID8d4Ehbo",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 2 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-oWTwM6Do_vw",
+      "title": "Draconia y Harry: Sombras en el oeste - Ep 3",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=oWTwM6Do_vw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 3 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-yaGE6UxaxH8",
+      "title": "Draconia y Harry: La trampa de la torre - Ep 4",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=yaGE6UxaxH8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 4 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-jOLXy36dtTU",
+      "title": "Draconia and Harry - Ep 6",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=jOLXy36dtTU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 6 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-HfH1jQF4b5o",
+      "title": "Draconia and Harry - Ep 7",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=HfH1jQF4b5o",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 7 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-rw1sVkB5z7k",
+      "title": "Draconia y Harry - Ep 8",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=rw1sVkB5z7k",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 8 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-ItZa8YrRYUU",
+      "title": "Draconia y Harry - Ep 9",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=ItZa8YrRYUU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 9 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-VYSj-FcAmWs",
+      "title": "Draconia y Harry - Ep 10",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=VYSj-FcAmWs",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 10 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-_ts4HjDyT1w",
+      "title": "Draconia y Harry - Ep 11",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=_ts4HjDyT1w",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 11 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-IOM6xjdUYWg",
+      "title": "Draconia y Harry Ep - 12",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=IOM6xjdUYWg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 12 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-sFfmqB0nSmw",
+      "title": "Draconia y Harry Ep - 13",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=sFfmqB0nSmw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 13 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-cXYgYlNhEqc",
+      "title": "Draconia and Harry Ep - 14",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=cXYgYlNhEqc",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 14 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-6pGEYf9QA3g",
+      "title": "Draconia and Harry Ep - 15",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=6pGEYf9QA3g",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 15 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-nZ-9JknsFEo",
+      "title": "Draconia and Harry Ep - 16",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=nZ-9JknsFEo",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 16 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-KWrwmyblcBE",
+      "title": "Draconia and Harry Ep - 17",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=KWrwmyblcBE",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 17 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-X-cYDfdUhL0",
+      "title": "Draconia and Harry Ep - 18",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=X-cYDfdUhL0",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 18 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-LL83SnZh9zw",
+      "title": "Draconia and Harry Ep - 19",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=LL83SnZh9zw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 19 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-BHgbq-MjcLA",
+      "title": "Draconia and Harry Ep - 20",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=BHgbq-MjcLA",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 20 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-JTmKynu-tEw",
+      "title": "Draconia and Harry Ep - 21",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=JTmKynu-tEw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 21 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-y_wVph0X880",
+      "title": "Draconia y Harry Ep - 22",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=y_wVph0X880",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 22 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-4w9p1RiSosA",
+      "title": "Draconia and Harry Ep - 23",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=4w9p1RiSosA",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 23 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-4xARjGkGDKs",
+      "title": "Draconia and Harry Ep - 24",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=4xARjGkGDKs",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 24 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-OFD42rvbCDE",
+      "title": "Draconia and Harry Ep - 25",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=OFD42rvbCDE",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 25 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-cAq7AWiib10",
+      "title": "Draconia and Harry Ep - 26",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=cAq7AWiib10",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 26 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-FdYwI5KeJdA",
+      "title": "Draconia and Harry Ep - 27",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=FdYwI5KeJdA",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 27 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-EUsoblNH8vY",
+      "title": "Draconia and Harry Ep - 28",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=EUsoblNH8vY",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 28 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-9D7G1LJvVgQ",
+      "title": "Draconia and Harry Ep - 30",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=9D7G1LJvVgQ",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 30 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-9IZqQgHngpg",
+      "title": "Draconia and Harry Ep - 31",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=9IZqQgHngpg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 31 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-T2jHlbjRvew",
+      "title": "Draconia y Harry Ep - 32",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=T2jHlbjRvew",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 32 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-EFYD6LxEUKc",
+      "title": "Draconia and Harry Ep - 33",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=EFYD6LxEUKc",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 33 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-0i72v4GY-k8",
+      "title": "Draconia and Harry Ep - 34",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=0i72v4GY-k8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 34 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-r2nvxnwgZbg",
+      "title": "Draconia and Harry Ep - 35",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=r2nvxnwgZbg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 35 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-EHPOXpxcIOo",
+      "title": "Draconia & Harry - Ep 36",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=EHPOXpxcIOo",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 36 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-tG31-eT2mCo",
+      "title": "Draconia and Harry Ep - 37",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=tG31-eT2mCo",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 37 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-H5FSQrUnqQE",
+      "title": "Draconia and Harry Ep - 38",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=H5FSQrUnqQE",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 38 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-2iMUF8-UXMo",
+      "title": "Draconia and Harry Ep - 39",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=2iMUF8-UXMo",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 39 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-r-BkEZ-N7rA",
+      "title": "Draconia Ep 40",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=r-BkEZ-N7rA",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 40 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-q98OGC-QoyM",
+      "title": "Draconia Ep - 41",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=q98OGC-QoyM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Episode 41 of a Draconia and Harry series on YouTube by Galo Gonzalez.",
       "tags": [
         "video",
         "youtube"
