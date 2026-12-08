@@ -2,8 +2,8 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-08",
-  "count": 4323,
-  "greylisted_count": 694,
+  "count": 4324,
+  "greylisted_count": 695,
   "works": [
     {
       "id": "webcomic-malfoid-girl-who-yearned",
@@ -129429,13 +129429,6 @@
           ]
         },
         {
-          "url": "https://www.youtube.com/watch?v=rh7_Idwr4-8",
-          "label": "Fem!Draco × Harry | TROUBLE MAKER | HarryPotter",
-          "also": [
-            "https://malfoid.duckdns.org/video/MinstrelCool/2026-11-13%20MinstrelCool%20-%20Fem%21Draco%20%C3%97%20Harry%20%EF%BD%9C%20TROUBLE%20MAKER%20%EF%BD%9C%20HarryPotter%20%5Brh7_Idwr4-8%5D%20%5BYT%20rh7_Idwr4-8%5D.mp4"
-          ]
-        },
-        {
           "url": "https://www.youtube.com/watch?v=Fs_iTLLOPz8",
           "label": "Straight Guy Draco HATES \"Fem-Draco\"… Then Shows How It's Done",
           "also": [
@@ -147841,6 +147834,31 @@
       "language": "Japanese",
       "added": "2026-12-08",
       "summary": "A Japanese-language video about Potter and Malfoid by ZODIACELLEZ.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": true
+    },
+    {
+      "id": "video-yt-rh7_Idwr4-8",
+      "title": "Fem!Draco × Harry | TROUBLE MAKER | HarryPotter",
+      "kinds": [
+        "video"
+      ],
+      "creator": "MinstrelCool (@MinstrelCool)",
+      "first_name": "Draco",
+      "url": "https://www.youtube.com/watch?v=rh7_Idwr4-8",
+      "also": [
+        "https://malfoid.duckdns.org/video/MinstrelCool/2026-11-13%20MinstrelCool%20-%20Fem%21Draco%20%C3%97%20Harry%20%EF%BD%9C%20TROUBLE%20MAKER%20%EF%BD%9C%20HarryPotter%20%5Brh7_Idwr4-8%5D%20%5BYT%20rh7_Idwr4-8%5D.mp4"
+      ],
+      "language": "Korean",
+      "added": "2026-12-08",
+      "summary": "A music video with a female Draco Malfoy and Harry, set to a Korean song, by MinstrelCool.",
       "tags": [
         "video",
         "youtube"
