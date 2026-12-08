@@ -2,8 +2,8 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-08",
-  "count": 4249,
-  "greylisted_count": 696,
+  "count": 4253,
+  "greylisted_count": 692,
   "works": [
     {
       "id": "webcomic-malfoid-girl-who-yearned",
@@ -34127,6 +34127,11 @@
           "also": [
             "https://malfoid.duckdns.org/video/%E3%82%AB%E3%83%A9_Kara%20%28Kara-r8f%29/2026-11-21%20EP3.5%EF%BC%9A%20Malfoy%20doesn%27t%20get%20hurt%20%28EP4%20preview%29.mp4"
           ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=qUOHOY2X_eA",
+          "label": "[OST] Malfoid - Unspoken",
+          "also": []
         }
       ],
       "items": [],
@@ -126529,6 +126534,249 @@
       "greylisted": false
     },
     {
+      "id": "creator-ma-blinkstudio-o",
+      "title": "Blink Studio",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "Blink Studio (@BlinkStudio_o)",
+      "first_name": "",
+      "url": "https://www.youtube.com/@BlinkStudio_o",
+      "also": [
+        "https://malfoid.duckdns.org/video/Blink%20Studio%20(BlinkStudio_o)/"
+      ],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Malfoid videos by Blink Studio, archived on the M.A. (Malfoid Archive).",
+      "tags": [
+        "video",
+        "archive"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=5buII9PAxK4",
+          "label": "Why are you following me!? (TS Malfoy)",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-ma-animelifeverse",
+      "title": "AnimeLifeVerse",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "AnimeLifeVerse (@AnimeLifeVerse)",
+      "first_name": "",
+      "url": "https://www.youtube.com/@AnimeLifeVerse",
+      "also": [
+        "https://malfoid.duckdns.org/video/AnimeLifeVerse/"
+      ],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Malfoid videos by AnimeLifeVerse, archived on the M.A. (Malfoid Archive).",
+      "tags": [
+        "video",
+        "archive"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=0zhtP6csguo",
+          "label": "Malfoid-san First Love 💚 | Episode 5 – I'll Be There",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-ma-zodiacellez",
+      "title": "ZODIACELLEZ",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "ZODIACELLEZ (@ZODIACELLEZ)",
+      "first_name": "",
+      "url": "https://www.youtube.com/@ZODIACELLEZ",
+      "also": [
+        "https://malfoid.duckdns.org/video/ZODIACELLEZ/"
+      ],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Malfoid videos by ZODIACELLEZ, archived on the M.A. (Malfoid Archive).",
+      "tags": [
+        "video",
+        "archive"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=Bz5jG1JmQII",
+          "label": "Draconia Malfoid : The Werewolf's Curse（The Girl Who Lived ）（Episode 2）",
+          "also": [
+            "https://malfoid.duckdns.org/video/ZODIACELLEZ/2026-12-02%20Draconia%20Malfoid%20%EF%BC%9A%20The%20Werewolf%27s%20Curse%EF%BC%88The%20Girl%20Who%20Lived%20%EF%BC%89%EF%BC%88Episode%202%EF%BC%89.mp4"
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=A6S_p5WwSzY",
+          "label": "Draconia Malfoid: Universe 616 – The Fall of Hogwarts",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-ma-nandanomics",
+      "title": "Nandanomics",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "Nandanomics (@nandanomics)",
+      "first_name": "",
+      "url": "https://www.youtube.com/@nandanomics",
+      "also": [
+        "https://malfoid.duckdns.org/video/Nandanomics/"
+      ],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Malfoid videos by Nandanomics, archived on the M.A. (Malfoid Archive).",
+      "tags": [
+        "video",
+        "archive"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=W_YxtmDbNd8",
+          "label": "Don’t Roll Your Eyes | Harry × Draconia",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-ma-thedefye",
+      "title": "Defye",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "Defye (@TheDefye)",
+      "first_name": "",
+      "url": "https://www.youtube.com/@TheDefye",
+      "also": [
+        "https://malfoid.duckdns.org/video/Defye%20(TheDefye)/"
+      ],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Malfoid videos by Defye, archived on the M.A. (Malfoid Archive).",
+      "tags": [
+        "video",
+        "archive"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=9Lxbqa6UYno",
+          "label": "Defye – Saboteur: Part Deux (Official Lyric Video)",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-lJcFSHaFEOg",
+      "title": "Harry & Lyra Malfoy Funny Moments Compilation #HarryPotter #LyraMalfoy #AnimeAnimation #Hogwarts",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Anime isu english",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=lJcFSHaFEOg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A compilation of funny moments with Harry and Lyra Malfoy, by Anime isu english.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-loKVzMY8dXs",
+      "title": "LOVE WAS NEVER MAGIC | Draconia Malfoy x Harry Potter | The Love That Fate Couldn't Save | Vietsub",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DucBeanSCP",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=loKVzMY8dXs",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A song about Draconia Malfoy and Harry Potter, with a music video by DucBeanSCP.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-malfoiduniversefan",
+      "title": "Malfoid Universe",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "Malfoid Universe (@MalfoidUniverseFan)",
+      "first_name": "",
+      "url": "https://www.youtube.com/@MalfoidUniverseFan",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "Short Harry Potter AU videos about Draconia and Harry's family, on YouTube.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=uxqBmVUeqLM",
+          "label": "Harry & Draconia’s Daughter Meets Her Protector 💚 | Harry Potter AU",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
       "id": "creator-ma-sinofpridez",
       "title": "-ה (PRIDE)",
       "kinds": [
@@ -127534,32 +127782,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-animelifeverse",
-      "title": "AnimeLifeVerse",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "AnimeLifeVerse (@AnimeLifeVerse)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@AnimeLifeVerse",
-      "also": [
-        "https://malfoid.duckdns.org/video/AnimeLifeVerse/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by AnimeLifeVerse, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-animeloversarcofficial",
       "title": "AnimeLoversArc",
       "kinds": [
@@ -128259,32 +128481,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Black Manggo Mad House, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-blinkstudio-o",
-      "title": "Blink Studio",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Blink Studio (@BlinkStudio_o)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@BlinkStudio_o",
-      "also": [
-        "https://malfoid.duckdns.org/video/Blink%20Studio%20(BlinkStudio_o)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Blink Studio, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -129316,32 +129512,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by Dear Summer, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-thedefye",
-      "title": "Defye",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Defye (@TheDefye)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@TheDefye",
-      "also": [
-        "https://malfoid.duckdns.org/video/Defye%20(TheDefye)/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Defye, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"
@@ -134037,32 +134207,6 @@
       "greylisted": true
     },
     {
-      "id": "creator-ma-nandanomics",
-      "title": "Nandanomics",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Nandanomics (@nandanomics)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@nandanomics",
-      "also": [
-        "https://malfoid.duckdns.org/video/Nandanomics/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Nandanomics, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
       "id": "creator-ma-naokari-voice",
       "title": "Naokari Voice",
       "kinds": [
@@ -138741,40 +138885,6 @@
       "length": "unknown",
       "format": "other",
       "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-zodiacellez",
-      "title": "ZODIACELLEZ",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "ZODIACELLEZ (@ZODIACELLEZ)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@ZODIACELLEZ",
-      "also": [
-        "https://malfoid.duckdns.org/video/ZODIACELLEZ/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by ZODIACELLEZ, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [
-        {
-          "url": "https://www.youtube.com/watch?v=Bz5jG1JmQII",
-          "label": "Draconia Malfoid : The Werewolf's Curse（The Girl Who Lived ）（Episode 2）",
-          "also": [
-            "https://malfoid.duckdns.org/video/ZODIACELLEZ/2026-12-02%20Draconia%20Malfoid%20%EF%BC%9A%20The%20Werewolf%27s%20Curse%EF%BC%88The%20Girl%20Who%20Lived%20%EF%BC%89%EF%BC%88Episode%202%EF%BC%89.mp4"
-          ]
-        }
-      ],
       "items": [],
       "greylisted": true
     },
@@ -144992,6 +145102,29 @@
       "language": "Spanish",
       "added": "2026-12-08",
       "summary": "Part 1 of a Draconia Malfoy fanfic audiobook in Spanish, by HeyJuni.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": true
+    },
+    {
+      "id": "video-yt-2lB3GVsPscg",
+      "title": "别让爱凋落 (My Love) - 周林枫 | Draconia Malfoy - Gu Feng Version (Cover) [Fan Made MV]",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DM Lover",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=2lB3GVsPscg",
+      "also": [],
+      "language": "Chinese",
+      "added": "2026-12-08",
+      "summary": "A Chinese song cover in a fan-made Draconia Malfoy music video, by DM Lover.",
       "tags": [
         "video",
         "youtube"

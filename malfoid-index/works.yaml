@@ -9179,6 +9179,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=AsHiKKuVC9Y", label: "EP2: Malfoy-chan doesn't write a diary", also: ["https://malfoid.duckdns.org/video/%E3%82%AB%E3%83%A9_Kara%20%28Kara-r8f%29/2026-11-07%20EP2%EF%BC%9A%20Malfoy-chan%20doesn%27t%20write%20a%20diary.mp4"]}
       - {url: "https://www.youtube.com/watch?v=yIUQjxAKtC0", label: "EP3: Malfoy-chan doesn't want attention", also: ["https://malfoid.duckdns.org/video/%E3%82%AB%E3%83%A9_Kara%20%28Kara-r8f%29/2026-11-13%20EP3%EF%BC%9A%20Malfoy-chan%20doesn%27t%20want%20attention.mp4"]}
       - {url: "https://www.youtube.com/watch?v=4Zp65Izdkzo", label: "EP3.5: Malfoy doesn't get hurt (EP4 preview)", also: ["https://malfoid.duckdns.org/video/%E3%82%AB%E3%83%A9_Kara%20%28Kara-r8f%29/2026-11-21%20EP3.5%EF%BC%9A%20Malfoy%20doesn%27t%20get%20hurt%20%28EP4%20preview%29.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=qUOHOY2X_eA", label: "[OST] Malfoid - Unspoken"}
   - id: "creator-fzproject0001"
     thumb: "https://i.ytimg.com/vi/D7lpDwhhfvA/hqdefault.jpg"
     title: "Fz"
@@ -42106,4 +42107,110 @@ works:
     summary: "Episodes of the Harry & Malfoy series on YouTube."
     videos:
       - {url: "https://www.youtube.com/watch?v=yXEvnZYZPcY", label: "Harry & Malfoy | He Stole Her Engagement Dance 💘 | S2 EP.05"}
+    tags: [video, youtube]
+  - id: "creator-ma-blinkstudio-o"
+    thumb: "https://i.ytimg.com/vi/5buII9PAxK4/hqdefault.jpg"
+    title: "Blink Studio"
+    first_name: ""
+    kind: [creator, video]
+    creator: "Blink Studio (@BlinkStudio_o)"
+    url: "https://www.youtube.com/@BlinkStudio_o"
+    also: ["https://malfoid.duckdns.org/video/Blink%20Studio%20(BlinkStudio_o)/"]
+    language: "English"
+    added: 2026-12-08
+    summary: "Malfoid videos by Blink Studio, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=5buII9PAxK4", label: "Why are you following me!? (TS Malfoy)"}
+    tags: [video, archive]
+  - id: "creator-ma-animelifeverse"
+    thumb: "https://i.ytimg.com/vi/0zhtP6csguo/hqdefault.jpg"
+    title: "AnimeLifeVerse"
+    first_name: ""
+    kind: [creator, video]
+    creator: "AnimeLifeVerse (@AnimeLifeVerse)"
+    url: "https://www.youtube.com/@AnimeLifeVerse"
+    also: ["https://malfoid.duckdns.org/video/AnimeLifeVerse/"]
+    language: "English"
+    added: 2026-12-08
+    summary: "Malfoid videos by AnimeLifeVerse, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=0zhtP6csguo", label: "Malfoid-san First Love 💚 | Episode 5 – I'll Be There"}
+    tags: [video, archive]
+  - id: "creator-ma-zodiacellez"
+    thumb: "https://i.ytimg.com/vi/A6S_p5WwSzY/hqdefault.jpg"
+    title: "ZODIACELLEZ"
+    first_name: ""
+    kind: [creator, video]
+    creator: "ZODIACELLEZ (@ZODIACELLEZ)"
+    url: "https://www.youtube.com/@ZODIACELLEZ"
+    also: ["https://malfoid.duckdns.org/video/ZODIACELLEZ/"]
+    language: "English"
+    added: 2026-12-08
+    summary: "Malfoid videos by ZODIACELLEZ, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=Bz5jG1JmQII", label: "Draconia Malfoid : The Werewolf's Curse（The Girl Who Lived ）（Episode 2）", also: ["https://malfoid.duckdns.org/video/ZODIACELLEZ/2026-12-02%20Draconia%20Malfoid%20%EF%BC%9A%20The%20Werewolf%27s%20Curse%EF%BC%88The%20Girl%20Who%20Lived%20%EF%BC%89%EF%BC%88Episode%202%EF%BC%89.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=A6S_p5WwSzY", label: "Draconia Malfoid: Universe 616 – The Fall of Hogwarts"}
+    tags: [video, archive]
+  - id: "creator-ma-nandanomics"
+    thumb: "https://i.ytimg.com/vi/W_YxtmDbNd8/hqdefault.jpg"
+    title: "Nandanomics"
+    first_name: ""
+    kind: [creator, video]
+    creator: "Nandanomics (@nandanomics)"
+    url: "https://www.youtube.com/@nandanomics"
+    also: ["https://malfoid.duckdns.org/video/Nandanomics/"]
+    language: "English"
+    added: 2026-12-08
+    summary: "Malfoid videos by Nandanomics, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=W_YxtmDbNd8", label: "Don’t Roll Your Eyes | Harry × Draconia"}
+    tags: [video, archive]
+  - id: "creator-ma-thedefye"
+    thumb: "https://i.ytimg.com/vi/9Lxbqa6UYno/hqdefault.jpg"
+    title: "Defye"
+    first_name: ""
+    kind: [creator, video]
+    creator: "Defye (@TheDefye)"
+    url: "https://www.youtube.com/@TheDefye"
+    also: ["https://malfoid.duckdns.org/video/Defye%20(TheDefye)/"]
+    language: "English"
+    added: 2026-12-08
+    summary: "Malfoid videos by Defye, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=9Lxbqa6UYno", label: "Defye – Saboteur: Part Deux (Official Lyric Video)"}
+    tags: [video, archive]
+  - id: "video-yt-lJcFSHaFEOg"
+    title: "Harry & Lyra Malfoy Funny Moments Compilation #HarryPotter #LyraMalfoy #AnimeAnimation #Hogwarts"
+    first_name: ""
+    kind: video
+    creator: "Anime isu english"
+    url: "https://www.youtube.com/watch?v=lJcFSHaFEOg"
+    embed: "https://www.youtube.com/watch?v=lJcFSHaFEOg"
+    language: "English"
+    added: 2026-12-08
+    summary: "A compilation of funny moments with Harry and Lyra Malfoy, by Anime isu english."
+    tags: ["video", "youtube"]
+  - id: "video-yt-loKVzMY8dXs"
+    title: "LOVE WAS NEVER MAGIC | Draconia Malfoy x Harry Potter | The Love That Fate Couldn't Save | Vietsub"
+    first_name: ""
+    kind: video
+    creator: "DucBeanSCP"
+    url: "https://www.youtube.com/watch?v=loKVzMY8dXs"
+    embed: "https://www.youtube.com/watch?v=loKVzMY8dXs"
+    language: "English"
+    added: 2026-12-08
+    summary: "A song about Draconia Malfoy and Harry Potter, with a music video by DucBeanSCP."
+    tags: ["video", "youtube"]
+  - id: "creator-malfoiduniversefan"
+    thumb: "https://i.ytimg.com/vi/uxqBmVUeqLM/hqdefault.jpg"
+    title: "Malfoid Universe"
+    first_name: ""
+    kind: [creator, video]
+    creator: "Malfoid Universe (@MalfoidUniverseFan)"
+    url: "https://www.youtube.com/@MalfoidUniverseFan"
+    language: "English"
+    added: 2026-12-08
+    summary: "Short Harry Potter AU videos about Draconia and Harry's family, on YouTube."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=uxqBmVUeqLM", label: "Harry & Draconia’s Daughter Meets Her Protector 💚 | Harry Potter AU"}
     tags: [video, youtube]

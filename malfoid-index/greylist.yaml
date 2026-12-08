@@ -429,17 +429,6 @@ works:
     summary: "Malfoid videos by Anime Sunbae, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unclear (text)
-  - id: "creator-ma-animelifeverse"
-    title: "AnimeLifeVerse"
-    first_name: ""
-    kind: [creator, video]
-    creator: "AnimeLifeVerse (@AnimeLifeVerse)"
-    url: "https://www.youtube.com/@AnimeLifeVerse"
-    also: ["https://malfoid.duckdns.org/video/AnimeLifeVerse/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by AnimeLifeVerse, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  # unclear (text)
   - id: "creator-ma-animeloversarcofficial"
     title: "AnimeLoversArc"
     first_name: ""
@@ -737,17 +726,6 @@ works:
     also: ["https://malfoid.duckdns.org/video/Black%20Manggo%20Mad%20House%20(BlackManggoMD)/"]
     added: 2026-11-20
     summary: "Malfoid videos by Black Manggo Mad House, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  # unclear (text)
-  - id: "creator-ma-blinkstudio-o"
-    title: "Blink Studio"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Blink Studio (@BlinkStudio_o)"
-    url: "https://www.youtube.com/@BlinkStudio_o"
-    also: ["https://malfoid.duckdns.org/video/Blink%20Studio%20(BlinkStudio_o)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Blink Studio, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # other (text)
   - id: "creator-ma-bonniefilmwithai"
@@ -1182,17 +1160,6 @@ works:
     also: ["https://malfoid.duckdns.org/video/Dear%20Summer%20(dearsummermusic)/"]
     added: 2026-11-20
     summary: "Malfoid videos by Dear Summer, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  # unclear (text)
-  - id: "creator-ma-thedefye"
-    title: "Defye"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Defye (@TheDefye)"
-    url: "https://www.youtube.com/@TheDefye"
-    also: ["https://malfoid.duckdns.org/video/Defye%20(TheDefye)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Defye, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unclear (text)
   - id: "creator-ma-dely9999"
@@ -3104,17 +3071,6 @@ works:
     also: ["https://malfoid.duckdns.org/video/Nami%20(Namii763)/"]
     added: 2026-11-20
     summary: "Malfoid videos by Nami, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  # unclear (text)
-  - id: "creator-ma-nandanomics"
-    title: "Nandanomics"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Nandanomics (@nandanomics)"
-    url: "https://www.youtube.com/@nandanomics"
-    also: ["https://malfoid.duckdns.org/video/Nandanomics/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Nandanomics, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # other (text)
   - id: "creator-ma-naokari-voice"
@@ -5071,19 +5027,6 @@ works:
     also: ["https://malfoid.duckdns.org/video/ZEYRIX%20(Zeyrix_ae)/"]
     added: 2026-11-20
     summary: "Malfoid videos by ZEYRIX , archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  # unknown (no sample)
-  - id: "creator-ma-zodiacellez"
-    title: "ZODIACELLEZ"
-    first_name: ""
-    kind: [creator, video]
-    creator: "ZODIACELLEZ (@ZODIACELLEZ)"
-    url: "https://www.youtube.com/@ZODIACELLEZ"
-    also: ["https://malfoid.duckdns.org/video/ZODIACELLEZ/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by ZODIACELLEZ, archived on the M.A. (Malfoid Archive)."
-    videos:
-      - {url: "https://www.youtube.com/watch?v=Bz5jG1JmQII", label: "Draconia Malfoid : The Werewolf's Curse（The Girl Who Lived ）（Episode 2）", also: ["https://malfoid.duckdns.org/video/ZODIACELLEZ/2026-12-02%20Draconia%20Malfoid%20%EF%BC%9A%20The%20Werewolf%27s%20Curse%EF%BC%88The%20Girl%20Who%20Lived%20%EF%BC%89%EF%BC%88Episode%202%EF%BC%89.mp4"]}
     tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-zel2027"
@@ -7762,4 +7705,15 @@ works:
     language: "Spanish"
     added: 2026-12-08
     summary: "Part 1 of a Draconia Malfoy fanfic audiobook in Spanish, by HeyJuni."
+    tags: ["video", "youtube"]
+  - id: "video-yt-2lB3GVsPscg"
+    title: "别让爱凋落 (My Love) - 周林枫 | Draconia Malfoy - Gu Feng Version (Cover) [Fan Made MV]"
+    first_name: ""
+    kind: video
+    creator: "DM Lover"
+    url: "https://www.youtube.com/watch?v=2lB3GVsPscg"
+    embed: "https://www.youtube.com/watch?v=2lB3GVsPscg"
+    language: "Chinese"
+    added: 2026-12-08
+    summary: "A Chinese song cover in a fan-made Draconia Malfoy music video, by DM Lover."
     tags: ["video", "youtube"]
