@@ -38,6 +38,12 @@
       "handle": "minstrelcool",
       "reason": "Blocked by the index maintainer",
       "evidence": "https://www.youtube.com/@MinstrelCool"
+    },
+    {
+      "platform": "youtube",
+      "handle": "malfoidtytv",
+      "reason": "Reuploads other creators' videos as compilations",
+      "evidence": "https://www.youtube.com/watch?v=yqkbfBnBjoo"
     }
   ],
   "domains": [
