@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-07",
-  "count": 4241,
+  "count": 4240,
   "greylisted_count": 698,
   "works": [
     {
@@ -119353,59 +119353,6 @@
           "label": "[Malfoid-2] Female Draco & Harry's Magical Dungeon Kitchen 🎃 3D Anime ASMR",
           "also": [
             "https://malfoid.duckdns.org/video/CozyMollis/2026-10-20%20%5BMalfoid-2%5D%20Female%20Draco%20%26%20Harry%27s%20Magical%20Dungeon%20Kitchen%20%F0%9F%8E%83%203D%20Anime%20ASMR.mp4"
-          ]
-        }
-      ],
-      "items": [],
-      "greylisted": false
-    },
-    {
-      "id": "creator-minstrelcool",
-      "title": "MinstrelCool",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "MinstrelCool",
-      "first_name": "",
-      "url": "https://www.youtube.com/channel/UCx-O5a_VwoLXxIPUXgQPjmQ",
-      "also": [],
-      "language": "English",
-      "added": "2026-12-02",
-      "summary": "Malfoid videos on YouTube by MinstrelCool (archive import, 4 videos).",
-      "tags": [
-        "video",
-        "youtube"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [
-        {
-          "url": "https://www.youtube.com/watch?v=Od3xTokCcPY",
-          "label": "What if your best friend forgets your birthday? | Draco Malfoy's 17th Birthday | Harry Potter Story",
-          "also": [
-            "https://malfoid.duckdns.org/video/MinstrelCool/2026-06-05%20What%20if%20your%20best%20friend%20forgets%20your%20birthday%EF%BC%9F%20%EF%BD%9C%20Draco%20Malfoy%27s%2017th%20Birthday%20%EF%BD%9C%20Harry%20Potter%20Story.mp4"
-          ]
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=qEuCV3c1iIM",
-          "label": "The Groom Isn't Me | Draco Malfoy’s Heartbreak Song (Harry Potter)",
-          "also": [
-            "https://malfoid.duckdns.org/music/MinstrelCool/2025-12-08%20The%20Groom%20Isn%27t%20Me%20%EF%BD%9C%20Draco%20Malfoy%E2%80%99s%20Heartbreak%20Song%20%28Harry%20Potter%29.mp4"
-          ]
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=5DdH8qrlNNg",
-          "label": "\"I Will Not Die For Him\"｜Lucius Malfoy's Final Song｜Pure Blood, Poisoned Cup (Harry Potter)",
-          "also": [
-            "https://malfoid.duckdns.org/music/MinstrelCool/2026-01-06%20%EF%BC%82I%20Will%20Not%20Die%20For%20Him%EF%BC%82%EF%BD%9CLucius%20Malfoy%27s%20Final%20Song%EF%BD%9CPure%20Blood%2C%20Poisoned%20Cup%20%28Harry%20Potter%29.mp4"
-          ]
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=MLIejDSammo",
-          "label": "I'll Never Tell You｜Draco Malfoy’s Secret Song for Hermione｜Original MV (Harry Potter)",
-          "also": [
-            "https://malfoid.duckdns.org/music/MinstrelCool/2026-01-17%20I%27ll%20Never%20Tell%20You%EF%BD%9CDraco%20Malfoy%E2%80%99s%20Secret%20Song%20for%20Hermione%EF%BD%9COriginal%20MV%20%28Harry%20Potter%29.mp4"
           ]
         }
       ],

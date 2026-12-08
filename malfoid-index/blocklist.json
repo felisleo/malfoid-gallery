@@ -32,6 +32,12 @@
       "handle": "soulleetv",
       "reason": "Reuploads nomoontwo's fanfic chapters without credit (the channel has no work of its own)",
       "evidence": "https://www.youtube.com/@SoulLeeTV"
+    },
+    {
+      "platform": "youtube",
+      "handle": "minstrelcool",
+      "reason": "Blocked by the index maintainer",
+      "evidence": "https://www.youtube.com/@MinstrelCool"
     }
   ],
   "domains": [
