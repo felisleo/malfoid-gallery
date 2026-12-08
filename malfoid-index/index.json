@@ -2,8 +2,8 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-08",
-  "count": 4260,
-  "greylisted_count": 692,
+  "count": 4284,
+  "greylisted_count": 694,
   "works": [
     {
       "id": "webcomic-malfoid-girl-who-yearned",
@@ -127561,6 +127561,11 @@
           "url": "https://www.youtube.com/watch?v=de4QPiMIhpo",
           "label": "Draconia Malfoid : The Werewolf's Curse（The Girl Who Lived ）",
           "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=73DRkjJrDxM",
+          "label": "Malfoid & Potter: 13 Halloween Surprises (Episode 3）(Female Draco Malfoy) (Draconia)",
+          "also": []
         }
       ],
       "items": [],
@@ -127673,6 +127678,21 @@
           "url": "https://www.youtube.com/watch?v=dM0v28qUNaw",
           "label": "Sorry | Draconia's Version | Harry & Draconia | Lyric Video",
           "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=A043nWn8vJk",
+          "label": "All I Want Is You | Harry x Draconia | Lyric Video",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=FjFTlJHJbp0",
+          "label": "Harry Walked Away From an Open Door | Harry × Draconia",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=0p_2IDP4Jeo",
+          "label": "He Kept Her a Secret. Now He Wants Her Back. | Harry × Draconia | Beside You — Part 3",
+          "also": []
         }
       ],
       "items": [],
@@ -127724,6 +127744,16 @@
         {
           "url": "https://www.youtube.com/watch?v=wjf_8JzoauI",
           "label": "\"Every Insult Is a Harmony\" 🎶 | Malfoid × Potter Lyric Video | Same Key – Defye",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=je7P603gRuI",
+          "label": "\"One More Minute\" | Malfoid × Potter Anime MV | Wish Upon a Minute – Defye",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6e7vKBxSCSc",
+          "label": "\"Still Disgusting.\" | Let Me Tell You 'Bout Her – Defye (Harry × Malfoid Duet)",
           "also": []
         }
       ],
@@ -127980,6 +128010,512 @@
       "language": "English",
       "added": "2026-12-08",
       "summary": "A Malfoid video on YouTube by DJ Melody.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-Q3TaTfSBJLM",
+      "title": "I'm Falling - Malfoy (Lyric Video) | Malfoid",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Batoodlin",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=Q3TaTfSBJLM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A lyric video about Malfoy by Batoodlin.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-hrj5QY-uzck",
+      "title": "Kind of You - Malfoy (Lyric Video) | Malfoid",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Batoodlin",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=hrj5QY-uzck",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A lyric video about Malfoy by Batoodlin.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-_esplWwgxYg",
+      "title": "Lights Out - Malfoy (Lyric Video) | Malfoid",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Batoodlin",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=_esplWwgxYg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A lyric video about Malfoy by Batoodlin.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-NU3weMGfVfo",
+      "title": "The Moment Harry Left Draconia Speechless",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Anime isu english",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=NU3weMGfVfo",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "An anime-style video about Harry and a female Malfoy by Anime isu english.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-wNWIWp33mzU",
+      "title": "When Frost and Flame Clash! Harry & Lyra Malfoy Unforgettable Moment #HarryPotter #AnimeAnimation",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Anime isu english",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=wNWIWp33mzU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "An anime-style video about Harry and a female Malfoy by Anime isu english.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-xwIwSWu9H6M",
+      "title": "Draconia Malfoy X Harry Potter - Journey of a love story | DJ Melody - #romantic #fusion #lovesong",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DJ Melody",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=xwIwSWu9H6M",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A song about Draconia Malfoy and Harry Potter by DJ Melody.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-Y8XAeDuExkk",
+      "title": "Draconia Malfoy X Harry Potter - Those innocent eyes | DJ Melody - #love #romantic #edm #fyp",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DJ Melody",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=Y8XAeDuExkk",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A song about Draconia Malfoy and Harry Potter by DJ Melody.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-hnZXoGWyAG0",
+      "title": "Draconia Malfoy X Harry Potter - Don't know how to say | DJ Melody - #romantic #dream #love #fyp",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DJ Melody",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=hnZXoGWyAG0",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A song about Draconia Malfoy and Harry Potter by DJ Melody.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-rHwpsIju2V0",
+      "title": "Draconia Malfoy X Harry Potter - Got you | DJ Melody - #love #romantic #fusion #melodic #fyp",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DJ Melody",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=rHwpsIju2V0",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A song about Draconia Malfoy and Harry Potter by DJ Melody.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-TaTU7Ecb9Kk",
+      "title": "Draconia Malfoy X Harry Potter - Suffer together | DJ Melody - #lovesong #fyp #romantic #techno",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DJ Melody",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=TaTU7Ecb9Kk",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A song about Draconia Malfoy and Harry Potter by DJ Melody.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-TdU4FlE_MVk",
+      "title": "Draconia Malfoy X Harry Potter - Hidden love | DJ Melody - #romantic #love #fusion #edm #fyp",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DJ Melody",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=TdU4FlE_MVk",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A song about Draconia Malfoy and Harry Potter by DJ Melody.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-zpM89kypC-8",
+      "title": "Draconia Malfoy X Harry Potter - Our first dance | DJ Melody - #romantic #fusion #love #dance #fyp",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DJ Melody",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=zpM89kypC-8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A song about Draconia Malfoy and Harry Potter by DJ Melody.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-Tzk0L8tIHik",
+      "title": "Draconia Malfoy X Harry Potter - Watching you smile | DJ Melody - #fusion #lovesong #melodic #fypシ",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DJ Melody",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=Tzk0L8tIHik",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A song about Draconia Malfoy and Harry Potter by DJ Melody.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-Ny2Y1XOLFgE",
+      "title": "Draconia Malfoy X Harry Potter - Don't wanna hate you | DJ Melody-#romantic #fusion #love #fyp #epic",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DJ Melody",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=Ny2Y1XOLFgE",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A song about Draconia Malfoy and Harry Potter by DJ Melody.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-acdSS1MN3po",
+      "title": "Draconia Malfoy X Harry Potter - Love to tease you | DJ Melody - #romantic #fyp #love #techno",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DJ Melody",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=acdSS1MN3po",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A song about Draconia Malfoy and Harry Potter by DJ Melody.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-ITRLDimQNts",
+      "title": "Draconia Malfoy X Harry Potter - Moonlight is watching | DJ Melody - #romantic #fyp #love #techno",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DJ Melody",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=ITRLDimQNts",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A song about Draconia Malfoy and Harry Potter by DJ Melody.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-2zU8GgaofUI",
+      "title": "Draconia Malfoy X Harry Potter - Wish you were here | DJ Melody - #love #drama #melodic #fusion",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DJ Melody",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=2zU8GgaofUI",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A song about Draconia Malfoy and Harry Potter by DJ Melody.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-mJRIn3NldXY",
+      "title": "Draconia Malfoy X Harry Potter - I will save you | DJ Melody - #love #fusion #romantic #fyp",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DJ Melody",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=mJRIn3NldXY",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A song about Draconia Malfoy and Harry Potter by DJ Melody.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-Z_JPrZDvz0s",
+      "title": "Draconia Malfoy X Harry Potter - My Slytherin Princess | DJ Melody - #love #fusion #melodic #fypシ",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DJ Melody",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=Z_JPrZDvz0s",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A song about Draconia Malfoy and Harry Potter by DJ Melody.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-HL2Qp9bdqn4",
+      "title": "Draconia Malfoy X Harry Potter - Where my heart rests | DJ Melody - #fyp #fusion #love #techno",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DJ Melody",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=HL2Qp9bdqn4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A song about Draconia Malfoy and Harry Potter by DJ Melody.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-HnOvBWPNRcw",
+      "title": "She still swears she hates Pottah 💚 | Fem Malfoy Ep 13-24",
+      "kinds": [
+        "video"
+      ],
+      "creator": "POI36",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=HnOvBWPNRcw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "A compilation of episodes 13 to 24 of an anime parody about female Malfoy and Harry, by POI36.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-NoS2w6cQtm8",
+      "title": "Malfoy × Pottah - Opening 1「秘密のまま」Not a Word | Fem Malfoy Anime OP",
+      "kinds": [
+        "video"
+      ],
+      "creator": "POI36",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=NoS2w6cQtm8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-08",
+      "summary": "An anime opening for a parody about female Malfoy and Harry, by POI36.",
       "tags": [
         "video",
         "youtube"
@@ -146339,6 +146875,52 @@
       "language": "Chinese",
       "added": "2026-12-08",
       "summary": "A Chinese song cover in a fan-made Draconia Malfoy music video, by DM Lover.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": true
+    },
+    {
+      "id": "video-yt-9WF2cuulOWQ",
+      "title": "Malfoid × Potter | Every Time You Stayed — Anime Fan MV [Defye]",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Defye",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=9WF2cuulOWQ",
+      "also": [],
+      "language": "Japanese",
+      "added": "2026-12-08",
+      "summary": "An anime-style music video about Malfoid and Potter, sung in Japanese, by Defye.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": true
+    },
+    {
+      "id": "video-yt-9x_lg-ytC68",
+      "title": "Potter & Malfoid: 「Goodbye, Hedwig」",
+      "kinds": [
+        "video"
+      ],
+      "creator": "ZODIACELLEZ",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=9x_lg-ytC68",
+      "also": [],
+      "language": "Japanese",
+      "added": "2026-12-08",
+      "summary": "A Japanese-language video about Potter and Malfoid by ZODIACELLEZ.",
       "tags": [
         "video",
         "youtube"

@@ -7717,3 +7717,25 @@ works:
     added: 2026-12-08
     summary: "A Chinese song cover in a fan-made Draconia Malfoy music video, by DM Lover."
     tags: ["video", "youtube"]
+  - id: "video-yt-9WF2cuulOWQ"
+    title: "Malfoid × Potter | Every Time You Stayed — Anime Fan MV [Defye]"
+    first_name: ""
+    kind: video
+    creator: "Defye"
+    url: "https://www.youtube.com/watch?v=9WF2cuulOWQ"
+    embed: "https://www.youtube.com/watch?v=9WF2cuulOWQ"
+    language: "Japanese"
+    added: 2026-12-08
+    summary: "An anime-style music video about Malfoid and Potter, sung in Japanese, by Defye."
+    tags: ["video", "youtube"]
+  - id: "video-yt-9x_lg-ytC68"
+    title: "Potter & Malfoid: 「Goodbye, Hedwig」"
+    first_name: ""
+    kind: video
+    creator: "ZODIACELLEZ"
+    url: "https://www.youtube.com/watch?v=9x_lg-ytC68"
+    embed: "https://www.youtube.com/watch?v=9x_lg-ytC68"
+    language: "Japanese"
+    added: 2026-12-08
+    summary: "A Japanese-language video about Potter and Malfoid by ZODIACELLEZ."
+    tags: ["video", "youtube"]
