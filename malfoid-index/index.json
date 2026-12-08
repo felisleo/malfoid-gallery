@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-08",
-  "count": 4261,
+  "count": 4260,
   "greylisted_count": 692,
   "works": [
     {
@@ -125805,36 +125805,6 @@
         {
           "url": "https://www.youtube.com/watch?v=Np9WsQGoJGs",
           "label": "How Draconia Malfoy Ended a Corridor Ambush Without Raising Her Wand | Episode 5",
-          "also": []
-        }
-      ],
-      "items": [],
-      "greylisted": false
-    },
-    {
-      "id": "creator-lostchapter",
-      "title": "Lost Chapter",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "@glhsmd",
-      "first_name": "",
-      "url": "https://www.youtube.com/@glhsmd",
-      "also": [],
-      "language": "English",
-      "added": "2026-12-07",
-      "summary": "Posts Malfoid videos on YouTube. The videos listed below are embedded.",
-      "tags": [
-        "video",
-        "youtube"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [
-        {
-          "url": "https://www.youtube.com/watch?v=vGtjtQ3kWCA",
-          "label": "Meet The Parents | Malfoid",
           "also": []
         }
       ],

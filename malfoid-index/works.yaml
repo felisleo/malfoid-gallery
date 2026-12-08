@@ -41754,19 +41754,6 @@ works:
       - {url: "https://www.youtube.com/watch?v=kFE4-VjhLUw", label: "Before The Ring: She Walked Away From Everything — Harry & Draconia (Full Movie)"}
       - {url: "https://www.youtube.com/watch?v=Np9WsQGoJGs", label: "How Draconia Malfoy Ended a Corridor Ambush Without Raising Her Wand | Episode 5"}
     tags: [video, youtube]
-  - id: "creator-lostchapter"
-    thumb: "https://i.ytimg.com/vi/vGtjtQ3kWCA/hqdefault.jpg"
-    title: "Lost Chapter"
-    first_name: ""
-    kind: [creator, video]
-    creator: "@glhsmd"
-    url: "https://www.youtube.com/@glhsmd"
-    language: "English"
-    added: 2026-12-07
-    summary: "Posts Malfoid videos on YouTube. The videos listed below are embedded."
-    videos:
-      - {url: "https://www.youtube.com/watch?v=vGtjtQ3kWCA", label: "Meet The Parents | Malfoid"}
-    tags: [video, youtube]
   - id: "creator-scarborne-harry"
     thumb: "https://i.ytimg.com/vi/3azlkDwhc9c/hqdefault.jpg"
     title: "Scarborne Harry"
