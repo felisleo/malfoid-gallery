@@ -44,6 +44,12 @@
       "handle": "malfoidtytv",
       "reason": "Reuploads other creators' videos as compilations",
       "evidence": "https://www.youtube.com/watch?v=yqkbfBnBjoo"
+    },
+    {
+      "platform": "youtube",
+      "handle": "femalemalfoi",
+      "reason": "Former handle of malfoidtytv (same channel)",
+      "evidence": "https://www.youtube.com/channel/UC8DKkbODag59BLIR0X3cZ6Q"
     }
   ],
   "domains": [
