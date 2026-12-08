@@ -1283,20 +1283,6 @@ works:
     summary: "Malfoid videos by Dian_dubs, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unclear (text)
-  - id: "creator-ma-dinodragonbooboo"
-    title: "Dinodragonbooboo STUDIO"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Dinodragonbooboo STUDIO (@dinodragonbooboo)"
-    url: "https://www.youtube.com/@dinodragonbooboo"
-    also: ["https://malfoid.duckdns.org/video/Dinodragonbooboo%20STUDIO%20(dinodragonbooboo)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Dinodragonbooboo STUDIO, archived on the M.A. (Malfoid Archive)."
-    videos:
-      - {url: "https://www.youtube.com/watch?v=bBCCo6rP7Hw", label: "Malfoid x Potter: Meet the Parents (feat. Lucius and Narcissa Malfoy)", also: ["https://malfoid.duckdns.org/stories/Dinodragonbooboo%20STUDIO%20%28dinodragonbooboo%29/2026-12-03%20Malfoid%20x%20Potter%EF%BC%9A%20Meet%20the%20Parents%20%28feat.%20Lucius%20and%20Narcissa%20Malfoy%29.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=YGEPcerE-YQ", label: "Malfoid x Potter | The Weight of a Name – Christmas Special 2", also: ["https://malfoid.duckdns.org/video/Dinodragonbooboo%20STUDIO%20%28dinodragonbooboo%29/2026-12-05%20Malfoid%20x%20Potter%20%EF%BD%9C%20The%20Weight%20of%20a%20Name%20%E2%80%93%20Christmas%20Special%202.mp4"]}
-    tags: [video, archive]
-  # unclear (text)
   - id: "creator-ma-dir-e9-87-91-e6-96-87-e7-80-9aatlas"
     title: "Dir.金文瀚Atlas"
     first_name: ""
@@ -1508,19 +1494,6 @@ works:
     also: ["https://malfoid.duckdns.org/video/Drewpei/"]
     added: 2026-11-20
     summary: "Malfoid videos by Drewpei, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  # unclear (text)
-  - id: "creator-ma-drifbler7"
-    title: "Drifblim"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Drifblim (@Drifbler7)"
-    url: "https://www.youtube.com/@Drifbler7"
-    also: ["https://malfoid.duckdns.org/video/Drifblim/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Drifblim, archived on the M.A. (Malfoid Archive)."
-    videos:
-      - {url: "https://www.youtube.com/watch?v=5Yq45XxT42Y", label: "Malfoid Year 8 - Meeting the Malfoys Episode 1", also: ["https://malfoid.duckdns.org/video/Drifblim/2026-12-03%20Malfoid%20Year%208%20-%20Meeting%20the%20Malfoys%20Episode%201.mp4"]}
     tags: [video, archive]
   # unclear (text)
   - id: "creator-ma-duoronic"
@@ -5043,17 +5016,6 @@ works:
     summary: "Malfoid videos by Yhwach, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unknown (no sample)
-  - id: "creator-ma-yolu-0821"
-    title: "Yolu"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Yolu (@Yolu-0821)"
-    url: "https://www.youtube.com/@Yolu-0821"
-    also: ["https://malfoid.duckdns.org/video/Yolu%20(Yolu-0821)/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Yolu, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  # unknown (no sample)
   - id: "creator-ma-yugong-z5r"
     title: "YuGong玉宫"
     first_name: ""
@@ -5754,19 +5716,6 @@ works:
     also: ["https://malfoid.duckdns.org/video/m4xlol_%20(m4xlol_819)/"]
     added: 2026-11-20
     summary: "Malfoid videos by m4xlol_, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  # unknown (no sample)
-  - id: "creator-ma-malfoid-k"
-    title: "malfoid-K"
-    first_name: ""
-    kind: [creator, video]
-    creator: "malfoid-K (@malfoid-K)"
-    url: "https://www.youtube.com/@malfoid-K"
-    also: ["https://malfoid.duckdns.org/video/malfoid-K/"]
-    videos:
-      - {url: "https://www.youtube.com/watch?v=GHt15vHPtK4", label: "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.13", also: ["https://malfoid.duckdns.org/video/malfoid-K/2026-11-30%20malfoid%20%EF%BD%9C%20%ED%95%B4%EB%A6%AC%EA%BC%AC%EC%8B%9C%EA%B8%B0%EF%BC%9A%20Make%20Harry%20Fall%20for%20Me%20%F0%9F%92%98%EF%BD%9C%20EP.13.mp4"]}
-    added: 2026-11-20
-    summary: "Malfoid videos by malfoid-K, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-maru999"
@@ -7792,3 +7741,25 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=pwQWO3y3xdA", label: "드라코니아 말포이: 질투 2(Draconia Malfoy: Jealousy 2) TS말포이", also: ["https://malfoid.duckdns.org/video/%ED%9D%91%EB%B0%B1%EC%BD%94%EC%9D%B8/2026-11-30%20%EB%93%9C%EB%9D%BC%EC%BD%94%EB%8B%88%EC%95%84%20%EB%A7%90%ED%8F%AC%EC%9D%B4%EF%BC%9A%20%EC%A7%88%ED%88%AC%202%28Draconia%20Malfoy%EF%BC%9A%20Jealousy%202%29%20TS%EB%A7%90%ED%8F%AC%EC%9D%B4.mp4"]}
     tags: [video, youtube, ai]
+  - id: "video-yt-S0m01ve3ML4"
+    title: "⚡ Draconia Malfoy · Capítulo 2 | El secreto que no puede contarle a Harry"
+    first_name: ""
+    kind: video
+    creator: "Laplace Chronix"
+    url: "https://www.youtube.com/watch?v=S0m01ve3ML4"
+    embed: "https://www.youtube.com/watch?v=S0m01ve3ML4"
+    language: "Spanish"
+    added: 2026-12-08
+    summary: "Chapter 2 of a Draconia Malfoy story in Spanish, by Laplace Chronix."
+    tags: ["video", "youtube"]
+  - id: "video-yt-WeDxkjkupTg"
+    title: "Draconia Malfoy y Las Sombras de Azkaban PARTE 1 | Fanfic | Audiolibro"
+    first_name: ""
+    kind: video
+    creator: "HeyJuni"
+    url: "https://www.youtube.com/watch?v=WeDxkjkupTg"
+    embed: "https://www.youtube.com/watch?v=WeDxkjkupTg"
+    language: "Spanish"
+    added: 2026-12-08
+    summary: "Part 1 of a Draconia Malfoy fanfic audiobook in Spanish, by HeyJuni."
+    tags: ["video", "youtube"]
