@@ -1714,6 +1714,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/Fulina%20Anime%20(Fulina_anime)/"]
     added: 2026-11-20
     summary: "Malfoid videos by Fulina Anime, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=jC8Tj96oCPk", label: "She knew it was Potter's seat all along | Draco Malfoy Girl | Harry Potter x Malfoid Comic Dub"}
     tags: [video, archive]
   # unclear (text)
   - id: "creator-ma-gormtheold25"
@@ -2983,6 +2985,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/Mythic%20Subframe/"]
     added: 2026-11-20
     summary: "Malfoid videos by Mythic Subframe, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=G7YRKQs8Dyc", label: "Malfoid | He Knew What She Never Wrote Down ❄️ | EP.02"}
     tags: [video, archive]
   # unclear (text)
   - id: "creator-ma-patreonx"
@@ -3188,6 +3192,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=PV5xqieSucY", label: "What if Harry & Draco fell in love? #harrypotter #draconia", also: ["https://malfoid.duckdns.org/video/Nova%20AI%20Storyverse/2026-12-02%20What%20if%20Harry%20%26%20Draco%20fell%20in%20love%EF%BC%9F%20%23harrypotter%20%23draconia.mp4"]}
       - {url: "https://www.youtube.com/watch?v=wfmvoZE1ATc", label: "Draconia Malfoy — I’ll Always Protect You, Potter | Harry x Draconia", also: ["https://malfoid.duckdns.org/video/Nova%20AI%20Storyverse/2026-12-02%20Draconia%20Malfoy%20%E2%80%94%20I%E2%80%99ll%20Always%20Protect%20You%2C%20Potter%20%EF%BD%9C%20Harry%20x%20Draconia.mp4"]}
       - {url: "https://www.youtube.com/watch?v=mpCUY9mQlb4", label: "Harry & Malfoy | Could we have been together in all the life too?", also: ["https://malfoid.duckdns.org/video/Nova%20AI%20Storyverse/2026-12-03%20Harry%20%26%20Malfoy%20%EF%BD%9C%20Could%20we%20have%20been%20together%20in%20all%20the%20life%20too%EF%BC%9F.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=oh50i2CWbQo", label: "[Female Malfoy x Harry] Their Most Beautiful Moments | The Ultimate Love Story"}
     tags: [video, archive]
   # unclear (text)
   - id: "creator-ma-noxcomic01"
@@ -5085,6 +5090,7 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=vHZWwJ_IFgs", label: "Draconia Malfoid: Arcana Tale💚 | Ep 4 \"The Bridge Between\" | AI Anime", also: ["https://malfoid.duckdns.org/video/ZeusAIstudio%20%280x_Zeus0%29/2026-12-02%20Draconia%20Malfoid%EF%BC%9A%20Arcana%20Tale%F0%9F%92%9A%20%EF%BD%9C%20Ep%204%20%EF%BC%82The%20Bridge%20Between%EF%BC%82%20%EF%BD%9C%20AI%20Anime.mp4"]}
       - {url: "https://www.youtube.com/watch?v=G2snA9uGo4k", label: "Draconia Malfoid: Arcana Tale💚 | Ep 5 \"Carried Away\" | AI Anime", also: ["https://malfoid.duckdns.org/video/ZeusAIstudio%20%280x_Zeus0%29/2026-12-03%20Draconia%20Malfoid%EF%BC%9A%20Arcana%20Tale%F0%9F%92%9A%20%EF%BD%9C%20Ep%205%20%EF%BC%82Carried%20Away%EF%BC%82%20%EF%BD%9C%20AI%20Anime.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=2wbePNv7BMs", label: "Draconia Malfoid: Arcana Tale💚 | Ep 7 \"Nice Catch\" | AI Anime"}
     tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-zizzi019"
@@ -5719,6 +5725,7 @@ works:
     summary: "Malfoid videos by nikke-dxj, archived on the M.A. (Malfoid Archive)."
     videos:
       - {url: "https://www.youtube.com/watch?v=tp1-nlqdHgM", label: "\"This time, you won't have to wait ten years.\" (Malfoid & Harry)", also: ["https://malfoid.duckdns.org/video/nikke-dxj/2026-12-04%20%EF%BC%82This%20time%2C%20you%20won%27t%20have%20to%20wait%20ten%20years.%EF%BC%82%20%28Malfoid%20%26%20Harry%29.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=Rr-2aGKRosU", label: "Miss Malfoid In The Muggle World (Just Pure Vibes ✨)"}
     tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-paquim"
@@ -7751,3 +7758,29 @@ works:
     added: 2026-12-08
     summary: "A music video with a female Draco Malfoy and Harry, set to a Korean song, by MinstrelCool."
     tags: ["video", "youtube"]
+  - id: "creator-epicverse1222"
+    thumb: "https://i.ytimg.com/vi/XfIgVOuW9s4/hqdefault.jpg"
+    title: "傳奇影域 EpicVerse"
+    first_name: ""
+    kind: [creator, video]
+    creator: "傳奇影域 EpicVerse (@epicverse1222)"
+    url: "https://www.youtube.com/@epicverse1222"
+    language: ""
+    added: 2026-12-09
+    summary: "Malfoid videos on YouTube by 傳奇影域 EpicVerse."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=XfIgVOuW9s4", label: "Harry Confesses to Malfoy After Drinking a Potion… Then It's Her Turn!"}
+    tags: [video, youtube]
+  - id: "creator-lucylicious"
+    thumb: "https://i.ytimg.com/vi/Cc9bQDQZu9o/hqdefault.jpg"
+    title: "Lucylicious"
+    first_name: ""
+    kind: [creator, video]
+    creator: "Lucylicious (@Lucylicious)"
+    url: "https://www.youtube.com/@Lucylicious"
+    language: ""
+    added: 2026-12-09
+    summary: "Malfoid videos on YouTube by Lucylicious."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=Cc9bQDQZu9o", label: "MALFOID und der HALLOWEEN-ABEND! [Ende] 💚 Pureblood & Prejudice • 08"}
+    tags: [video, youtube]
