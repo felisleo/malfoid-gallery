@@ -7784,3 +7784,14 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=Cc9bQDQZu9o", label: "MALFOID und der HALLOWEEN-ABEND! [Ende] 💚 Pureblood & Prejudice • 08"}
     tags: [video, youtube]
+  - id: "video-yt-fR1ZuHKjxAU"
+    title: "IT BEGINS WITH YOU (너로 시작해) | FULL SONG – NO MOVIE DIALOGUE | Harry Poter x Draconia Malfoy Vietsub"
+    first_name: ""
+    kind: video
+    creator: "DucBeanSCP"
+    url: "https://www.youtube.com/watch?v=fR1ZuHKjxAU"
+    embed: "https://www.youtube.com/watch?v=fR1ZuHKjxAU"
+    language: "Korean"
+    added: 2026-12-09
+    summary: "A Harry and Draconia Malfoy song video on YouTube by DucBeanSCP."
+    tags: ["video", "youtube"]

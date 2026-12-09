@@ -2,8 +2,8 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-09",
-  "count": 4344,
-  "greylisted_count": 697,
+  "count": 4348,
+  "greylisted_count": 698,
   "works": [
     {
       "id": "webcomic-malfoid-girl-who-yearned",
@@ -130996,6 +130996,96 @@
       "greylisted": false
     },
     {
+      "id": "creator-alifilmdrama",
+      "title": "Ali Film",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "Ali Film (@AliFilmDrama)",
+      "first_name": "",
+      "url": "https://www.youtube.com/@AliFilmDrama",
+      "also": [],
+      "language": "",
+      "added": "2026-12-09",
+      "summary": "Malfoid videos on YouTube by Ali Film.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=vTGc-5go0gQ",
+          "label": "What the Mind Forgets | Malfoy Timeline",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-sh3hs",
+      "title": "SH 3",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "SH 3 (@SH3HS)",
+      "first_name": "",
+      "url": "https://www.youtube.com/@SH3HS",
+      "also": [],
+      "language": "",
+      "added": "2026-12-09",
+      "summary": "Malfoid videos on YouTube by SH 3.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=Qsmof8W7OxY",
+          "label": "[SH3] Another story: Playing along",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-ichimaruofficial",
+      "title": "IchiMaru Official",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "IchiMaru Official (@IchiMaruOfficial)",
+      "first_name": "",
+      "url": "https://www.youtube.com/@IchiMaruOfficial",
+      "also": [],
+      "language": "",
+      "added": "2026-12-09",
+      "summary": "Malfoid videos on YouTube by IchiMaru Official.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=GTGC1x7Npj0",
+          "label": "Draconia Malfoy - Not Your Juliet | Official Music Video | Remix by IchiMaru",
+          "also": []
+        }
+      ],
+      "items": [],
+      "greylisted": false
+    },
+    {
       "id": "creator-ma-sinofpridez",
       "title": "-ה (PRIDE)",
       "kinds": [
@@ -149509,6 +149599,29 @@
           "also": []
         }
       ],
+      "items": [],
+      "greylisted": true
+    },
+    {
+      "id": "video-yt-fR1ZuHKjxAU",
+      "title": "IT BEGINS WITH YOU (너로 시작해) | FULL SONG – NO MOVIE DIALOGUE | Harry Poter x Draconia Malfoy Vietsub",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DucBeanSCP",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=fR1ZuHKjxAU",
+      "also": [],
+      "language": "Korean",
+      "added": "2026-12-09",
+      "summary": "A Harry and Draconia Malfoy song video on YouTube by DucBeanSCP.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
       "items": [],
       "greylisted": true
     }

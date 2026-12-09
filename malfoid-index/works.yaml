@@ -43444,3 +43444,42 @@ works:
     videos:
       - {url: "https://www.youtube.com/watch?v=C6QodPVdtLE", label: "THE TWINS GOT INTO SLYTHERIN... SO FEM DRACO DEMANDS A TIEBREAKER TONIGHT?! 😳🐍⚡"}
     tags: [video, youtube]
+  - id: "creator-alifilmdrama"
+    thumb: "https://i.ytimg.com/vi/vTGc-5go0gQ/hqdefault.jpg"
+    title: "Ali Film"
+    first_name: ""
+    kind: [creator, video]
+    creator: "Ali Film (@AliFilmDrama)"
+    url: "https://www.youtube.com/@AliFilmDrama"
+    language: ""
+    added: 2026-12-09
+    summary: "Malfoid videos on YouTube by Ali Film."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=vTGc-5go0gQ", label: "What the Mind Forgets | Malfoy Timeline"}
+    tags: [video, youtube]
+  - id: "creator-sh3hs"
+    thumb: "https://i.ytimg.com/vi/Qsmof8W7OxY/hqdefault.jpg"
+    title: "SH 3"
+    first_name: ""
+    kind: [creator, video]
+    creator: "SH 3 (@SH3HS)"
+    url: "https://www.youtube.com/@SH3HS"
+    language: ""
+    added: 2026-12-09
+    summary: "Malfoid videos on YouTube by SH 3."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=Qsmof8W7OxY", label: "[SH3] Another story: Playing along"}
+    tags: [video, youtube]
+  - id: "creator-ichimaruofficial"
+    thumb: "https://i.ytimg.com/vi/GTGC1x7Npj0/hqdefault.jpg"
+    title: "IchiMaru Official"
+    first_name: ""
+    kind: [creator, video]
+    creator: "IchiMaru Official (@IchiMaruOfficial)"
+    url: "https://www.youtube.com/@IchiMaruOfficial"
+    language: ""
+    added: 2026-12-09
+    summary: "Malfoid videos on YouTube by IchiMaru Official."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=GTGC1x7Npj0", label: "Draconia Malfoy - Not Your Juliet | Official Music Video | Remix by IchiMaru"}
+    tags: [video, youtube]
