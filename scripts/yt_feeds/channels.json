@@ -1012,11 +1012,6 @@
       "name": "JibrilAMVS"
     },
     {
-      "handle": "channel/UCZJQQmcyWgv5VibB2by9EMg",
-      "channel_id": "UCZJQQmcyWgv5VibB2by9EMg",
-      "name": "JJH_98"
-    },
-    {
       "handle": "channel/UCkOAlfZyqy4-n8vB2syWk2g",
       "channel_id": "UCkOAlfZyqy4-n8vB2syWk2g",
       "name": "Josh Snider"
@@ -1025,6 +1020,11 @@
       "handle": "@juntahmolokai",
       "channel_id": "UCMspTJV1aqQTpZk7ZAq-NXw",
       "name": "Juntah Molokai"
+    },
+    {
+      "handle": "channel/UCZJQQmcyWgv5VibB2by9EMg",
+      "channel_id": "UCZJQQmcyWgv5VibB2by9EMg",
+      "name": "JΛRØD."
     },
     {
       "handle": "channel/UCCWi2hVlxOBBJx823emuB2g",
@@ -1732,6 +1732,11 @@
       "name": "Richard Darlington"
     },
     {
+      "handle": "@Hanaza.12",
+      "channel_id": "UCSctFlKBTS84gtIU2l-zcIA",
+      "name": "RioDubs"
+    },
+    {
       "handle": "@RivalCrushToon",
       "channel_id": "UCu_UYqgcwS1Ztj93VLIX3xA",
       "name": "Rival Crush Toons"
@@ -1755,11 +1760,6 @@
       "handle": "channel/UCMhRt1tSfVtY8BTOP0G0SHg",
       "channel_id": "UCMhRt1tSfVtY8BTOP0G0SHg",
       "name": "SaitoSuper"
-    },
-    {
-      "handle": "@Hanaza.12",
-      "channel_id": "UCSctFlKBTS84gtIU2l-zcIA",
-      "name": "Sakib.00"
     },
     {
       "handle": "@SaltyStudioAnime",
