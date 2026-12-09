@@ -552,7 +552,7 @@ entries:
     input: "input/2026-11-06-advent-09.yaml"
     image: "images/2026-11-06-advent-09.jpg"
     planned: 2026-12-09
-    posted:
+    posted: {date: 2026-12-09, x: "https://x.com/rhedak1/status/2130429563851399424"}
   - id: "2026-11-06-advent-10"
     title: "Advent day 10: ice skating rink"
     created: 2026-11-06
@@ -734,7 +734,7 @@ entries:
     input: "input/2026-12-01-31days-09.yaml"
     image: "images/2026-12-01-31days-09.jpg"
     planned: 2026-12-09
-    posted:
+    posted: {date: 2026-12-09, x: "https://x.com/rhedak1/status/2130467471505166735"}
   - id: "2026-12-01-31days-10"
     title: "Day 10: Reluctant carolling"
     created: 2026-12-01
