@@ -2,8 +2,8 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-09",
-  "count": 4348,
-  "greylisted_count": 698,
+  "count": 4359,
+  "greylisted_count": 702,
   "works": [
     {
       "id": "webcomic-malfoid-girl-who-yearned",
@@ -131086,6 +131086,167 @@
       "greylisted": false
     },
     {
+      "id": "video-yt-FYFBIHfsKkg",
+      "title": "The Way I Fall 🖤 | Harry Potter × Draconia Malfoy | Cinematic Love Story | FOYEGE",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DucBeanSCP",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=FYFBIHfsKkg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-09",
+      "summary": "A Harry and Draconia Malfoy video on YouTube by DucBeanSCP.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-_ehMqhXhYng",
+      "title": "IF... ... Harry Potter x Draconia Malfoy - Foyege - Vietsub",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DucBeanSCP",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=_ehMqhXhYng",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-09",
+      "summary": "A Harry and Draconia Malfoy video on YouTube by DucBeanSCP.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-e_bH8CcRlik",
+      "title": "YOUR FAVORITE BAD IDEA ❤️ | Harry & Draconia | Official Fan-made MV Vietsub",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DucBeanSCP",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=e_bH8CcRlik",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-09",
+      "summary": "A Harry and Draconia Malfoy video on YouTube by DucBeanSCP.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-xgVuAPjGB_s",
+      "title": "Harry Potter x Draconia Malfoy | DANCE BEFORE YOU FADE | A Love Story Told Too Late",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DucBeanSCP",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=xgVuAPjGB_s",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-09",
+      "summary": "A Harry and Draconia Malfoy video on YouTube by DucBeanSCP.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-C-u77YLfE2w",
+      "title": "GOOD JOB! RON! 10 ĐIỂM CHO TRÒ! 10 POINTS TO GRYFFINDOR! 🦁 | HARRYXDRACONIA Vietsub",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DucBeanSCP",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=C-u77YLfE2w",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-09",
+      "summary": "A Harry and Draconia Malfoy video on YouTube by DucBeanSCP.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-7qGaivW1crU",
+      "title": "STAY WITH ME | | HARRYXDRACONIA | In Another Universe Vietsub",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DucBeanSCP",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=7qGaivW1crU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-09",
+      "summary": "A Harry and Draconia Malfoy video on YouTube by DucBeanSCP.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-JBjVKnENwHc",
+      "title": "COME A LITTLE CLOSER | HARRYXDRACONIA Vietsub",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DucBeanSCP",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=JBjVKnENwHc",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-09",
+      "summary": "A Harry and Draconia Malfoy video on YouTube by DucBeanSCP.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
       "id": "creator-ma-sinofpridez",
       "title": "-ה (PRIDE)",
       "kinds": [
@@ -149615,6 +149776,98 @@
       "language": "Korean",
       "added": "2026-12-09",
       "summary": "A Harry and Draconia Malfoy song video on YouTube by DucBeanSCP.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": true
+    },
+    {
+      "id": "video-yt-sL2K3vod8DI",
+      "title": "Harry Potter × Draconia Malfoy | Among a Million Moments, Only You (수많은 순간, 너 하나) ♡ Full MV Vietsub",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DucBeanSCP",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=sL2K3vod8DI",
+      "also": [],
+      "language": "Korean",
+      "added": "2026-12-09",
+      "summary": "A Harry and Draconia Malfoy video on YouTube by DucBeanSCP.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": true
+    },
+    {
+      "id": "video-yt-_Pbga3fru_8",
+      "title": "Harry Potter x Draconia Malfoy | FORBIDDEN WALTZ (금지된 왈츠) | A Forbidden Love Story",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DucBeanSCP",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=_Pbga3fru_8",
+      "also": [],
+      "language": "Korean",
+      "added": "2026-12-09",
+      "summary": "A Harry and Draconia Malfoy video on YouTube by DucBeanSCP.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": true
+    },
+    {
+      "id": "video-yt-S6DKx37ohgQ",
+      "title": "BEFORE THE LAST CANDLE DIES | KHI NGỌN NẾN CUỐI CÙNG TẮT 🕯️ | 촛불이 다 꺼지기 전에 | HARRYXDRACONIA Vietsub",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DucBeanSCP",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=S6DKx37ohgQ",
+      "also": [],
+      "language": "Korean",
+      "added": "2026-12-09",
+      "summary": "A Harry and Draconia Malfoy video on YouTube by DucBeanSCP.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": true
+    },
+    {
+      "id": "video-yt-tczN71fGrYo",
+      "title": "WAIT… IS THIS ACTUALLY NTR?! 😱 | HARRYXDRACONIA Vietsub | LẼ NÀO LẠI LÀ... NTR???",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DucBeanSCP",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=tczN71fGrYo",
+      "also": [],
+      "language": "Korean",
+      "added": "2026-12-09",
+      "summary": "A Harry and Draconia Malfoy video on YouTube by DucBeanSCP.",
       "tags": [
         "video",
         "youtube"
