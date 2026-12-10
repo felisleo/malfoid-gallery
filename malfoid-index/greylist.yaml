@@ -572,6 +572,7 @@ works:
     summary: "Malfoid videos by Ashuplicity, archived on the M.A. (Malfoid Archive)."
     videos:
       - {url: "https://www.youtube.com/watch?v=S95x5aF4KMc", label: "Hermione and Malfoy Girl are Forced to Work Together!", also: ["https://malfoid.duckdns.org/video/Ashuplicity/2026-12-02%20Hermione%20and%20Malfoy%20Girl%20are%20Forced%20to%20Work%20Together%21.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=9ZMA1HNlt_s", label: "Draconia Malfoy Girl's WINTER ARC Begins!"}
     tags: [video, archive]
   # unclear (text)
   - id: "creator-ma-astronaut-designs"
@@ -1936,6 +1937,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/ImGamma/"]
     added: 2026-11-20
     summary: "Malfoid videos by ImGamma, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=c2bv2GWFaY8", label: "POV: The return of Draconia"}
     tags: [video, archive]
   # other (text)
   - id: "creator-ma-inkpapyrus"
@@ -3588,6 +3591,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/Raenin%20The%20Bard/"]
     added: 2026-11-20
     summary: "Malfoid videos by Raenin The Bard, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=A5xWsSddhy4", label: "Malfoid: And The Legend of The Tyrant's Chain"}
     tags: [video, archive]
   # unclear (text)
   - id: "creator-ma-rafinhavtuber"
@@ -4490,6 +4495,8 @@ works:
     also: ["https://malfoid.duckdns.org/video/TomW/"]
     added: 2026-11-20
     summary: "Malfoid videos by TomW, archived on the M.A. (Malfoid Archive)."
+    videos:
+      - {url: "https://www.youtube.com/watch?v=kaydbMCuHGM", label: "Never keep Dracaena waiting. #malfoid🐍"}
     tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-alicedark-s2v"
@@ -5091,6 +5098,8 @@ works:
       - {url: "https://www.youtube.com/watch?v=vHZWwJ_IFgs", label: "Draconia Malfoid: Arcana Tale💚 | Ep 4 \"The Bridge Between\" | AI Anime", also: ["https://malfoid.duckdns.org/video/ZeusAIstudio%20%280x_Zeus0%29/2026-12-02%20Draconia%20Malfoid%EF%BC%9A%20Arcana%20Tale%F0%9F%92%9A%20%EF%BD%9C%20Ep%204%20%EF%BC%82The%20Bridge%20Between%EF%BC%82%20%EF%BD%9C%20AI%20Anime.mp4"]}
       - {url: "https://www.youtube.com/watch?v=G2snA9uGo4k", label: "Draconia Malfoid: Arcana Tale💚 | Ep 5 \"Carried Away\" | AI Anime", also: ["https://malfoid.duckdns.org/video/ZeusAIstudio%20%280x_Zeus0%29/2026-12-03%20Draconia%20Malfoid%EF%BC%9A%20Arcana%20Tale%F0%9F%92%9A%20%EF%BD%9C%20Ep%205%20%EF%BC%82Carried%20Away%EF%BC%82%20%EF%BD%9C%20AI%20Anime.mp4"]}
       - {url: "https://www.youtube.com/watch?v=2wbePNv7BMs", label: "Draconia Malfoid: Arcana Tale💚 | Ep 7 \"Nice Catch\" | AI Anime"}
+      - {url: "https://www.youtube.com/watch?v=TzaPmtGjdeg", label: "Draconia Malfoid: Arcana Tale💚 | Ep 8 \"Hands Up\" | AI Anime"}
+      - {url: "https://www.youtube.com/watch?v=DmCdEp-l39s", label: "Draconia Malfoid: Arcana Tale💚 | Filler#02 \"Pair Up\" | AI Anime"}
     tags: [video, archive]
   # unknown (no sample)
   - id: "creator-ma-zizzi019"
