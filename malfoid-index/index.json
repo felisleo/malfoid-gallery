@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-11",
-  "count": 4410,
+  "count": 4411,
   "greylisted_count": 712,
   "works": [
     {
@@ -132341,6 +132341,50 @@
       "length": "unknown",
       "format": "other",
       "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "creator-draconiastories",
+      "title": "Draconia Malfoy Stories",
+      "kinds": [
+        "creator",
+        "video"
+      ],
+      "creator": "@draconiastories",
+      "first_name": "Draconia",
+      "url": "https://www.youtube.com/channel/UC5nmhLzbvgLyJYqWwpn0Txw",
+      "also": [
+        "https://www.tiktok.com/@draconiastories"
+      ],
+      "language": "English",
+      "added": "2026-12-11",
+      "summary": "An unofficial, AI-assisted Harry Potter fan series that reimagines Draco Malfoy as Draconia. The shorts mix retellings of familiar Hogwarts scenes with an original storyline in which Draconia's growing interest in Harry collides with her family's plans.",
+      "tags": [
+        "video",
+        "youtube",
+        "series",
+        "romance"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=oXpHJCWeh1M",
+          "label": "Draconia Didn’t Send Harry the Letter. That’s the Problem. 🐍",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=M0f0YCHVzEk",
+          "label": "Draconia’s Father Wants Her Closer to Harry. Since When? 🐍",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=YGQvVqwsucA",
+          "label": "Draconia Walked Straight Into Harry Potter | Fortuitous Timing 🐍",
+          "also": []
+        }
+      ],
       "items": [],
       "greylisted": false
     },

@@ -44042,3 +44042,18 @@ works:
     added: 2026-12-11
     summary: "A Malfoid video on YouTube by Geoffrey Daguet."
     tags: ["video", "youtube"]
+  - id: "creator-draconiastories"
+    title: "Draconia Malfoy Stories"
+    kind: [creator, video]
+    creator: "@draconiastories"
+    first_name: "Draconia"
+    url: "https://www.youtube.com/channel/UC5nmhLzbvgLyJYqWwpn0Txw"
+    also: ["https://www.tiktok.com/@draconiastories"]
+    language: "English"
+    added: 2026-12-11
+    summary: "An unofficial, AI-assisted Harry Potter fan series that reimagines Draco Malfoy as Draconia. The shorts mix retellings of familiar Hogwarts scenes with an original storyline in which Draconia's growing interest in Harry collides with her family's plans."
+    tags: [video, youtube, series, romance]
+    videos:
+      - {url: "https://www.youtube.com/watch?v=oXpHJCWeh1M", label: "Draconia Didn’t Send Harry the Letter. That’s the Problem. 🐍"}
+      - {url: "https://www.youtube.com/watch?v=M0f0YCHVzEk", label: "Draconia’s Father Wants Her Closer to Harry. Since When? 🐍"}
+      - {url: "https://www.youtube.com/watch?v=YGQvVqwsucA", label: "Draconia Walked Straight Into Harry Potter | Fortuitous Timing 🐍"}
