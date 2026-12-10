@@ -559,7 +559,7 @@ entries:
     input: "input/2026-11-06-advent-10.yaml"
     image: "images/2026-11-06-advent-10.jpg"
     planned: 2026-12-10
-    posted:
+    posted: {date: 2026-12-10, x: "https://x.com/rhedak1/status/2130800030600876343"}
   - id: "2026-11-06-advent-11"
     title: "Advent day 11: wrapping gifts"
     created: 2026-11-06
@@ -741,7 +741,7 @@ entries:
     input: "input/2026-12-01-31days-10.yaml"
     image: "images/2026-12-01-31days-10.jpg"
     planned: 2026-12-10
-    posted:
+    posted: {date: 2026-12-10, x: "https://x.com/rhedak1/status/2130818702165918134"}
   - id: "2026-12-01-31days-11"
     title: "Day 11: Santa's little helper"
     created: 2026-12-01
