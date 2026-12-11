@@ -44020,3 +44020,25 @@ works:
     added: 2026-12-11
     summary: "A Malfoid video on YouTube by V.L. Corrigan."
     tags: ["video", "youtube"]
+  - id: "video-yt-dgGaz6OjZGE"
+    title: "Draconia & Harry in the Forbidden Forest | Malfoid AI Anime Short"
+    first_name: ""
+    kind: video
+    creator: "LMPX AI"
+    url: "https://www.youtube.com/watch?v=dgGaz6OjZGE"
+    embed: "https://www.youtube.com/watch?v=dgGaz6OjZGE"
+    language: "Japanese audio, English subtitles"
+    added: 2026-12-11
+    summary: "A Malfoid video on YouTube by LMPX AI."
+    tags: ["video", "youtube"]
+  - id: "video-yt-FzxNcxhNnyA"
+    title: "Malfoid – LOOK AT ME | Harry Potter Fan Song (phone format)"
+    first_name: ""
+    kind: video
+    creator: "Geoffrey Daguet"
+    url: "https://www.youtube.com/watch?v=FzxNcxhNnyA"
+    embed: "https://www.youtube.com/watch?v=FzxNcxhNnyA"
+    language: ""
+    added: 2026-12-11
+    summary: "A Malfoid video on YouTube by Geoffrey Daguet."
+    tags: ["video", "youtube"]

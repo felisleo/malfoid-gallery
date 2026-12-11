@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-11",
-  "count": 4408,
+  "count": 4410,
   "greylisted_count": 712,
   "works": [
     {
@@ -132288,6 +132288,52 @@
       "language": "English",
       "added": "2026-12-11",
       "summary": "A Malfoid video on YouTube by V.L. Corrigan.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-dgGaz6OjZGE",
+      "title": "Draconia & Harry in the Forbidden Forest | Malfoid AI Anime Short",
+      "kinds": [
+        "video"
+      ],
+      "creator": "LMPX AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=dgGaz6OjZGE",
+      "also": [],
+      "language": "Japanese audio, English subtitles",
+      "added": "2026-12-11",
+      "summary": "A Malfoid video on YouTube by LMPX AI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-FzxNcxhNnyA",
+      "title": "Malfoid – LOOK AT ME | Harry Potter Fan Song (phone format)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Geoffrey Daguet",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=FzxNcxhNnyA",
+      "also": [],
+      "language": "",
+      "added": "2026-12-11",
+      "summary": "A Malfoid video on YouTube by Geoffrey Daguet.",
       "tags": [
         "video",
         "youtube"
